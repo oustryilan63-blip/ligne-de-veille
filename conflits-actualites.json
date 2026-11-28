@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-11-27T17:01:36.981462+00:00",
+  "checkedAt": "2026-11-28T15:52:00.735597+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -10,11 +10,9 @@
     "timezone": "Europe/Paris"
   },
   "coverage": {
-    "ok": 10,
+    "ok": 11,
     "total": 11,
-    "unavailable": [
-      "Sénat — Défense"
-    ]
+    "unavailable": []
   },
   "topics": {
     "ukraine-guerre-enjeux": {
@@ -55,8 +53,8 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-11-27T17:03:21.914001+00:00",
-        "updatedAt": "2026-11-27T17:03:21.914001+00:00",
+        "checkedAt": "2026-11-28T15:52:08.663076+00:00",
+        "updatedAt": "2026-11-28T15:52:08.663076+00:00",
         "status": "updated",
         "paragraphs": [
           {
@@ -76,12 +74,12 @@
             "publishedAt": "2026-11-23T12:00:00+00:00"
           },
           {
-            "title": "Sommet de Shenzhen, guerre en Ukraine, hostilités dans le Golfe",
-            "text": "Au sommaire de l'émission ce soir: la rencontre historique entre Xi Jinping, Vladimir Poutine et Donald Trump en marge du sommet de l'APEC; la guerre en Ukraine et les révélations de nos confrères de RFI sur la présence de soldats français sur le sol ukrainien, et le regain de tensions dans la guerre au Moyen-Orient, entre frappes iraniennes et offensive des Houthis au Yémen.",
+            "title": "Valise nucléaire de Poutine : la mise en scène calculée du Kremlin",
+            "text": "Une vidéo largement relayée ces deux derniers jours montre l’aide de camp de Vladimir Poutine porter la valise nucléaire en marge de la rencontre trilatérale en Chine. Une séquence authentique mise en avant par la Russie pour menacer directement les alliés de l’Ukraine.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261120-sommet-de-shenzhen-guerre-en-ukraine-hostilit%C3%A9s-dans-le-golfe",
-            "publishedAt": "2026-11-20T20:24:04+00:00"
+            "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261120-valise-nucl%C3%A9aire-de-poutine-la-mise-en-sc%C3%A8ne-calcul%C3%A9e-du-kremlin",
+            "publishedAt": "2026-11-20T21:31:51+00:00"
           }
         ],
         "sources": [
@@ -101,10 +99,26 @@
       "items": [],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-11-27T17:03:21.914001+00:00",
-        "updatedAt": "2026-11-19T16:07:12.007914+00:00",
-        "status": "unchanged",
+        "checkedAt": "2026-11-28T15:52:08.663076+00:00",
+        "updatedAt": "2026-11-28T15:52:08.663076+00:00",
+        "status": "updated",
         "paragraphs": [
+          {
+            "title": "Taïwan: «Ces élections locales sont regardées comme un test politique pour les présidentielles dans 14 mois»",
+            "text": "Élections locales aujourd’hui dans les 22 municipalités et contées taïwanaises où le dépouillement est toujours en cours. La Chine surveille avec des jumelles l'issue du scrutin. À Taipei, la capitale, le candidat du Parti démocrate progressiste, critique de la Chine Puma Shen, vient d’être battu par le maire sortant Chiang Wan-an, plutôt favorable à un rapprochement avec Pékin.",
+            "truncated": false,
+            "source": "RFI",
+            "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261128-ta%C3%AFwan-ces-%C3%A9lections-locales-sont-regard%C3%A9es-comme-un-test-politique-pour-les-pr%C3%A9sidentielles-dans-14-mois",
+            "publishedAt": "2026-11-28T13:49:32+00:00"
+          },
+          {
+            "title": "Élections à Taïwan : à Taipei, l'outsider anti-Pékin Puma Shen annonce sa défaite",
+            "text": "Les Taïwanais étaient appelés ⁠aux urnes ​samedi pour des élections municipales. Le duel était particulièrement scruté à Taipei, où l'actuel maire pro-Pékin semblait au coude-à-coude avec le candidat surprise Puma Shen, fervent critique de Pékin. Ce dernier a finalement reconnu sa défaite.",
+            "truncated": false,
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/asie-pacifique/20261127-%C3%A9lections-%C3%A0-ta%C3%AFwan-duel-serr%C3%A9-%C3%A0-taipei-entre-l-actuel-maire-et-l-outsider-anti-p%C3%A9kin-puma-shen",
+            "publishedAt": "2026-11-27T20:19:27+00:00"
+          },
           {
             "title": "Taïwan face à une multiplication des incursions navales chinoises",
             "text": "Taïwan tente de tirer la sonnette d'alarme après la multiplication, ces derniers mois, d'opérations militaires maritimes dans le Pacifique.",
@@ -156,10 +170,18 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-11-27T17:03:21.914001+00:00",
-        "updatedAt": "2026-11-27T17:03:21.914001+00:00",
+        "checkedAt": "2026-11-28T15:52:08.663076+00:00",
+        "updatedAt": "2026-11-28T15:52:08.663076+00:00",
         "status": "updated",
         "paragraphs": [
+          {
+            "title": "Gaza : deux employés de MSF tués par une frappe israélienne",
+            "text": "L'organisation humanitaire Médecins ⁠sans frontières (MSF) a annoncé vendredi la mort de deux de ​ses employés, tués par une frappe israélienne devant une clinique à Gaza. Ces deux décès portent à 17 le nombre de ses employés tués par Israël dans l'enclave palestinienne.",
+            "truncated": false,
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/moyen-orient/20261128-gaza-deux-employ%C3%A9s-de-msf-tu%C3%A9s-par-une-frappe-isra%C3%A9lienne",
+            "publishedAt": "2026-11-28T12:23:56+00:00"
+          },
           {
             "title": "Ligue Europa : une banderole pro-palestinienne provoque des heurts et un incident diplomatique",
             "text": "La Turquie a annoncé vendredi 27 novembre, avoir convoqué l'ambassadeur de Géorgie, au lendemain des incidents lors du match opposant le club d'Istanbul à l'Hapoel Beer-Sheva israélien. D'après des images diffusées pendant la rencontre, des supporters de Beşiktaş ont brandi une banderole en soutien à la Palestine et ont scandé des slogans anti-israéliens avant l'intervention de la police, provoquant l'hospitalisation d'au moins cinq supporters.",
@@ -167,14 +189,6 @@
             "source": "France 24",
             "url": "https://www.france24.com/fr/vid%C3%A9o/20261127-ligue-europa-une-banderole-pro-palestinienne-provoque-des-heurts-et-un-incident-diplomatique",
             "publishedAt": "2026-11-27T15:41:10+00:00"
-          },
-          {
-            "title": "Gaza : Israël menace de déplacer un million de Palestiniens si le Hamas ne désarme pas",
-            "text": "Jeudi, le ministre israélien de la Défense, Israël Katz, a brandi la menace d'un nouveau déplacement massif de la population dans la bande de Gaza. Un million de Palestiniens pourraient être expulsés vers le sud du territoire si le Hamas ne dépose pas les armes, précise-t-il, conformément aux exigences du plan américain.",
-            "truncated": false,
-            "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261126-gaza-isra%C3%ABl-menace-de-d%C3%A9placer-un-million-de-palestiniens-si-le-hamas-ne-d%C3%A9sarme-pas",
-            "publishedAt": "2026-11-26T12:39:19+00:00"
           },
           {
             "title": "Yémen : à Taëz, la guerre bloque les vaccins et menace des centaines de milliers d’enfants",

@@ -1,7 +1,279 @@
 {
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-28",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-11-28",
+      "publishedAt": "2026-11-28T14:49:48+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "La Roumanie accélère l’achat de véhicule de combat d’infanterie KF-41 Lynx auprès de Rheinmetall",
+      "url": "https://www.opex360.com/2026/11/28/la-roumanie-accelere-lachat-de-vehicule-de-combat-dinfanterie-kf-41-lynx-aupres-de-rheinmetall/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Forces terrestres",
+        "commande",
+        "infanterie mécanisée",
+        "KF-41",
+        "Rheinmetall",
+        "Roumanie",
+        "SAFE",
+        "véhicule de combat d'infanterie"
+      ],
+      "sourceExcerpt": {
+        "text": "En mai dernier, Bucarest notifia au groupe allemand Rheinmetall, via sa Rheinmetall Automecanica SRL, sa filiale roumaine, un accord-cadre d’une…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-11-28T15:52:05.869761+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/kf41-roumanie-20261128.webp",
+        "kind": "article",
+        "alt": "Image principale de l’article « La Roumanie accélère l’achat de véhicule de combat d’infanterie KF-41 Lynx auprès de Rheinmetall ».",
+        "credit": "Rheinmetall",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/11/28/la-roumanie-accelere-lachat-de-vehicule-de-combat-dinfanterie-kf-41-lynx-aupres-de-rheinmetall/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/11/28/la-roumanie-accelere-lachat-de-vehicule-de-combat-dinfanterie-kf-41-lynx-aupres-de-rheinmetall/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-11-28",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/kf41-roumanie-20261128.webp",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "publishedAt": "2026-11-28T14:09:17+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "La France fait fabriquer en usine les cages anti-drones de ses chars Leclerc, l’Allemagne laisse ses soldats découper les leurs à la…",
+      "url": "https://www.forum-militaire.fr/la-france-fait-fabriquer-en-usine-les-cages-anti-drones-de-ses-chars-leclerc-lallemagne-laisse-ses-soldats-decouper-les-leurs-a-la-meuleuse-pour-ses-leopard-2/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Armées de terre",
+        "char"
+      ],
+      "sourceExcerpt": {
+        "text": "Pendant que KNDS France fabrique en série la cage anti-drones conçue par l’armée de Terre pour le Leclerc XLR, les…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "publishedAt": "2026-11-28T12:44:02+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le général Bellanger n’exclut pas l’achat de drones de combat collaboratif auprès d’un industriel étranger",
+      "url": "https://www.opex360.com/2026/11/28/le-general-bellanger-nexclut-pas-lachat-de-drones-de-combat-collaboratif-aupres-dindustriels-etrangers/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces aériennes",
+        "aAE",
+        "armée de l'Air & de l'Espace",
+        "combat collaboratif",
+        "drone de combat collaboratif",
+        "drones",
+        "général Bellanger",
+        "HypAIRion",
+        "JENIAH",
+        "Neuron",
+        "Rafale F5"
+      ],
+      "sourceExcerpt": {
+        "text": "Initialement, le Rafale porté au standard F5 devait être accompagné par un drone de type «ailier fidèle» [ou CCA, pour…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-11-28T15:52:05.869761+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/fury-20260716.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le général Bellanger n’exclut pas l’achat de drones de combat collaboratif auprès d’un industriel étranger ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/11/28/le-general-bellanger-nexclut-pas-lachat-de-drones-de-combat-collaboratif-aupres-dindustriels-etrangers/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/11/28/le-general-bellanger-nexclut-pas-lachat-de-drones-de-combat-collaboratif-aupres-dindustriels-etrangers/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-11-28",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/fury-20260716.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "publishedAt": "2026-11-28T10:35:49+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Iraqi Kurdistan threatened with extinction",
+      "url": "https://www.revueconflits.com/iraqi-kurdistan-threatened-with-extinction/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Conflits in English",
+        "Irak"
+      ],
+      "imageCheckedAt": "2026-11-28T15:52:05.869761+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/11/La-faillite-de-lIrak.jpg",
+        "kind": "article",
+        "alt": "Iraqi Kurdistan threatened with extinction",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/iraqi-kurdistan-threatened-with-extinction/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/iraqi-kurdistan-threatened-with-extinction/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-11-28",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/11/La-faillite-de-lIrak.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "publishedAt": "2026-11-28T09:16:16+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Stark Unveils Vanta 24 USV to Bolster Baltic Undersea Security",
+      "url": "https://www.navalnews.com/naval-news/2026/11/stark-vanta-24-usv-baltic-undersea-security/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Royal Navy",
+        "Stark",
+        "USV"
+      ],
+      "sourceExcerpt": {
+        "text": "European defence firm Stark has unveiled the Vanta 24 USV to help NATO navies protect Baltic undersea infrastructure, escort ships,…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-11-28T15:52:05.869761+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/11/NN-Vanta-24-2-payload-Stark-767x428.jpg",
+        "kind": "article",
+        "alt": "Stark Unveils Vanta 24 USV to Bolster Baltic Undersea Security",
+        "credit": "Stark)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/11/stark-vanta-24-usv-baltic-undersea-security/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/11/stark-vanta-24-usv-baltic-undersea-security/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-11-28",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/11/NN-Vanta-24-2-payload-Stark-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "publishedAt": "2026-11-28T08:28:16+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Avec ce reportage à Toulon, les États-Unis découvrent que la France dispose d’une flotte sous-marine de qualité qui a très bien réussi à…",
+      "url": "https://www.forum-militaire.fr/avec-ce-reportage-a-toulon-les-etats-unis-redecouvrent-que-la-france-dispose-dune-flotte-sous-marine-de-qualite-qui-a-tres-bien-reussi-a-exister-sans-leur-aide/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Marines militaires",
+        "France",
+        "navire"
+      ],
+      "sourceExcerpt": {
+        "text": "Le 19 novembre 2026, l’US Naval Institute a publié sur son site un reportage à bord du Duguay-Trouin, deuxième sous-marin…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "publishedAt": "2026-11-28T02:50:31+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Du Bénin à Haïti, l’Afrique devient exportatrice de sécurité",
+      "url": "https://www.revueconflits.com/du-benin-a-haiti-lafrique-devient-exportatrice-de-securite/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Afrique",
+        "Bénin",
+        "Haïti"
+      ],
+      "imageCheckedAt": "2026-11-28T15:52:05.869761+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/11/Benin.png",
+        "kind": "article",
+        "alt": "Du Bénin à Haïti, l’Afrique devient exportatrice de sécurité",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/du-benin-a-haiti-lafrique-devient-exportatrice-de-securite/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/du-benin-a-haiti-lafrique-devient-exportatrice-de-securite/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-11-28",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/11/Benin.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "publishedAt": "2026-11-28T02:19:23+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "La France agricole, une puissance européenne qui vacille",
+      "url": "https://www.revueconflits.com/la-france-agricole-une-puissance-europeenne-qui-vacille/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Économie, énergies et entreprises",
+        "Géopolitique de la France",
+        "Abonné",
+        "Agriculture",
+        "Chemins de France"
+      ],
+      "imageCheckedAt": "2026-11-28T15:52:05.869761+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2022/06/SIPA_01063383_000001-scaled.jpg",
+        "kind": "article",
+        "alt": "La France agricole, une puissance européenne qui vacille",
+        "credit": "(C): SICCOLI PATRICK/SIPA/2203021016",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/la-france-agricole-une-puissance-europeenne-qui-vacille/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/la-france-agricole-une-puissance-europeenne-qui-vacille/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-11-28",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2022/06/SIPA_01063383_000001-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-11-27",
       "publishedAt": "2026-11-27T17:00:21+00:00",
@@ -645,6 +917,45 @@
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-11-26",
         "assetUrl": "https://forcesoperations.com/wp-content/uploads/2026/11/Un-missile-balistique-manoeuvrant-et-a-cout-raisonnable-dans-le-viseur-de-la-DGA_001-394x218.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "publishedAt": "2026-11-26T09:31:13+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Lockheed Martin Unveils Weapons Suite for Gibbs & Cox’s International Class Frigate",
+      "url": "https://www.navalnews.com/naval-news/2026/11/lockheed-martin-weapons-suite-international-class-frigate/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Euronaval 2026",
+        "News",
+        "Gibbs and Cox",
+        "International Class Frigate",
+        "Lockheed Martin"
+      ],
+      "sourceExcerpt": {
+        "text": "At Euronaval 2026, Lockheed Martin unveiled a mid-range weapons suite for Gibbs & Cox’s International Class Frigate, pairing VLS cells…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-11-28T15:52:05.869761+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/11/International-Class-Frigate-PHN-2-768x364.jpg",
+        "kind": "article",
+        "alt": "Lockheed Martin Unveils Weapons Suite for Gibbs & Cox’s International Class Frigate",
+        "credit": "International Class Frigate as displayed by Lockheed Martin during Euronaval 2026.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/11/lockheed-martin-weapons-suite-international-class-frigate/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/11/lockheed-martin-weapons-suite-international-class-frigate/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-11-28",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/11/International-Class-Frigate-PHN-2.jpg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -2936,7 +3247,7 @@
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-11-26T17:22:50.320891+00:00"
+      "imageCheckedAt": "2026-11-28T15:52:05.869761+00:00"
     },
     {
       "date": "2026-11-20",
@@ -26017,7 +26328,7 @@
       "imageCheckedAt": "2026-11-27T17:02:05.166442+00:00"
     }
   ],
-  "checkedAt": "2026-11-27T17:01:36.981462+00:00",
+  "checkedAt": "2026-11-28T15:52:00.735597+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -26029,9 +26340,9 @@
     "sources": [
       {
         "source": "Sénat — Défense",
-        "ok": false,
-        "recentItems": 0,
-        "error": "<urlopen error [Errno 101] Network is unreachable>"
+        "ok": true,
+        "recentItems": 1,
+        "error": null
       },
       {
         "source": "Ministère britannique de la Défense",
@@ -26094,8 +26405,8 @@
         "error": null
       }
     ],
-    "newItems": 11,
-    "articleImages": 635,
+    "newItems": 9,
+    "articleImages": 642,
     "duplicateHeadlinesSkipped": 0
   }
 }
