@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-11-28T15:52:00.735597+00:00",
+  "checkedAt": "2026-11-28T22:37:47.925865+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -16,8 +16,16 @@
   },
   "topics": {
     "ukraine-guerre-enjeux": {
-      "changedAt": "2026-11-24T18:25:14.685892+00:00",
+      "changedAt": "2026-11-28T22:37:47.925865+00:00",
       "items": [
+        {
+          "title": "Podcast – Frenchie : témoignage d’un soldat en Ukraine",
+          "url": "https://www.revueconflits.com/podcast-frenchie-temoignage-dun-soldat-en-ukraine/",
+          "source": "Revue Conflits",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-11-27T02:43:02+00:00",
+          "language": "fr"
+        },
         {
           "title": "First UK Defence Secretary to visit Kharkiv as UK ramps up support for Ukraine",
           "url": "https://www.gov.uk/government/news/first-uk-defence-secretary-to-visit-kharkiv-as-uk-ramps-up-support-for-ukraine",
@@ -41,21 +49,13 @@
           "sourceType": "Presse spécialisée",
           "publishedAt": "2026-11-23T17:17:49+00:00",
           "language": "en"
-        },
-        {
-          "title": "Photoreportage : Le nouveau Geran-5 russe frappe la gare de Lioubotyn en Ukraine",
-          "url": "https://www.revueconflits.com/photoreportage-le-nouveau-geran-5-russe-frappe-la-gare-de-lioubotyn-en-ukraine/",
-          "source": "Revue Conflits",
-          "sourceType": "Presse spécialisée",
-          "publishedAt": "2026-11-23T17:08:37+00:00",
-          "language": "fr"
         }
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-11-28T15:52:08.663076+00:00",
+        "checkedAt": "2026-11-28T22:38:00.123374+00:00",
         "updatedAt": "2026-11-28T15:52:08.663076+00:00",
-        "status": "updated",
+        "status": "unchanged",
         "paragraphs": [
           {
             "title": "De l’Ukraine à la Corée au Nord : le camp Songdowon mêlé au scandale des enfants déportés",
@@ -95,13 +95,22 @@
       }
     },
     "taiwan-detroit-tensions": {
-      "changedAt": "2026-11-27T17:01:36.981462+00:00",
-      "items": [],
+      "changedAt": "2026-11-28T22:37:47.925865+00:00",
+      "items": [
+        {
+          "title": "French Navy Trains with Philippine Coast Guard Ship from Taiwan",
+          "url": "https://www.navalnews.com/naval-news/2026/11/french-navy-trains-with-philippine-coast-guard-ship-from-taiwan/",
+          "source": "Naval News",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-11-26T07:51:01+00:00",
+          "language": "en"
+        }
+      ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-11-28T15:52:08.663076+00:00",
+        "checkedAt": "2026-11-28T22:38:00.123374+00:00",
         "updatedAt": "2026-11-28T15:52:08.663076+00:00",
-        "status": "updated",
+        "status": "unchanged",
         "paragraphs": [
           {
             "title": "Taïwan: «Ces élections locales sont regardées comme un test politique pour les présidentielles dans 14 mois»",
@@ -170,9 +179,9 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-11-28T15:52:08.663076+00:00",
+        "checkedAt": "2026-11-28T22:38:00.123374+00:00",
         "updatedAt": "2026-11-28T15:52:08.663076+00:00",
-        "status": "updated",
+        "status": "unchanged",
         "paragraphs": [
           {
             "title": "Gaza : deux employés de MSF tués par une frappe israélienne",
