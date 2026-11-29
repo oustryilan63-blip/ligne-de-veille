@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-11-28T22:37:47.925865+00:00",
+  "checkedAt": "2026-11-29T15:54:05.538345+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -16,8 +16,16 @@
   },
   "topics": {
     "ukraine-guerre-enjeux": {
-      "changedAt": "2026-11-28T22:37:47.925865+00:00",
+      "changedAt": "2026-11-29T15:54:05.538345+00:00",
       "items": [
+        {
+          "title": "L’Ukraine commande des radars de surveillance aérienne Giraffe 1X à la Suède pour 450 millions d’euros",
+          "url": "https://www.opex360.com/2026/11/29/lukraine-commande-des-radars-de-surveillance-aerienne-giraffe-1x-a-la-suede-pour-450-millions-deuros/",
+          "source": "Zone Militaire — Opex360",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-11-29T12:20:43+00:00",
+          "language": "fr"
+        },
         {
           "title": "Podcast – Frenchie : témoignage d’un soldat en Ukraine",
           "url": "https://www.revueconflits.com/podcast-frenchie-temoignage-dun-soldat-en-ukraine/",
@@ -41,21 +49,13 @@
           "sourceType": "Presse spécialisée",
           "publishedAt": "2026-11-24T07:40:29+00:00",
           "language": "fr"
-        },
-        {
-          "title": "Photo report: Russia’s new Geran-5 strikes Lyubotyn railway station in Ukraine",
-          "url": "https://www.revueconflits.com/photo-report-russias-new-geran-5-strikes-lyubotyn-railway-station-in-ukraine/",
-          "source": "Revue Conflits",
-          "sourceType": "Presse spécialisée",
-          "publishedAt": "2026-11-23T17:17:49+00:00",
-          "language": "en"
         }
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-11-28T22:38:00.123374+00:00",
-        "updatedAt": "2026-11-28T15:52:08.663076+00:00",
-        "status": "unchanged",
+        "checkedAt": "2026-11-29T15:54:11.754388+00:00",
+        "updatedAt": "2026-11-29T15:54:11.754388+00:00",
+        "status": "updated",
         "paragraphs": [
           {
             "title": "De l’Ukraine à la Corée au Nord : le camp Songdowon mêlé au scandale des enfants déportés",
@@ -64,14 +64,6 @@
             "source": "France 24",
             "url": "https://www.france24.com/fr/asie-pacifique/20261126-de-l-ukraine-a-la-coree-au-nord-le-camp-songdowon-m%C3%AAl%C3%A9-au-scandale-des-enfants-deportes",
             "publishedAt": "2026-11-26T17:38:11+00:00"
-          },
-          {
-            "title": "Ukraine : l’ONU redoute un hiver glacial sous les frappes russes",
-            "text": "À l’approche de l’hiver, les attaques russes contre les infrastructures énergétiques ukrainiennes font craindre une nouvelle aggravation de la crise humanitaire. Devant le Conseil de sécurité, lundi, trois hauts responsables de l’ONU ont alerté sur les conséquences de cette escalade, qui prive des millions de personnes d’électricité, de chauffage et d’eau, tout en perturbant les exportations céréalières et en aggravant la faim bien au-delà des frontières ukrainiennes.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/11/1159891",
-            "publishedAt": "2026-11-23T12:00:00+00:00"
           },
           {
             "title": "Valise nucléaire de Poutine : la mise en scène calculée du Kremlin",
@@ -85,7 +77,7 @@
         "sources": [
           {
             "source": "ONU Info",
-            "ok": true
+            "ok": false
           },
           {
             "source": "France 24",
@@ -108,7 +100,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-11-28T22:38:00.123374+00:00",
+        "checkedAt": "2026-11-29T15:54:11.754388+00:00",
         "updatedAt": "2026-11-28T15:52:08.663076+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -179,39 +171,31 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-11-28T22:38:00.123374+00:00",
-        "updatedAt": "2026-11-28T15:52:08.663076+00:00",
-        "status": "unchanged",
+        "checkedAt": "2026-11-29T15:54:11.754388+00:00",
+        "updatedAt": "2026-11-29T15:54:11.754388+00:00",
+        "status": "updated",
         "paragraphs": [
           {
-            "title": "Gaza : deux employés de MSF tués par une frappe israélienne",
-            "text": "L'organisation humanitaire Médecins ⁠sans frontières (MSF) a annoncé vendredi la mort de deux de ​ses employés, tués par une frappe israélienne devant une clinique à Gaza. Ces deux décès portent à 17 le nombre de ses employés tués par Israël dans l'enclave palestinienne.",
+            "title": "Le Pakistan déploie des troupes en Arabie saoudite, les Houthis menacent les ports du royaume",
+            "text": "Le Pakistan ⁠a envoyé des troupes ​en Arabie saoudite samedi, a annoncé dimanche l'armée pakistanaise dans un communiqué. En parallèle, les Houthis du Yémen menacent de frapper les ports saoudiens sur la mer Rouge, dont celui de Jeddah, après que la coalition dirigée par l'Arabie saoudite a émis un avertissement appelant à évacuer le port yéménite de Ras Isa.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261128-gaza-deux-employ%C3%A9s-de-msf-tu%C3%A9s-par-une-frappe-isra%C3%A9lienne",
-            "publishedAt": "2026-11-28T12:23:56+00:00"
+            "url": "https://www.france24.com/fr/moyen-orient/20261129-en-direct-pakistan-d%C3%A9ploie-troupes-en-arabie-saoudite-houthis-menacent-ports-du-royaume-mer-rouge",
+            "publishedAt": "2026-11-29T10:24:44+00:00"
           },
           {
-            "title": "Ligue Europa : une banderole pro-palestinienne provoque des heurts et un incident diplomatique",
-            "text": "La Turquie a annoncé vendredi 27 novembre, avoir convoqué l'ambassadeur de Géorgie, au lendemain des incidents lors du match opposant le club d'Istanbul à l'Hapoel Beer-Sheva israélien. D'après des images diffusées pendant la rencontre, des supporters de Beşiktaş ont brandi une banderole en soutien à la Palestine et ont scandé des slogans anti-israéliens avant l'intervention de la police, provoquant l'hospitalisation d'au moins cinq supporters.",
+            "title": "Israël : Eisenkot met fin aux discussions avec Netanyahu, faute d’accord sur la formation d’un gouvernement",
+            "text": "Des pourparlers entre Benjamin Netanyahu et le centriste Gadi Eisenkot en vue de trouver un accord sur un gouvernement d'union en Israël ont eu lieu dimanche matin à Tel-Aviv. Au terme de la réunion, aucun compromis ne semble avoir été trouvé entre les deux hommes.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/vid%C3%A9o/20261127-ligue-europa-une-banderole-pro-palestinienne-provoque-des-heurts-et-un-incident-diplomatique",
-            "publishedAt": "2026-11-27T15:41:10+00:00"
-          },
-          {
-            "title": "Yémen : à Taëz, la guerre bloque les vaccins et menace des centaines de milliers d’enfants",
-            "text": "En visite au Yémen, le chef de l'humanitaire de l’ONU, Tom Fletcher, a appelé à garantir un accès sûr et durable aux populations civiles, prises au piège de la reprise des combats et des déplacements forcés. Il a notamment tiré la sonnette d’alarme sur la situation à Taëz, où l’insécurité bloque l’acheminement des vaccins et expose des centaines de milliers d’enfants au risque d’épidémies.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/11/1159905",
-            "publishedAt": "2026-11-25T12:00:00+00:00"
+            "url": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-nouveaux-pourparlers-entre-eisenkot-et-netanyahu-en-vue-d-une-coalition",
+            "publishedAt": "2026-11-29T08:27:41+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": true
+            "ok": false
           },
           {
             "source": "France 24",
