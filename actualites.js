@@ -680,6 +680,94 @@ window.LDV_NEWS = {
     },
     {
       "date": "2026-11-27",
+      "publishedAt": "2026-11-27T18:20:20+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le ministère néerlandais de la Défense veut commander deux hélicoptères NH90 NFH supplémentaires",
+      "url": "https://www.opex360.com/2026/11/27/le-ministere-neerlandais-de-la-defense-veut-commander-deux-helicopteres-nh90-nfh-supplementaires/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Forces navales",
+        "commande",
+        "hélicoptère",
+        "Koninklijke Marine",
+        "Marine royale néerlandaise",
+        "NAHEMA",
+        "NH90",
+        "NH90 NFH",
+        "NHIndustries",
+        "Pays-Bas"
+      ],
+      "sourceExcerpt": {
+        "text": "Les clients de l’hélicoptère NH90, conçu par le consortium NHIndustries [Airbus Helicopters, Leonardo, Fokker], se divisent en deux catégories :…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-11-29T22:56:29.953180+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/nh90-pays-bas-20231220.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le ministère néerlandais de la Défense veut commander deux hélicoptères NH90 NFH supplémentaires ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/11/27/le-ministere-neerlandais-de-la-defense-veut-commander-deux-helicopteres-nh90-nfh-supplementaires/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/11/27/le-ministere-neerlandais-de-la-defense-veut-commander-deux-helicopteres-nh90-nfh-supplementaires/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-11-29",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/nh90-pays-bas-20231220.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "publishedAt": "2026-11-27T17:19:12+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "La force aérienne italienne envisage d’utiliser l’avion d’entraînement M-346 Master pour la lutte antidrone",
+      "url": "https://www.opex360.com/2026/11/27/la-force-aerienne-italienne-envisage-dutiliser-lavion-dentrainement-m-346-master-pour-la-lutte-antidrone/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Forces aériennes",
+        "Aeronautica Militare",
+        "Frecce Tricolori",
+        "Italie",
+        "Leonardo",
+        "lutte antidrone",
+        "M-346 Master",
+        "M-346 PAN"
+      ],
+      "sourceExcerpt": {
+        "text": "La force aérienne italienne [Aeronautica Militare] dispose actuellement de vingt-deux avions d’entraînement M-346 «Master» qui, acquis auprès de Leonardo, sont…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-11-29T22:56:29.953180+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/m346-20211001.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « La force aérienne italienne envisage d’utiliser l’avion d’entraînement M-346 Master pour la lutte antidrone ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/11/27/la-force-aerienne-italienne-envisage-dutiliser-lavion-dentrainement-m-346-master-pour-la-lutte-antidrone/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/11/27/la-force-aerienne-italienne-envisage-dutiliser-lavion-dentrainement-m-346-master-pour-la-lutte-antidrone/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-11-29",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/m346-20211001.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-11-27",
       "publishedAt": "2026-11-27T17:00:21+00:00",
       "source": "Forces Operations Blog",
       "sourceType": "Presse spécialisée",
@@ -924,6 +1012,45 @@ window.LDV_NEWS = {
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-11-27",
         "assetUrl": "https://www.opex360.com/wp-content/uploads/proteus-20250125.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "publishedAt": "2026-11-27T12:05:49+00:00",
+      "source": "Blablachars",
+      "sourceType": "Presse spécialisée",
+      "title": "LE MARCHE DE NOEL DE BLABLACHARS",
+      "url": "https://blablachars.blogspot.com/2026/11/le-marche-de-noel-de-blablachars.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Blablachars. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Cadeaux",
+        "France",
+        "Maquettes",
+        "Noël",
+        "savoir-faire"
+      ],
+      "sourceExcerpt": {
+        "text": "Comme chaque année à cette période, Blablachars lance sa mission d'exploration de la caverne du Père Noël pour donner aux…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-11-29T22:56:29.953180+00:00",
+      "image": {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiURcPSeiqzaU6smLnynUqn7paAAWKMQOLTvxkJIDvF7MhDdRd57kUGPXIMYp7L8pj_C6AI0BFhoki-qmy-1gRw6LXxt9q6jnFlnRZ5eyPS6MlavOD5zyXMInqlh3o5WPcCTk5AB5QV1nY8GXAY83o1ldssOsi3CK8gnDgnl2UrJGAzm33AV9zID0aEIM/w1200-h630-p-k-no-nu/Cadeaux%20Noel.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « LE MARCHE DE NOEL DE BLABLACHARS ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://blablachars.blogspot.com/2026/11/le-marche-de-noel-de-blablachars.html",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://blablachars.blogspot.com/2026/11/le-marche-de-noel-de-blablachars.html",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-11-29",
+        "assetUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiURcPSeiqzaU6smLnynUqn7paAAWKMQOLTvxkJIDvF7MhDdRd57kUGPXIMYp7L8pj_C6AI0BFhoki-qmy-1gRw6LXxt9q6jnFlnRZ5eyPS6MlavOD5zyXMInqlh3o5WPcCTk5AB5QV1nY8GXAY83o1ldssOsi3CK8gnDgnl2UrJGAzm33AV9zID0aEIM/w1200-h630-p-k-no-nu/Cadeaux%20Noel.jpg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -1390,6 +1517,44 @@ window.LDV_NEWS = {
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-11-26",
         "assetUrl": "https://forcesoperations.com/wp-content/uploads/2026/11/Un-missile-balistique-manoeuvrant-et-a-cout-raisonnable-dans-le-viseur-de-la-DGA_001-394x218.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "publishedAt": "2026-11-26T10:50:54+00:00",
+      "source": "Blablachars",
+      "sourceType": "Presse spécialisée",
+      "title": "ACCORD GERMANO-UKRAINIEN AUTOUR DU SYSTEME DELTA",
+      "url": "https://blablachars.blogspot.com/2026/11/accord-germano-ukrainien-autour-du.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Blablachars. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Allemagne",
+        "Delta",
+        "Systèmes d'information et de commandement",
+        "Ukraine"
+      ],
+      "sourceExcerpt": {
+        "text": "Si de nombreuses publications ont relayé le déploiement annoncé en début d'année des (cinq ?) premiers KF-41 Lynx au sein…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-11-29T22:56:29.953180+00:00",
+      "image": {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXzAFfk6Q_iTJCyCsCkKZiS8VO21wGDptcihd7O2liIO_I1nq1gl6jipHK60lPYflvM4wML9jt-L6nTetguRUbl6uBZBvdAQCdjUrIu_YBFQj01jR1zychYjVSB9Dcf8ysUkqb5ucT7nolsp6F6EhTM6WwHN8Owd9jY3DCBokYrLWds4aaoDcreL13FnM/w1200-h630-p-k-no-nu/Delta%20All%20Ukr.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « ACCORD GERMANO-UKRAINIEN AUTOUR DU SYSTEME DELTA ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://blablachars.blogspot.com/2026/11/accord-germano-ukrainien-autour-du.html",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://blablachars.blogspot.com/2026/11/accord-germano-ukrainien-autour-du.html",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-11-29",
+        "assetUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXzAFfk6Q_iTJCyCsCkKZiS8VO21wGDptcihd7O2liIO_I1nq1gl6jipHK60lPYflvM4wML9jt-L6nTetguRUbl6uBZBvdAQCdjUrIu_YBFQj01jR1zychYjVSB9Dcf8ysUkqb5ucT7nolsp6F6EhTM6WwHN8Owd9jY3DCBokYrLWds4aaoDcreL13FnM/w1200-h630-p-k-no-nu/Delta%20All%20Ukr.jpg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -2429,7 +2594,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-11-28T22:37:53.432824+00:00"
+      "imageCheckedAt": "2026-11-29T22:56:29.953180+00:00"
     },
     {
       "date": "2026-11-23",
@@ -18921,7 +19086,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-11-28T22:37:53.432824+00:00"
+      "imageCheckedAt": "2026-11-29T22:56:29.953180+00:00"
     },
     {
       "date": "2026-10-23",
@@ -18934,7 +19099,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-11-28T22:37:53.432824+00:00"
+      "imageCheckedAt": "2026-11-29T22:56:29.953180+00:00"
     },
     {
       "date": "2026-10-22",
@@ -19558,7 +19723,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-11-28T22:37:53.432824+00:00"
+      "imageCheckedAt": "2026-11-29T22:56:29.953180+00:00"
     },
     {
       "date": "2026-10-21",
@@ -26661,7 +26826,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-11-28T22:37:53.432824+00:00"
+      "imageCheckedAt": "2026-11-29T22:56:29.953180+00:00"
     },
     {
       "date": "2026-10-07",
@@ -26875,10 +27040,10 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-11-28T22:37:53.432824+00:00"
+      "imageCheckedAt": "2026-11-29T22:56:29.953180+00:00"
     }
   ],
-  "checkedAt": "2026-11-29T15:54:05.538345+00:00",
+  "checkedAt": "2026-11-29T22:56:25.068000+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -26955,8 +27120,8 @@ window.LDV_NEWS = {
         "error": null
       }
     ],
-    "newItems": 8,
-    "articleImages": 655,
+    "newItems": 4,
+    "articleImages": 659,
     "duplicateHeadlinesSkipped": 0
   }
 };

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-11-29T15:54:05.538345+00:00",
+  "checkedAt": "2026-11-29T22:56:25.068000+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -16,7 +16,7 @@
   },
   "topics": {
     "ukraine-guerre-enjeux": {
-      "changedAt": "2026-11-29T15:54:05.538345+00:00",
+      "changedAt": "2026-11-29T22:56:25.068000+00:00",
       "items": [
         {
           "title": "L’Ukraine commande des radars de surveillance aérienne Giraffe 1X à la Suède pour 450 millions d’euros",
@@ -35,26 +35,26 @@
           "language": "fr"
         },
         {
+          "title": "ACCORD GERMANO-UKRAINIEN AUTOUR DU SYSTEME DELTA",
+          "url": "https://blablachars.blogspot.com/2026/11/accord-germano-ukrainien-autour-du.html",
+          "source": "Blablachars",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-11-26T10:50:54+00:00",
+          "language": "fr"
+        },
+        {
           "title": "First UK Defence Secretary to visit Kharkiv as UK ramps up support for Ukraine",
           "url": "https://www.gov.uk/government/news/first-uk-defence-secretary-to-visit-kharkiv-as-uk-ramps-up-support-for-ukraine",
           "source": "Ministère britannique de la Défense",
           "sourceType": "Source officielle",
           "publishedAt": "2026-11-24T15:09:26+00:00",
           "language": "en"
-        },
-        {
-          "title": "Le Mirage-2000 a une arme qui fait le bonheur des Ukrainiens au point que Zelensky en demande davantage en renfort : son canon DEFA 554",
-          "url": "https://www.forum-militaire.fr/le-mirage-2000-a-une-arme-qui-fait-le-bonheur-des-ukrainiens-au-point-que-zelensky-en-demande-davantage-en-renfort-son-canon-defa-554/",
-          "source": "Forum Militaire",
-          "sourceType": "Presse spécialisée",
-          "publishedAt": "2026-11-24T07:40:29+00:00",
-          "language": "fr"
         }
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-11-29T15:54:11.754388+00:00",
-        "updatedAt": "2026-11-29T15:54:11.754388+00:00",
+        "checkedAt": "2026-11-29T22:56:38.324997+00:00",
+        "updatedAt": "2026-11-29T22:56:38.324997+00:00",
         "status": "updated",
         "paragraphs": [
           {
@@ -64,6 +64,14 @@
             "source": "France 24",
             "url": "https://www.france24.com/fr/asie-pacifique/20261126-de-l-ukraine-a-la-coree-au-nord-le-camp-songdowon-m%C3%AAl%C3%A9-au-scandale-des-enfants-deportes",
             "publishedAt": "2026-11-26T17:38:11+00:00"
+          },
+          {
+            "title": "Ukraine : l’ONU redoute un hiver glacial sous les frappes russes",
+            "text": "À l’approche de l’hiver, les attaques russes contre les infrastructures énergétiques ukrainiennes font craindre une nouvelle aggravation de la crise humanitaire. Devant le Conseil de sécurité, lundi, trois hauts responsables de l’ONU ont alerté sur les conséquences de cette escalade, qui prive des millions de personnes d’électricité, de chauffage et d’eau, tout en perturbant les exportations céréalières et en aggravant la faim bien au-delà des frontières ukrainiennes.",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/11/1159891",
+            "publishedAt": "2026-11-23T12:00:00+00:00"
           },
           {
             "title": "Valise nucléaire de Poutine : la mise en scène calculée du Kremlin",
@@ -77,7 +85,7 @@
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",
@@ -100,7 +108,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-11-29T15:54:11.754388+00:00",
+        "checkedAt": "2026-11-29T22:56:38.324997+00:00",
         "updatedAt": "2026-11-28T15:52:08.663076+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -171,31 +179,31 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-11-29T15:54:11.754388+00:00",
-        "updatedAt": "2026-11-29T15:54:11.754388+00:00",
+        "checkedAt": "2026-11-29T22:56:38.324997+00:00",
+        "updatedAt": "2026-11-29T22:56:38.324997+00:00",
         "status": "updated",
         "paragraphs": [
           {
-            "title": "Le Pakistan déploie des troupes en Arabie saoudite, les Houthis menacent les ports du royaume",
-            "text": "Le Pakistan ⁠a envoyé des troupes ​en Arabie saoudite samedi, a annoncé dimanche l'armée pakistanaise dans un communiqué. En parallèle, les Houthis du Yémen menacent de frapper les ports saoudiens sur la mer Rouge, dont celui de Jeddah, après que la coalition dirigée par l'Arabie saoudite a émis un avertissement appelant à évacuer le port yéménite de Ras Isa.",
+            "title": "Israël autorise le déploiement à Gaza de la force de stabilisation prévue par le cessez-le-feu",
+            "text": "Israël autorise un \"déploiement pilote\" de la Force internationale de stabilisation (ISF) prévue par le plan de paix de Donald Trump à Gaza. Ce plan prévoit également un retrait progressif de l'armée israélienne de la bande de Gaza, ce qu'Israël refuse avant le désarmement complet du Hamas.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261129-en-direct-pakistan-d%C3%A9ploie-troupes-en-arabie-saoudite-houthis-menacent-ports-du-royaume-mer-rouge",
-            "publishedAt": "2026-11-29T10:24:44+00:00"
+            "url": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-autorise-le-d%C3%A9ploiement-%C3%A0-gaza-de-la-force-de-stabilisation-pr%C3%A9vue-par-le-cessez-le-feu",
+            "publishedAt": "2026-11-29T21:42:24+00:00"
           },
           {
-            "title": "Israël : Eisenkot met fin aux discussions avec Netanyahu, faute d’accord sur la formation d’un gouvernement",
-            "text": "Des pourparlers entre Benjamin Netanyahu et le centriste Gadi Eisenkot en vue de trouver un accord sur un gouvernement d'union en Israël ont eu lieu dimanche matin à Tel-Aviv. Au terme de la réunion, aucun compromis ne semble avoir été trouvé entre les deux hommes.",
+            "title": "Israël : la peine de mort demandée pour la première fois contre un Palestinien",
+            "text": "La peine de mort sera requise lundi par le Parquet militaire israélien à l'encontre Qadri Samara, un Palestinien jugé pour le meurtre du colon franco-israélien Netanel Choukroun en septembre. Il s'agit de la première application de la loi instaurant \"la peine de mort pour les terroristes\", conçue pour ne viser que les Palestiniens et dénoncée par l'ONU et les organisations de droits humains.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-nouveaux-pourparlers-entre-eisenkot-et-netanyahu-en-vue-d-une-coalition",
-            "publishedAt": "2026-11-29T08:27:41+00:00"
+            "url": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-la-peine-de-mort-demand%C3%A9e-pour-la-premi%C3%A8re-fois-contre-un-palestinienl",
+            "publishedAt": "2026-11-29T17:17:34+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",
