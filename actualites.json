@@ -1,7 +1,348 @@
 {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T18:49:30+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le ministère britannique de la Défense va dépenser 2,6 milliards d’euros de plus pour ses blindés Ajax",
+      "url": "https://www.opex360.com/2026/11/30/le-ministere-britannique-de-la-defense-va-depenser-26-milliards-deuros-de-plus-pour-ses-blindes-ajax/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Forces terrestres",
+        "Industrie",
+        "Ajax",
+        "British Army",
+        "GDLS UK",
+        "IOC",
+        "Luke Pollard",
+        "rapport",
+        "Royaume-Uni",
+        "VCI",
+        "véhicule de combat d'infanterie"
+      ],
+      "sourceExcerpt": {
+        "text": "Le programme Scout SV, confié à la filiale britannique de General Dynamics Land Systems pour 6,3 milliards de livres sterling…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-11-30T19:46:33.883691+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/ajax-20210604.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le ministère britannique de la Défense va dépenser 2,6 milliards d’euros de plus pour ses blindés Ajax ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/11/30/le-ministere-britannique-de-la-defense-va-depenser-26-milliards-deuros-de-plus-pour-ses-blindes-ajax/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/11/30/le-ministere-britannique-de-la-defense-va-depenser-26-milliards-deuros-de-plus-pour-ses-blindes-ajax/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-11-30",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/ajax-20210604.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T17:39:04+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Rheinmetall a dévoilé le concept d’un drone de surface «arsenal»",
+      "url": "https://www.opex360.com/2026/11/30/rheinmetall-devoile-le-concept-dun-drone-de-surface-arsenal/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces navales",
+        "Technologie",
+        "Arsenal Ship",
+        "combat naval",
+        "drone de surface",
+        "dronisation",
+        "frégate",
+        "GMF 140",
+        "MEC 80",
+        "navire arsenal",
+        "Rheinmetall"
+      ],
+      "sourceExcerpt": {
+        "text": "Dans les années 1980, dans le cadre de l’initiative «Navires de combat de surface du XXIe siècle», l’US Navy avait…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-11-30T19:46:33.883691+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/mec80-20261130.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Rheinmetall a dévoilé le concept d’un drone de surface «arsenal» ».",
+        "credit": "Rheinmetall",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/11/30/rheinmetall-devoile-le-concept-dun-drone-de-surface-arsenal/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/11/30/rheinmetall-devoile-le-concept-dun-drone-de-surface-arsenal/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-11-30",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/mec80-20261130.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T14:48:10+00:00",
+      "source": "Ministère britannique de la Défense",
+      "sourceType": "Source officielle",
+      "title": "How we protected the UK and space in October 2026",
+      "url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-october-2026",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Ministère britannique de la Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "sourceExcerpt": {
+        "text": "This report was issued in November 2026 and covers the time period 1 October 2026 to 31 October 2026 inclusive.",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-11-30T19:46:33.883691+00:00",
+      "image": {
+        "src": "https://assets.publishing.service.gov.uk/media/6b0d5fcb44b16eb36a9dc126/s300_NSpOC_GDS_Image_White_Large.png",
+        "kind": "article",
+        "alt": "The National Space Operations Centre is led by the UK Space Agency and UK Space Command in partnership with the Met Office.",
+        "credit": "Ministry of Defence / Crown copyright",
+        "license": "OGL v3",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "sourceUrl": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-october-2026",
+        "provider": "gov-uk",
+        "rightsUrl": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-october-2026",
+        "evidence": "official-editorial-lead",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T14:22:36+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Allemagne devient le seul pays hors des États-Unis à fabriquer le cœur du chasseur furtif américain F-35, avec au moins 400 exemplaires…",
+      "url": "https://www.forum-militaire.fr/lallemagne-devient-le-seul-pays-hors-des-etats-unis-a-fabriquer-le-coeur-du-chasseur-furtif-americain-f-35-avec-au-moins-400-exemplaires-a-la-cle/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Armées de l'air",
+        "avion"
+      ],
+      "sourceExcerpt": {
+        "text": "À Weeze, tout près des Pays-Bas, Rheinmetall a sorti de ses ateliers le premier tronçon central de F-35A fabriqué en…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T14:02:55+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Hellenic Navy’s Second FDI HN Frigate HS Nearchos Reaches Greece",
+      "url": "https://www.navalnews.com/naval-news/2026/11/hellenic-navys-second-fdi-hn-frigate-hs-nearchos-reaches-greece/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "FDI",
+        "FDI HN",
+        "Hellenic Navy"
+      ],
+      "sourceExcerpt": {
+        "text": "The Hellenic Navy's second FDI HN frigate, HS Nearchos (F-602), arrived in Greece on November 30, 2026, welcomed at sea…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-11-30T19:46:33.883691+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/11/FDI-HN-Frigate-HS-Nearchos-1-768x512.jpeg",
+        "kind": "article",
+        "alt": "FDI HN Frigate HS Nearchos",
+        "credit": "The Hellenic Navy's second FDI HN frigate, HS Nearchos (F-602), cuts through rough seas in the Saronic Gulf during her official at-sea reception on November 30, 2026. Photo Credits: Directorate of Information / Hellenic Ministry of National Defence.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/11/hellenic-navys-second-fdi-hn-frigate-hs-nearchos-reaches-greece/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/11/hellenic-navys-second-fdi-hn-frigate-hs-nearchos-reaches-greece/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-11-30",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/11/FDI-HN-Frigate-HS-Nearchos-1.jpeg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T09:29:00+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Unusual Warship Spotted in Major Chinese Shipyard",
+      "url": "https://www.navalnews.com/naval-news/2026/11/unusual-warship-spotted-chinese-shipyard/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Arsenal Ship",
+        "China",
+        "PLAN"
+      ],
+      "sourceExcerpt": {
+        "text": "Satellite imagery reveals an unusual Chinese warship at Shanghai’s Jiangnan Shipyard: A low-profile trimaran fitted with vertical launch cells. The…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-11-30T19:46:33.883691+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/11/China-Trimaran-Shanghai-202611-768x431.jpg",
+        "kind": "article",
+        "alt": "Chinese trimaran arsenal ship artwork",
+        "credit": "Click to Enlarge. Artist’s impression of the new vessel based on satellite imagery. Some details remain unconfirmed, but it is possibly an arsenal ship. Some areas of the hull appear to be designed to fit standard shipping containers.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/11/unusual-warship-spotted-chinese-shipyard/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/11/unusual-warship-spotted-chinese-shipyard/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-11-30",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/11/China-Trimaran-Shanghai-202611.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T08:47:59+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Europe a un nouveau char moyen sur le marché et il n’est malheureusement pas franco-allemand : le CFL-120 Karpat",
+      "url": "https://www.forum-militaire.fr/leurope-a-un-nouveau-char-moyen-sur-le-marche-et-il-nest-malheureusement-pas-franco-allemand-comme-attendu-le-cfl-120-karpat/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées de terre",
+        "char"
+      ],
+      "sourceExcerpt": {
+        "text": "Le CFL-120 Karpat, le symbole de la coopération internationale qui marche pour construire un char. Derrière lui, un montage industriel…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T08:45:40+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "La France dans le noir. Entretien avec Hervé Machenaud",
+      "url": "https://www.revueconflits.com/la-france-dans-le-noir-entretien-avec-herve-machenaud/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Économie, énergies et entreprises",
+        "Entretien",
+        "Energie",
+        "géoéconomie",
+        "Nucléaire"
+      ],
+      "imageCheckedAt": "2026-11-30T19:46:33.883691+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2025/01/nuclear-power-plant-4535760_1280-1.jpg",
+        "kind": "article",
+        "alt": "La France dans le noir. Entretien avec Hervé Machenaud",
+        "credit": "Centrale nucléaire. (C) Unsplash.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/la-france-dans-le-noir-entretien-avec-herve-machenaud/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/la-france-dans-le-noir-entretien-avec-herve-machenaud/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-11-30",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2025/01/nuclear-power-plant-4535760_1280-1.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T07:22:44+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Espagne : la droite remporte les élections",
+      "url": "https://www.revueconflits.com/espagne-la-droite-remporte-les-elections/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Espagne"
+      ],
+      "imageCheckedAt": "2026-11-30T19:46:33.883691+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/11/SIPA_01321104_000008-scaled.jpg",
+        "kind": "article",
+        "alt": "Espagne : la droite remporte les élections",
+        "credit": "Alberto Nunez Feijoo, l//CHINENOUVELLE_XxjpbeE000057_20261130_PEPFN0A001/Credit:CHINE NOUVELLE/SIPA/2611300801",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/espagne-la-droite-remporte-les-elections/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/espagne-la-droite-remporte-les-elections/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-11-30",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/11/SIPA_01321104_000008-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T03:00:37+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "L’ordre au prix fort : l’Espagne entre les balles et les bâillons ?",
+      "url": "https://www.revueconflits.com/lordre-au-prix-fort-lespagne-entre-les-balles-et-les-baillons/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe occidentale",
+        "Espagne"
+      ],
+      "imageCheckedAt": "2026-11-30T19:46:33.883691+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/11/SIPA_sipahub60250832_000018-scaled.jpg",
+        "kind": "article",
+        "alt": "L’ordre au prix fort : l’Espagne entre les balles et les bâillons ?",
+        "credit": "(C) Aaron Heredia / ZUMA Press Wire. 6025 0832 000018",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/lordre-au-prix-fort-lespagne-entre-les-balles-et-les-baillons/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/lordre-au-prix-fort-lespagne-entre-les-balles-et-les-baillons/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-11-30",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/11/SIPA_sipahub60250832_000018-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-11-29",
       "publishedAt": "2026-11-29T14:19:30+00:00",
@@ -3962,7 +4303,7 @@
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-11-29T15:54:10.091070+00:00"
+      "imageCheckedAt": "2026-11-30T19:46:33.883691+00:00"
     },
     {
       "date": "2026-11-20",
@@ -27043,7 +27384,7 @@
       "imageCheckedAt": "2026-11-29T22:56:29.953180+00:00"
     }
   ],
-  "checkedAt": "2026-11-29T22:56:25.068000+00:00",
+  "checkedAt": "2026-11-30T19:46:29.502503+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -27062,7 +27403,7 @@
       {
         "source": "Ministère britannique de la Défense",
         "ok": true,
-        "recentItems": 3,
+        "recentItems": 1,
         "error": null
       },
       {
@@ -27092,13 +27433,13 @@
       {
         "source": "Blablachars",
         "ok": true,
-        "recentItems": 5,
+        "recentItems": 3,
         "error": null
       },
       {
         "source": "Forces Operations Blog",
         "ok": true,
-        "recentItems": 4,
+        "recentItems": 3,
         "error": null
       },
       {
@@ -27110,18 +27451,18 @@
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 9,
+        "recentItems": 7,
         "error": null
       },
       {
         "source": "Areion — Géopolitique",
         "ok": true,
-        "recentItems": 4,
+        "recentItems": 3,
         "error": null
       }
     ],
-    "newItems": 4,
-    "articleImages": 659,
+    "newItems": 10,
+    "articleImages": 667,
     "duplicateHeadlinesSkipped": 0
   }
 }

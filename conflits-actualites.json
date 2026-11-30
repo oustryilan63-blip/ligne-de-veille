@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-11-29T22:56:25.068000+00:00",
+  "checkedAt": "2026-11-30T19:46:29.502503+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -53,10 +53,18 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-11-29T22:56:38.324997+00:00",
-        "updatedAt": "2026-11-29T22:56:38.324997+00:00",
+        "checkedAt": "2026-11-30T19:46:36.272875+00:00",
+        "updatedAt": "2026-11-30T19:46:36.272875+00:00",
         "status": "updated",
         "paragraphs": [
+          {
+            "title": "Dans l’Ukraine occupée, la Russie organise la confiscation des logements des déplacés",
+            "text": "Des milliers d’Ukrainiens qui ont fui l’invasion russe de février 2022 risquent désormais de perdre leur logement. Dans un document publié lundi, l’ONU décrit un arsenal juridique et administratif mis en place par Moscou dans les territoires occupés, qui permet aux autorités de confisquer des biens immobiliers en violation du droit international humanitaire. Plus de 56 000 logements ont déjà été recensés comme étant « sans propriétaire ».",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/11/1159921",
+            "publishedAt": "2026-11-30T12:00:00+00:00"
+          },
           {
             "title": "De l’Ukraine à la Corée au Nord : le camp Songdowon mêlé au scandale des enfants déportés",
             "text": "La Corée du Nord a expulsé l’attaché diplomatique suisse à Pyongyang en réponse à la décision de Berne de sanctionner un camp pour enfants accusé d’aider la Russie dans son programme de déportation et de rééducation forcée d’enfants ukrainiens. L’UE et le Royaume-Uni ont également pris des sanctions contre ce centre géré par le régime nord-coréen, l'un des principaux alliés de la Russie dans sa guerre en Ukraine.",
@@ -64,14 +72,6 @@
             "source": "France 24",
             "url": "https://www.france24.com/fr/asie-pacifique/20261126-de-l-ukraine-a-la-coree-au-nord-le-camp-songdowon-m%C3%AAl%C3%A9-au-scandale-des-enfants-deportes",
             "publishedAt": "2026-11-26T17:38:11+00:00"
-          },
-          {
-            "title": "Ukraine : l’ONU redoute un hiver glacial sous les frappes russes",
-            "text": "À l’approche de l’hiver, les attaques russes contre les infrastructures énergétiques ukrainiennes font craindre une nouvelle aggravation de la crise humanitaire. Devant le Conseil de sécurité, lundi, trois hauts responsables de l’ONU ont alerté sur les conséquences de cette escalade, qui prive des millions de personnes d’électricité, de chauffage et d’eau, tout en perturbant les exportations céréalières et en aggravant la faim bien au-delà des frontières ukrainiennes.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/11/1159891",
-            "publishedAt": "2026-11-23T12:00:00+00:00"
           },
           {
             "title": "Valise nucléaire de Poutine : la mise en scène calculée du Kremlin",
@@ -108,10 +108,18 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-11-29T22:56:38.324997+00:00",
-        "updatedAt": "2026-11-28T15:52:08.663076+00:00",
-        "status": "unchanged",
+        "checkedAt": "2026-11-30T19:46:36.272875+00:00",
+        "updatedAt": "2026-11-30T19:46:36.272875+00:00",
+        "status": "updated",
         "paragraphs": [
+          {
+            "title": "La Chine juge la «réunification» irréversible après les élections locales à Taïwan",
+            "text": "C'est un message que la Chine s'est empressée de délivrer. Deux jours seulement après les élections locales à Taïwan, des garde-côtes chinois ont effectué une nouvelle patrouille ce 30 novembre au large des côtes est de l'île. Le DPP – le parti au pouvoir à Taïwan – a gagné du terrain samedi dernier, doublant le nombre de villes qu'il contrôle.",
+            "truncated": false,
+            "source": "RFI",
+            "url": "https://www.rfi.fr/fr/asie-pacifique/20261130-la-chine-juge-la-r%C3%A9unification-irr%C3%A9versible-apr%C3%A8s-les-%C3%A9lections-locales-%C3%A0-ta%C3%AFwan",
+            "publishedAt": "2026-11-30T18:23:40+00:00"
+          },
           {
             "title": "Taïwan: «Ces élections locales sont regardées comme un test politique pour les présidentielles dans 14 mois»",
             "text": "Élections locales aujourd’hui dans les 22 municipalités et contées taïwanaises où le dépouillement est toujours en cours. La Chine surveille avec des jumelles l'issue du scrutin. À Taipei, la capitale, le candidat du Parti démocrate progressiste, critique de la Chine Puma Shen, vient d’être battu par le maire sortant Chiang Wan-an, plutôt favorable à un rapprochement avec Pékin.",
@@ -127,14 +135,6 @@
             "source": "France 24",
             "url": "https://www.france24.com/fr/asie-pacifique/20261127-%C3%A9lections-%C3%A0-ta%C3%AFwan-duel-serr%C3%A9-%C3%A0-taipei-entre-l-actuel-maire-et-l-outsider-anti-p%C3%A9kin-puma-shen",
             "publishedAt": "2026-11-27T20:19:27+00:00"
-          },
-          {
-            "title": "Taïwan face à une multiplication des incursions navales chinoises",
-            "text": "Taïwan tente de tirer la sonnette d'alarme après la multiplication, ces derniers mois, d'opérations militaires maritimes dans le Pacifique.",
-            "truncated": false,
-            "source": "RFI",
-            "url": "https://www.rfi.fr/fr/asie-pacifique/20261118-ta%C3%AFwan-d%C3%A9nonce-une-multiplication-des-incursions-navales-chinoises",
-            "publishedAt": "2026-11-18T09:12:59+00:00"
           }
         ],
         "sources": [
@@ -179,10 +179,26 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-11-29T22:56:38.324997+00:00",
-        "updatedAt": "2026-11-29T22:56:38.324997+00:00",
+        "checkedAt": "2026-11-30T19:46:36.272875+00:00",
+        "updatedAt": "2026-11-30T19:46:36.272875+00:00",
         "status": "updated",
         "paragraphs": [
+          {
+            "title": "Alors que le cessez-le-feu vacille à Gaza, Israël donne son feu vert à une force internationale",
+            "text": "Plus d’un an après l’adoption du plan de paix américain pour Gaza par le Conseil de sécurité de l’ONU, le gouvernement israélien a signé dimanche un accord ouvrant la voie au déploiement d’une force multinationale dans l’enclave. Cette avancée diplomatique intervient alors que les violations du cessez-le-feu se poursuivent et que les acquis humanitaires de la trêve sont menacés.",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/11/1159922",
+            "publishedAt": "2026-11-30T12:00:00+00:00"
+          },
+          {
+            "title": "Moyen-Orient en direct : les négociations avec le parti de Netanyahu dans une \"impasse\", dit Eisenkot",
+            "text": "Après des tractations infructueuses avec Benjamin Netanyahu, Gadi Eisenkot a déclaré lundi que les négociations en vue de former un gouvernement d'union nationale en Israël étaient dans une \"impasse\". Il a par ailleurs salué l'appel de Donald Trump à ne pas lancer d’attaques contre l'Iran avant qu'Israël ne dispose d'un gouvernement stable. Suivez notre direct.",
+            "truncated": false,
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/moyen-orient/20261130-moyen-orient-en-direct-forces-saoudiennes-houthis-echangent-frappes-yemen-israel-liban-iran",
+            "publishedAt": "2026-11-30T02:58:19+00:00"
+          },
           {
             "title": "Israël autorise le déploiement à Gaza de la force de stabilisation prévue par le cessez-le-feu",
             "text": "Israël autorise un \"déploiement pilote\" de la Force internationale de stabilisation (ISF) prévue par le plan de paix de Donald Trump à Gaza. Ce plan prévoit également un retrait progressif de l'armée israélienne de la bande de Gaza, ce qu'Israël refuse avant le désarmement complet du Hamas.",
@@ -190,14 +206,6 @@
             "source": "France 24",
             "url": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-autorise-le-d%C3%A9ploiement-%C3%A0-gaza-de-la-force-de-stabilisation-pr%C3%A9vue-par-le-cessez-le-feu",
             "publishedAt": "2026-11-29T21:42:24+00:00"
-          },
-          {
-            "title": "Israël : la peine de mort demandée pour la première fois contre un Palestinien",
-            "text": "La peine de mort sera requise lundi par le Parquet militaire israélien à l'encontre Qadri Samara, un Palestinien jugé pour le meurtre du colon franco-israélien Netanel Choukroun en septembre. Il s'agit de la première application de la loi instaurant \"la peine de mort pour les terroristes\", conçue pour ne viser que les Palestiniens et dénoncée par l'ONU et les organisations de droits humains.",
-            "truncated": false,
-            "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-la-peine-de-mort-demand%C3%A9e-pour-la-premi%C3%A8re-fois-contre-un-palestinienl",
-            "publishedAt": "2026-11-29T17:17:34+00:00"
           }
         ],
         "sources": [
