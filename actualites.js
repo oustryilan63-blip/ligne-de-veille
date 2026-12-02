@@ -1,7 +1,538 @@
 window.LDV_NEWS = {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-02",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T00:01:03+00:00",
+      "source": "Ministère britannique de la Défense",
+      "sourceType": "Source officielle",
+      "title": "British AI to strengthen defence and cut government costs",
+      "url": "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Ministère britannique de la Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "sourceExcerpt": {
+        "text": "Minister for AI Kanishka Narayan has announced the first two winners of a scheme which backs British AI companies to…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00",
+      "image": {
+        "src": "https://assets.publishing.service.gov.uk/media/6b0eebf194af88ef407c9bc9/s300_KO2_0492.JPG",
+        "kind": "article",
+        "alt": "(L to R) Will Blyth, Arondite; Meryem Arik, Doubleword; Kanishka Narayan, AI Minister",
+        "credit": "Ministry of Defence / Crown copyright",
+        "license": "OGL v3",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "sourceUrl": "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs",
+        "provider": "gov-uk",
+        "rightsUrl": "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs",
+        "evidence": "official-editorial-lead",
+        "checkedAt": "2026-12-02"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T22:30:06+00:00",
+      "source": "Ministère britannique de la Défense",
+      "sourceType": "Source officielle",
+      "title": "UK launches new military command centre to boost homeland defence",
+      "url": "https://www.gov.uk/government/news/uk-launches-new-military-command-centre-to-boost-homeland-defence",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Ministère britannique de la Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "sourceExcerpt": {
+        "text": "Britain will be better protected from rising hybrid threats as a new command centre launches today to coordinate the military’s…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00",
+      "image": {
+        "src": "https://assets.publishing.service.gov.uk/media/6b0ef7c6d26c7a7acd1d7772/s300_HJC_Ops_Centre.jpg",
+        "kind": "article",
+        "alt": "Military personnel inside the new operations centre.",
+        "credit": "Ministry of Defence / Crown copyright",
+        "license": "OGL v3",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "sourceUrl": "https://www.gov.uk/government/news/uk-launches-new-military-command-centre-to-boost-homeland-defence",
+        "provider": "gov-uk",
+        "rightsUrl": "https://www.gov.uk/government/news/uk-launches-new-military-command-centre-to-boost-homeland-defence",
+        "evidence": "official-editorial-lead",
+        "checkedAt": "2026-12-02"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T21:15:41+00:00",
+      "source": "Blablachars",
+      "sourceType": "Presse spécialisée",
+      "title": "LA POLOGNE A RECU SES DERNIERS M1A2 SEP V3",
+      "url": "https://blablachars.blogspot.com/2026/12/la-pologne-recu-ses-derniers-m1a2-sep-v3.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Blablachars. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "K2",
+        "Leclerc",
+        "M1A1 FEP",
+        "M1A2 SEPV3",
+        "Pologne"
+      ],
+      "sourceExcerpt": {
+        "text": "Un peu plus de cinq ans après l'annonce de leur commande et vingt-trois mois après la livraison des premiers exemplaires,…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00",
+      "image": {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDn5TCjW43O3RBSG5KpXhBciYs_fo_UqJGRkXVbFrayy-3yS2zrU8UFT8wJTz8bgUXJV5JEFHXO19gmeCoR_8TTKWWNhG0TWz9-jjdfZMvteqgW8qEKzQyJ0otdNx2Glk8gSLL-8T3nW_fQYNSyvEND5i0eGjRzqbxTdfkdHxiiXLvWpvJ3lmkrdngJ4s/w1200-h630-p-k-no-nu/M1%20Pologne.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « LA POLOGNE A RECU SES DERNIERS M1A2 SEP V3 ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://blablachars.blogspot.com/2026/12/la-pologne-recu-ses-derniers-m1a2-sep-v3.html",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://blablachars.blogspot.com/2026/12/la-pologne-recu-ses-derniers-m1a2-sep-v3.html",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-02",
+        "assetUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDn5TCjW43O3RBSG5KpXhBciYs_fo_UqJGRkXVbFrayy-3yS2zrU8UFT8wJTz8bgUXJV5JEFHXO19gmeCoR_8TTKWWNhG0TWz9-jjdfZMvteqgW8qEKzQyJ0otdNx2Glk8gSLL-8T3nW_fQYNSyvEND5i0eGjRzqbxTdfkdHxiiXLvWpvJ3lmkrdngJ4s/w1200-h630-p-k-no-nu/M1%20Pologne.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T20:53:47+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "U.S. Stealthy Anti-Ship Missile Program Delivers 500th LRASM",
+      "url": "https://www.navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Anti-ship missile",
+        "LRASM",
+        "US Navy"
+      ],
+      "sourceExcerpt": {
+        "text": "The U.S. Navy has received the 500th AGM-158C LRASM all-up round as NAVAIR advances integration of the anti-ship missile on…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/B2-LRAM-768x427.jpg",
+        "kind": "article",
+        "alt": "B-2 LRASM",
+        "credit": "Tech Sgt. Thomas Barley)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-02",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/B2-LRAM-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T19:40:18+00:00",
+      "source": "Blablachars",
+      "sourceType": "Presse spécialisée",
+      "title": "LE ROSOMAK EN ROUTE VERS LE VIETNAM ?",
+      "url": "https://blablachars.blogspot.com/2026/12/le-rosomak-en-route-vers-le-vietnam.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Blablachars. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "exportation",
+        "Pologne",
+        "Rosomak",
+        "SAFE",
+        "Vietnam"
+      ],
+      "sourceExcerpt": {
+        "text": "Selon plusieurs sources polonaises, le blindé 8x8 polonais Rosomak serait proche d'un premier succès export au Vietnam. Les négociations entre…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00",
+      "image": {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHrR3Rouj-DeE3FkUbY2i1Osp9p118lhv9qkhefzCseO0sLAtD-5rZcwxVTkDxjAT7uzHvQzCCs4qSi4fkJ5zF8zOeFHYHT8mpnvCQDhu5CpCHXKQfYEZbPgXoOcoecfEYKUDxtzdBSsSmc1-YB-xXrHy3f26B7YD3fqyg5MlJ371i2y0kmGXf7_SM8L4/w1200-h630-p-k-no-nu/Tir%20Rosomak.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « LE ROSOMAK EN ROUTE VERS LE VIETNAM ? ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://blablachars.blogspot.com/2026/12/le-rosomak-en-route-vers-le-vietnam.html",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://blablachars.blogspot.com/2026/12/le-rosomak-en-route-vers-le-vietnam.html",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-02",
+        "assetUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHrR3Rouj-DeE3FkUbY2i1Osp9p118lhv9qkhefzCseO0sLAtD-5rZcwxVTkDxjAT7uzHvQzCCs4qSi4fkJ5zF8zOeFHYHT8mpnvCQDhu5CpCHXKQfYEZbPgXoOcoecfEYKUDxtzdBSsSmc1-YB-xXrHy3f26B7YD3fqyg5MlJ371i2y0kmGXf7_SM8L4/w1200-h630-p-k-no-nu/Tir%20Rosomak.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T18:26:08+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le drone de combat collaboratif FQ-42 Vengeance de General Atomics a tiré son premier missile AMRAAM",
+      "url": "https://www.opex360.com/2026/12/01/le-drone-de-combat-collaboratif-fq-42-vengeance-de-general-atomics-a-tire-son-premier-missile-amraam/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Amériques",
+        "Forces aériennes",
+        "AIM-120",
+        "AMRAAM",
+        "CCA",
+        "drone de combat collaboratif",
+        "FQ-42A Vengeance",
+        "FQ-44A Fury",
+        "General Atomics",
+        "missile air-air",
+        "US Air Force"
+      ],
+      "sourceExcerpt": {
+        "text": "En juillet, précédé par le Kizilelma turc et le MQ-28 «Ghost Bat» de Boeing Australia, le FQ-44A «Fury», développé par…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/vengeance-20261201.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le drone de combat collaboratif FQ-42 Vengeance de General Atomics a tiré son premier missile AMRAAM ».",
+        "credit": "General Atomics",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/01/le-drone-de-combat-collaboratif-fq-42-vengeance-de-general-atomics-a-tire-son-premier-missile-amraam/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/01/le-drone-de-combat-collaboratif-fq-42-vengeance-de-general-atomics-a-tire-son-premier-missile-amraam/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-02",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/vengeance-20261201.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T17:29:28+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Berlin et Rome mettent en garde Kiev contre toute extension de la guerre à la mer Baltique et à la Méditerranée",
+      "url": "https://www.opex360.com/2026/12/01/berlin-et-rome-mettent-en-garde-kiev-contre-toute-extension-de-la-guerre-a-la-mer-baltique-et-a-la-mediterranee/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Allemagne",
+        "attaques",
+        "Baltic Leader",
+        "Baltique",
+        "flotte russe",
+        "Friedrich Merz",
+        "Georgia Meloni",
+        "Italie",
+        "Mediterranée",
+        "Russie",
+        "Ulkraine"
+      ],
+      "sourceExcerpt": {
+        "text": "Qu’est-il arrivé au cargo russe Baltic Leader, dont la dernière position connue a été enregistrée en Méditerranée par le site…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/magura-20260324.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Berlin et Rome mettent en garde Kiev contre toute extension de la guerre à la mer Baltique et à la Méditerranée ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/01/berlin-et-rome-mettent-en-garde-kiev-contre-toute-extension-de-la-guerre-a-la-mer-baltique-et-a-la-mediterranee/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/01/berlin-et-rome-mettent-en-garde-kiev-contre-toute-extension-de-la-guerre-a-la-mer-baltique-et-a-la-mediterranee/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-02",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/magura-20260324.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T16:39:32+00:00",
+      "source": "Forces Operations Blog",
+      "sourceType": "Presse spécialisée",
+      "title": "Des nouvelles du HIL",
+      "url": "https://forcesoperations.com/des-nouvelles-du-hil/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forces Operations Blog. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Focus",
+        "Airbus Helicopters",
+        "ALAT",
+        "Guépard",
+        "hélicoptère",
+        "HIL"
+      ],
+      "sourceExcerpt": {
+        "text": "Et de trois. Le troisième prototype d'hélicoptère interarmées léger (HIL) Guépard est en phase d'assemblage à Marignane. À deux ans…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00",
+      "image": {
+        "src": "https://forcesoperations.com/wp-content/uploads/2026/12/Des-nouvelles-du-HIL_001-394x218.png",
+        "kind": "article",
+        "alt": "Image principale de l’article « Des nouvelles du HIL ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://forcesoperations.com/des-nouvelles-du-hil/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://forcesoperations.com/des-nouvelles-du-hil/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-02",
+        "assetUrl": "https://forcesoperations.com/wp-content/uploads/2026/12/Des-nouvelles-du-HIL_001-394x218.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T16:09:29+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "ASELSAN and Chilean Shipbuilder ASMAR Venture into Unmanned Systems",
+      "url": "https://www.navalnews.com/naval-news/2026/12/aselsan-and-chilean-shipbuilder-asmar-venture-into-unmanned-systems/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Aselsan",
+        "USV"
+      ],
+      "sourceExcerpt": {
+        "text": "At EXPONAVAL 2026, ASELSAN strengthens its industrial cooperation in Latin America through a strategic partnership with Chilean shipbuilder ASMAR. ASELSAN…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/ASELSAN_ASMAR_Exponaval_Signing_Ceremony_3-768x576.jpg",
+        "kind": "article",
+        "alt": "ASELSAN and Chilean Shipbuilder ASMAR Venture into Unmanned Systems",
+        "credit": "ASELSAN)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/aselsan-and-chilean-shipbuilder-asmar-venture-into-unmanned-systems/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/aselsan-and-chilean-shipbuilder-asmar-venture-into-unmanned-systems/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-02",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/ASELSAN_ASMAR_Exponaval_Signing_Ceremony_3-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T14:22:55+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "L’armée française teste une idée folle : faire d’un blindé de 25 tonnes le garde du corps du bateau qui le transporte face aux drones",
+      "url": "https://www.forum-militaire.fr/larmee-francaise-teste-une-idee-folle-faire-dun-blinde-de-25-tonnes-le-garde-du-corps-du-bateau-qui-le-transporte-face-aux-drones/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Armées de terre",
+        "Blindé",
+        "France"
+      ],
+      "sourceExcerpt": {
+        "text": "Le 1er régiment étranger de cavalerie a fait tirer le canon de 40 mm d’un blindé Jaguar sur des drones…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T10:19:58+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Au Cameroun, anatomie d’une campagne russe de recrutement en temps réel",
+      "url": "https://www.revueconflits.com/au-cameroun-anatomie-dune-campagne-russe-de-recrutement-en-temps-reel/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Afrique",
+        "Guerre en Ukraine",
+        "Cameroun"
+      ],
+      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2025/03/SIPA_01202377_000006-scaled-e1741964527651.jpg",
+        "kind": "article",
+        "alt": "Au Cameroun, anatomie d’une campagne russe de recrutement en temps réel",
+        "credit": "Un soldat russe du groupe de forces Sever (Nord) inspecte une zone dans la ville de Sudzha, reprise par les forces russes dans le cadre de l'opération militaire russe en Ukraine, dans la région de Koursk, en Russie. Credit:Alexander Kharchenko/SPUT/SIPA/2503140929",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/au-cameroun-anatomie-dune-campagne-russe-de-recrutement-en-temps-reel/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/au-cameroun-anatomie-dune-campagne-russe-de-recrutement-en-temps-reel/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-02",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2025/03/SIPA_01202377_000006-scaled-e1741964527651.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T09:52:29+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "La France sort le grand jeu pour vendre deux frégates à la Belgique avec une promesse rare dans l’industrie militaire : un prix et un…",
+      "url": "https://www.forum-militaire.fr/la-france-sort-le-grand-jeu-pour-vendre-deux-fregates-a-la-belgique-avec-une-promesse-rare-dans-lindustrie-militaire-un-prix-et-un-delai-fermes/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Industrie",
+        "Marines militaires",
+        "contrat",
+        "navire"
+      ],
+      "sourceExcerpt": {
+        "text": "Naval Group propose de livrer à la Marine belge une première frégate de défense et d’intervention (FDI) dès 2030, à…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T07:50:49+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Élections locales à Taïwan : les enjeux pour la Chine",
+      "url": "https://www.revueconflits.com/elections-locales-a-taiwan-les-enjeux-pour-la-chine/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Asie",
+        "Chine",
+        "Taïwan"
+      ],
+      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2025/10/SIPA_ap22990999_000001-scaled-e1760980339585.jpg",
+        "kind": "article",
+        "alt": "Élections locales à Taïwan : les enjeux pour la Chine",
+        "credit": "Cheng Li-wun prononce un discours après avoir remporté l'élection à la présidence du Kuomintan (AP Photo/Chiang Ying-ying)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/elections-locales-a-taiwan-les-enjeux-pour-la-chine/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/elections-locales-a-taiwan-les-enjeux-pour-la-chine/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-02",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2025/10/SIPA_ap22990999_000001-scaled-e1760980339585.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T06:54:49+00:00",
+      "source": "Areion — Géopolitique",
+      "sourceType": "Presse spécialisée",
+      "title": "Le recensement de la population irakienne : un enjeu de pouvoir",
+      "url": "https://www.areion24.news/2026/12/01/le-recensement-de-la-population-irakienne-un-enjeu-de-pouvoir/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Areion — Géopolitique. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Magazine Moyen-Orient"
+      ],
+      "themes": [
+        "Géopolitique"
+      ],
+      "sourceExcerpt": {
+        "text": "Le premier recensement de la population irakienne depuis 1987 s’est tenu en novembre 2024. Le précédent, réalisé sous ­Saddam ­Hussein…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00",
+      "image": {
+        "src": "https://www.areion24.news/wp-content/uploads/2026/11/DSC01261.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le recensement de la population irakienne : un enjeu de pouvoir ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.areion24.news/2026/12/01/le-recensement-de-la-population-irakienne-un-enjeu-de-pouvoir/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.areion24.news/2026/12/01/le-recensement-de-la-population-irakienne-un-enjeu-de-pouvoir/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-02",
+        "assetUrl": "https://www.areion24.news/wp-content/uploads/2026/11/DSC01261.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T02:36:11+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Podcast – Géopolitique de Rome",
+      "url": "https://www.revueconflits.com/podcast-geopolitique-de-rome/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Podcasts",
+        "Podcasts Antiquité",
+        "Podcasts Europe",
+        "Podcasts Philosophie & Littérature",
+        "Italie"
+      ],
+      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2025/06/74-Rome-scaled.jpeg",
+        "kind": "article",
+        "alt": "Podcast – Géopolitique de Rome",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/podcast-geopolitique-de-rome/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/podcast-geopolitique-de-rome/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-02",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2025/06/74-Rome-scaled.jpeg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-11-30",
       "publishedAt": "2026-11-30T18:49:30+00:00",
@@ -2935,7 +3466,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-11-29T22:56:29.953180+00:00"
+      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00"
     },
     {
       "date": "2026-11-23",
@@ -4303,7 +4834,7 @@ window.LDV_NEWS = {
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-11-30T19:46:33.883691+00:00"
+      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00"
     },
     {
       "date": "2026-11-20",
@@ -19427,7 +19958,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-11-29T22:56:29.953180+00:00"
+      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00"
     },
     {
       "date": "2026-10-23",
@@ -19440,7 +19971,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-11-29T22:56:29.953180+00:00"
+      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00"
     },
     {
       "date": "2026-10-22",
@@ -20064,7 +20595,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-11-29T22:56:29.953180+00:00"
+      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00"
     },
     {
       "date": "2026-10-21",
@@ -27167,7 +27698,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-11-29T22:56:29.953180+00:00"
+      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00"
     },
     {
       "date": "2026-10-07",
@@ -27381,10 +27912,10 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-11-29T22:56:29.953180+00:00"
+      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00"
     }
   ],
-  "checkedAt": "2026-11-30T19:46:29.502503+00:00",
+  "checkedAt": "2026-12-02T03:42:44.190760+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -27397,13 +27928,13 @@ window.LDV_NEWS = {
       {
         "source": "Sénat — Défense",
         "ok": true,
-        "recentItems": 1,
+        "recentItems": 0,
         "error": null
       },
       {
         "source": "Ministère britannique de la Défense",
         "ok": true,
-        "recentItems": 1,
+        "recentItems": 4,
         "error": null
       },
       {
@@ -27433,7 +27964,7 @@ window.LDV_NEWS = {
       {
         "source": "Blablachars",
         "ok": true,
-        "recentItems": 3,
+        "recentItems": 5,
         "error": null
       },
       {
@@ -27451,7 +27982,7 @@ window.LDV_NEWS = {
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 7,
+        "recentItems": 5,
         "error": null
       },
       {
@@ -27461,8 +27992,8 @@ window.LDV_NEWS = {
         "error": null
       }
     ],
-    "newItems": 10,
-    "articleImages": 667,
+    "newItems": 15,
+    "articleImages": 680,
     "duplicateHeadlinesSkipped": 0
   }
 };

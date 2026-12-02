@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-11-30T19:46:29.502503+00:00",
+  "checkedAt": "2026-12-02T03:42:44.190760+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -53,10 +53,18 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-11-30T19:46:36.272875+00:00",
-        "updatedAt": "2026-11-30T19:46:36.272875+00:00",
+        "checkedAt": "2026-12-02T03:42:54.506877+00:00",
+        "updatedAt": "2026-12-02T03:42:54.506877+00:00",
         "status": "updated",
         "paragraphs": [
+          {
+            "title": "De Khartoum à Kharkiv, la lutte contre le VIH ne désarme pas",
+            "text": "Au Soudan, la guerre fait vaciller le système de santé et menace l'accès aux traitements contre le VIH. En Ukraine, un ancien combattant séropositif raconte comment il a tenu sur le front sans jamais renoncer à se soigner. De Khartoum à Kharkiv, deux conflits, deux trajectoires, un même combat : empêcher la guerre de condamner les personnes vivant avec le VIH.",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159928",
+            "publishedAt": "2026-12-01T12:00:00+00:00"
+          },
           {
             "title": "Dans l’Ukraine occupée, la Russie organise la confiscation des logements des déplacés",
             "text": "Des milliers d’Ukrainiens qui ont fui l’invasion russe de février 2022 risquent désormais de perdre leur logement. Dans un document publié lundi, l’ONU décrit un arsenal juridique et administratif mis en place par Moscou dans les territoires occupés, qui permet aux autorités de confisquer des biens immobiliers en violation du droit international humanitaire. Plus de 56 000 logements ont déjà été recensés comme étant « sans propriétaire ».",
@@ -72,14 +80,6 @@
             "source": "France 24",
             "url": "https://www.france24.com/fr/asie-pacifique/20261126-de-l-ukraine-a-la-coree-au-nord-le-camp-songdowon-m%C3%AAl%C3%A9-au-scandale-des-enfants-deportes",
             "publishedAt": "2026-11-26T17:38:11+00:00"
-          },
-          {
-            "title": "Valise nucléaire de Poutine : la mise en scène calculée du Kremlin",
-            "text": "Une vidéo largement relayée ces deux derniers jours montre l’aide de camp de Vladimir Poutine porter la valise nucléaire en marge de la rencontre trilatérale en Chine. Une séquence authentique mise en avant par la Russie pour menacer directement les alliés de l’Ukraine.",
-            "truncated": false,
-            "source": "France 24",
-            "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261120-valise-nucl%C3%A9aire-de-poutine-la-mise-en-sc%C3%A8ne-calcul%C3%A9e-du-kremlin",
-            "publishedAt": "2026-11-20T21:31:51+00:00"
           }
         ],
         "sources": [
@@ -95,8 +95,16 @@
       }
     },
     "taiwan-detroit-tensions": {
-      "changedAt": "2026-11-28T22:37:47.925865+00:00",
+      "changedAt": "2026-12-02T03:42:44.190760+00:00",
       "items": [
+        {
+          "title": "Élections locales à Taïwan : les enjeux pour la Chine",
+          "url": "https://www.revueconflits.com/elections-locales-a-taiwan-les-enjeux-pour-la-chine/",
+          "source": "Revue Conflits",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-12-01T07:50:49+00:00",
+          "language": "fr"
+        },
         {
           "title": "French Navy Trains with Philippine Coast Guard Ship from Taiwan",
           "url": "https://www.navalnews.com/naval-news/2026/11/french-navy-trains-with-philippine-coast-guard-ship-from-taiwan/",
@@ -108,9 +116,9 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-11-30T19:46:36.272875+00:00",
+        "checkedAt": "2026-12-02T03:42:54.506877+00:00",
         "updatedAt": "2026-11-30T19:46:36.272875+00:00",
-        "status": "updated",
+        "status": "unchanged",
         "paragraphs": [
           {
             "title": "La Chine juge la «réunification» irréversible après les élections locales à Taïwan",
@@ -150,7 +158,7 @@
       }
     },
     "moyen-orient-conflits": {
-      "changedAt": "2026-11-19T16:07:02.331827+00:00",
+      "changedAt": "2026-12-02T03:42:44.190760+00:00",
       "items": [
         {
           "title": "L’Iran et la stratégie de l’anaconda",
@@ -167,22 +175,30 @@
           "sourceType": "Presse spécialisée",
           "publishedAt": "2026-11-18T16:40:13+00:00",
           "language": "fr"
-        },
-        {
-          "title": "L’Irak ordonne à l’armée d’entrer dans le bastion d’une faction pro-Iran",
-          "url": "https://www.revueconflits.com/lirak-ordonne-a-larmee-dentrer-dans-le-bastion-dune-faction-pro-iran/",
-          "source": "Revue Conflits",
-          "sourceType": "Presse spécialisée",
-          "publishedAt": "2026-11-18T02:41:20+00:00",
-          "language": "fr"
         }
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-11-30T19:46:36.272875+00:00",
-        "updatedAt": "2026-11-30T19:46:36.272875+00:00",
+        "checkedAt": "2026-12-02T03:42:54.506877+00:00",
+        "updatedAt": "2026-12-02T03:42:54.506877+00:00",
         "status": "updated",
         "paragraphs": [
+          {
+            "title": "Liban : l'ONU dénonce de probables \"crimes contre l'humanité\" commis par Israël",
+            "text": "L'ONU a accusé Israël d'avoir probablement commis des crimes de guerre et des crimes contre l'humanité au Liban, appelant à des enquêtes et à une action internationale pour mettre fin à l'\"impunité\". \"Il existe des motifs raisonnables de croire qu'Israël a commis des crimes de guerre et que certains de ses agissements pourraient constituer des crimes contre l'humanité\", a indiqué le haut-commissariat de l'ONU aux droits de l'homme.",
+            "truncated": false,
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-liban-l-onu-d%C3%A9nonce-de-probables-crimes-contre-l-humanit%C3%A9-commis-par-isra%C3%ABl",
+            "publishedAt": "2026-12-01T16:55:25+00:00"
+          },
+          {
+            "title": "Cisjordanie occupée : deux églises et un monastère visés par des attaques de colons israéliens",
+            "text": "Mardi, des colons israéliens ⁠ont incendié trois lieux de culte chrétiens dans les villages de Taybeh et d'Aboud, en Cisjordanie occupée. Il s'agit de la dernière attaque en date perpétrée par des colons ‌dans le territoire occupé, où l'on constate une recrudescence des violences visant les sites religieux.",
+            "truncated": false,
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/moyen-orient/20261201-cisjordanie-occup%C3%A9e-deux-%C3%A9glises-vis%C3%A9es-par-des-attaques-de-colons-isra%C3%A9liens",
+            "publishedAt": "2026-12-01T09:50:32+00:00"
+          },
           {
             "title": "Alors que le cessez-le-feu vacille à Gaza, Israël donne son feu vert à une force internationale",
             "text": "Plus d’un an après l’adoption du plan de paix américain pour Gaza par le Conseil de sécurité de l’ONU, le gouvernement israélien a signé dimanche un accord ouvrant la voie au déploiement d’une force multinationale dans l’enclave. Cette avancée diplomatique intervient alors que les violations du cessez-le-feu se poursuivent et que les acquis humanitaires de la trêve sont menacés.",
@@ -190,22 +206,6 @@
             "source": "ONU Info",
             "url": "https://news.un.org/feed/view/fr/story/2026/11/1159922",
             "publishedAt": "2026-11-30T12:00:00+00:00"
-          },
-          {
-            "title": "Moyen-Orient en direct : les négociations avec le parti de Netanyahu dans une \"impasse\", dit Eisenkot",
-            "text": "Après des tractations infructueuses avec Benjamin Netanyahu, Gadi Eisenkot a déclaré lundi que les négociations en vue de former un gouvernement d'union nationale en Israël étaient dans une \"impasse\". Il a par ailleurs salué l'appel de Donald Trump à ne pas lancer d’attaques contre l'Iran avant qu'Israël ne dispose d'un gouvernement stable. Suivez notre direct.",
-            "truncated": false,
-            "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261130-moyen-orient-en-direct-forces-saoudiennes-houthis-echangent-frappes-yemen-israel-liban-iran",
-            "publishedAt": "2026-11-30T02:58:19+00:00"
-          },
-          {
-            "title": "Israël autorise le déploiement à Gaza de la force de stabilisation prévue par le cessez-le-feu",
-            "text": "Israël autorise un \"déploiement pilote\" de la Force internationale de stabilisation (ISF) prévue par le plan de paix de Donald Trump à Gaza. Ce plan prévoit également un retrait progressif de l'armée israélienne de la bande de Gaza, ce qu'Israël refuse avant le désarmement complet du Hamas.",
-            "truncated": false,
-            "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-autorise-le-d%C3%A9ploiement-%C3%A0-gaza-de-la-force-de-stabilisation-pr%C3%A9vue-par-le-cessez-le-feu",
-            "publishedAt": "2026-11-29T21:42:24+00:00"
           }
         ],
         "sources": [
