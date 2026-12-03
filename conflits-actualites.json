@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-02T03:42:44.190760+00:00",
+  "checkedAt": "2026-12-03T08:22:39.882813+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -53,26 +53,10 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-02T03:42:54.506877+00:00",
-        "updatedAt": "2026-12-02T03:42:54.506877+00:00",
+        "checkedAt": "2026-12-03T08:22:55.890464+00:00",
+        "updatedAt": "2026-12-03T08:22:55.890464+00:00",
         "status": "updated",
         "paragraphs": [
-          {
-            "title": "De Khartoum à Kharkiv, la lutte contre le VIH ne désarme pas",
-            "text": "Au Soudan, la guerre fait vaciller le système de santé et menace l'accès aux traitements contre le VIH. En Ukraine, un ancien combattant séropositif raconte comment il a tenu sur le front sans jamais renoncer à se soigner. De Khartoum à Kharkiv, deux conflits, deux trajectoires, un même combat : empêcher la guerre de condamner les personnes vivant avec le VIH.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159928",
-            "publishedAt": "2026-12-01T12:00:00+00:00"
-          },
-          {
-            "title": "Dans l’Ukraine occupée, la Russie organise la confiscation des logements des déplacés",
-            "text": "Des milliers d’Ukrainiens qui ont fui l’invasion russe de février 2022 risquent désormais de perdre leur logement. Dans un document publié lundi, l’ONU décrit un arsenal juridique et administratif mis en place par Moscou dans les territoires occupés, qui permet aux autorités de confisquer des biens immobiliers en violation du droit international humanitaire. Plus de 56 000 logements ont déjà été recensés comme étant « sans propriétaire ».",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/11/1159921",
-            "publishedAt": "2026-11-30T12:00:00+00:00"
-          },
           {
             "title": "De l’Ukraine à la Corée au Nord : le camp Songdowon mêlé au scandale des enfants déportés",
             "text": "La Corée du Nord a expulsé l’attaché diplomatique suisse à Pyongyang en réponse à la décision de Berne de sanctionner un camp pour enfants accusé d’aider la Russie dans son programme de déportation et de rééducation forcée d’enfants ukrainiens. L’UE et le Royaume-Uni ont également pris des sanctions contre ce centre géré par le régime nord-coréen, l'un des principaux alliés de la Russie dans sa guerre en Ukraine.",
@@ -80,12 +64,20 @@
             "source": "France 24",
             "url": "https://www.france24.com/fr/asie-pacifique/20261126-de-l-ukraine-a-la-coree-au-nord-le-camp-songdowon-m%C3%AAl%C3%A9-au-scandale-des-enfants-deportes",
             "publishedAt": "2026-11-26T17:38:11+00:00"
+          },
+          {
+            "title": "Valise nucléaire de Poutine : la mise en scène calculée du Kremlin",
+            "text": "Une vidéo largement relayée ces deux derniers jours montre l’aide de camp de Vladimir Poutine porter la valise nucléaire en marge de la rencontre trilatérale en Chine. Une séquence authentique mise en avant par la Russie pour menacer directement les alliés de l’Ukraine.",
+            "truncated": false,
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261120-valise-nucl%C3%A9aire-de-poutine-la-mise-en-sc%C3%A8ne-calcul%C3%A9e-du-kremlin",
+            "publishedAt": "2026-11-20T21:31:51+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": true
+            "ok": false
           },
           {
             "source": "France 24",
@@ -116,7 +108,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-02T03:42:54.506877+00:00",
+        "checkedAt": "2026-12-03T08:22:55.890464+00:00",
         "updatedAt": "2026-11-30T19:46:36.272875+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -158,7 +150,7 @@
       }
     },
     "moyen-orient-conflits": {
-      "changedAt": "2026-12-02T03:42:44.190760+00:00",
+      "changedAt": "2026-12-03T08:22:39.882813+00:00",
       "items": [
         {
           "title": "L’Iran et la stratégie de l’anaconda",
@@ -167,29 +159,21 @@
           "sourceType": "Presse spécialisée",
           "publishedAt": "2026-11-19T13:59:33+00:00",
           "language": "fr"
-        },
-        {
-          "title": "Le détroit de Bab el-Mandeb et la mer Rouge : des espaces stratégiques et conflictuels",
-          "url": "https://www.areion24.news/2026/11/18/le-detroit-de-bab-el-mandeb-et-la-mer-rouge-des-espaces-strategiques-et-conflictuels/",
-          "source": "Areion — Géopolitique",
-          "sourceType": "Presse spécialisée",
-          "publishedAt": "2026-11-18T16:40:13+00:00",
-          "language": "fr"
         }
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-02T03:42:54.506877+00:00",
-        "updatedAt": "2026-12-02T03:42:54.506877+00:00",
+        "checkedAt": "2026-12-03T08:22:55.890464+00:00",
+        "updatedAt": "2026-12-03T08:22:55.890464+00:00",
         "status": "updated",
         "paragraphs": [
           {
-            "title": "Liban : l'ONU dénonce de probables \"crimes contre l'humanité\" commis par Israël",
-            "text": "L'ONU a accusé Israël d'avoir probablement commis des crimes de guerre et des crimes contre l'humanité au Liban, appelant à des enquêtes et à une action internationale pour mettre fin à l'\"impunité\". \"Il existe des motifs raisonnables de croire qu'Israël a commis des crimes de guerre et que certains de ses agissements pourraient constituer des crimes contre l'humanité\", a indiqué le haut-commissariat de l'ONU aux droits de l'homme.",
+            "title": "Moyen-Orient en direct : Houthis et Saoudiens s'accusent de nouvelles frappes sur leurs capitales",
+            "text": "Les Houthis du Yémen et les autorités saoudiennes ont fait état jeudi de nouvelles frappes dans la nuit sur leurs capitales respectives, avec quatre blessés légers recensés à Riyad. L'armée gouvernementale yéménite a de son côté affirmé qu'une frappe de drone houthie contre un camp de déplacés dans la province de Lahj, dans le sud du pays, avait tué quatre enfants d'une même famille. Suivez notre direct.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-liban-l-onu-d%C3%A9nonce-de-probables-crimes-contre-l-humanit%C3%A9-commis-par-isra%C3%ABl",
-            "publishedAt": "2026-12-01T16:55:25+00:00"
+            "url": "https://www.france24.com/fr/moyen-orient/20261203-en-direct-moyen-orient-arabie-saoudite-intercepte-missile-houthi-yemen-iran-israel-liban",
+            "publishedAt": "2026-12-03T03:18:56+00:00"
           },
           {
             "title": "Cisjordanie occupée : deux églises et un monastère visés par des attaques de colons israéliens",
@@ -198,20 +182,12 @@
             "source": "France 24",
             "url": "https://www.france24.com/fr/moyen-orient/20261201-cisjordanie-occup%C3%A9e-deux-%C3%A9glises-vis%C3%A9es-par-des-attaques-de-colons-isra%C3%A9liens",
             "publishedAt": "2026-12-01T09:50:32+00:00"
-          },
-          {
-            "title": "Alors que le cessez-le-feu vacille à Gaza, Israël donne son feu vert à une force internationale",
-            "text": "Plus d’un an après l’adoption du plan de paix américain pour Gaza par le Conseil de sécurité de l’ONU, le gouvernement israélien a signé dimanche un accord ouvrant la voie au déploiement d’une force multinationale dans l’enclave. Cette avancée diplomatique intervient alors que les violations du cessez-le-feu se poursuivent et que les acquis humanitaires de la trêve sont menacés.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/11/1159922",
-            "publishedAt": "2026-11-30T12:00:00+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": true
+            "ok": false
           },
           {
             "source": "France 24",

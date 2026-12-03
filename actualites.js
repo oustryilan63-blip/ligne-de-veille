@@ -1,7 +1,392 @@
 window.LDV_NEWS = {
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T02:59:30+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Génocide : le dirigeant birman rejette les exigences « inappropriées » de la CIJ",
+      "url": "https://www.revueconflits.com/genocide-le-dirigeant-birman-rejette-les-exigences-inappropriees-de-la-cij/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Asie",
+        "Abonné",
+        "Birmanie"
+      ],
+      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2025/03/AFP__20250310__36ZH7H6__v1__PNGRetina__LOpiumEnBirmanie.png",
+        "kind": "article",
+        "alt": "Génocide : le dirigeant birman rejette les exigences « inappropriées » de la CIJ",
+        "credit": "Birmanie et production de drogues (c) AFP",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/genocide-le-dirigeant-birman-rejette-les-exigences-inappropriees-de-la-cij/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/genocide-le-dirigeant-birman-rejette-les-exigences-inappropriees-de-la-cij/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-03",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2025/03/AFP__20250310__36ZH7H6__v1__PNGRetina__LOpiumEnBirmanie.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T02:28:59+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Les élections de mi-mandat peuvent-elles faire dérailler le boom de l’IA ?",
+      "url": "https://www.revueconflits.com/les-elections-de-mi-mandat-peuvent-elles-faire-derailler-le-boom-de-lia/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Économie, énergies et entreprises",
+        "Abonné",
+        "géoéconomie"
+      ],
+      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/10/cash-macanaya-X9Cemmq4YjM-unsplash-e1793227895818.jpg",
+        "kind": "article",
+        "alt": "Les élections de mi-mandat peuvent-elles faire dérailler le boom de l’IA ?",
+        "credit": "Cash Macanaya",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/les-elections-de-mi-mandat-peuvent-elles-faire-derailler-le-boom-de-lia/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/les-elections-de-mi-mandat-peuvent-elles-faire-derailler-le-boom-de-lia/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-03",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/10/cash-macanaya-X9Cemmq4YjM-unsplash-e1793227895818.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T22:11:53+00:00",
+      "source": "Blablachars",
+      "sourceType": "Presse spécialisée",
+      "title": "APRES LE VT-4, LE VT-4A1, PLACE AU VT-4B !",
+      "url": "https://blablachars.blogspot.com/2026/12/apres-le-vt-4-le-vt-4a1-place-au-vt-4b.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Blablachars. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Chine",
+        "exportation",
+        "NORINCO",
+        "Thaïlande",
+        "VT-4",
+        "VT-4A1",
+        "VT-4B",
+        "Zuhai Air Show"
+      ],
+      "sourceExcerpt": {
+        "text": "L'édition 2026 du Zuhai Air Show qui doit s'ouvrir le 7 décembre devrait permettre de découvrir la dernière évolution du…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00",
+      "image": {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHJB-hzR37xlGWuXFyTzwRfA-_rk01s9oVTZXNQmho7VcVU2T766z1oZ0ET9KeuQv7uLXLKkfBYMb3FJ2SYpA6cSGK3oNd-eSgJdM0FL6rh2i8mPESpJ1egXuCwJ-_KYKkF7d5lfcUTYXQGlpM79BQKAc4ckKEX40Qm5d5ptqSmXH27UizB-m9k4kUdi8/w1200-h630-p-k-no-nu/VT-4B%202.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « APRES LE VT-4, LE VT-4A1, PLACE AU VT-4B ! ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://blablachars.blogspot.com/2026/12/apres-le-vt-4-le-vt-4a1-place-au-vt-4b.html",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://blablachars.blogspot.com/2026/12/apres-le-vt-4-le-vt-4a1-place-au-vt-4b.html",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-03",
+        "assetUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHJB-hzR37xlGWuXFyTzwRfA-_rk01s9oVTZXNQmho7VcVU2T766z1oZ0ET9KeuQv7uLXLKkfBYMb3FJ2SYpA6cSGK3oNd-eSgJdM0FL6rh2i8mPESpJ1egXuCwJ-_KYKkF7d5lfcUTYXQGlpM79BQKAc4ckKEX40Qm5d5ptqSmXH27UizB-m9k4kUdi8/w1200-h630-p-k-no-nu/VT-4B%202.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T18:36:48+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "La ministre des Armées va visiter la chaîne d’assemblage du Falcon 10X, pourtant écarté du programme PATMAR futur",
+      "url": "https://www.opex360.com/2026/12/02/la-ministre-des-armees-va-visiter-la-chaine-dassemblage-du-falcon-10x-pourtant-ecarte-du-programme-patmar-futur/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces navales",
+        "Catherine Vautrin",
+        "Dassault Aviation",
+        "Falcon 10X",
+        "Marine Nationale",
+        "ministre des Armées",
+        "PATMAR futur"
+      ],
+      "sourceExcerpt": {
+        "text": "En février 2025, Airbus fit savoir que la Direction générale de l’armement [DGA] avait retenu son A321XLR pour développer un…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/falcon10x-20210723.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « La ministre des Armées va visiter la chaîne d’assemblage du Falcon 10X, pourtant écarté du programme PATMAR futur ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/02/la-ministre-des-armees-va-visiter-la-chaine-dassemblage-du-falcon-10x-pourtant-ecarte-du-programme-patmar-futur/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/02/la-ministre-des-armees-va-visiter-la-chaine-dassemblage-du-falcon-10x-pourtant-ecarte-du-programme-patmar-futur/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-03",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/falcon10x-20210723.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T18:33:18+00:00",
+      "source": "Forces Operations Blog",
+      "sourceType": "Presse spécialisée",
+      "title": "Treillis et protection balistique : plus de 700 M€ pour habiller les armées françaises",
+      "url": "https://forcesoperations.com/treillis-et-protection-balistique-plus-de-700-me-pour-habiller-les-armees-francaises/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forces Operations Blog. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualités",
+        "SCA",
+        "soutien"
+      ],
+      "sourceExcerpt": {
+        "text": "De pied en cap et la protection en prime. Coup sur coup, le Service du commissariat des armées (SCA) vient…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00",
+      "image": {
+        "src": "https://forcesoperations.com/wp-content/uploads/2026/12/Treillis-et-protection-balistique-plus-de-700-ME-pour-habiller-les-armees-francaises_001-394x218.png",
+        "kind": "article",
+        "alt": "Image principale de l’article « Treillis et protection balistique : plus de 700 M€ pour habiller les armées françaises ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://forcesoperations.com/treillis-et-protection-balistique-plus-de-700-me-pour-habiller-les-armees-francaises/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://forcesoperations.com/treillis-et-protection-balistique-plus-de-700-me-pour-habiller-les-armees-francaises/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-03",
+        "assetUrl": "https://forcesoperations.com/wp-content/uploads/2026/12/Treillis-et-protection-balistique-plus-de-700-ME-pour-habiller-les-armees-francaises_001-394x218.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T18:03:30+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Tridentis Unveils Clean-Sheet ‘SUPER FRIGATE’ Concept at WorkBoat Show",
+      "url": "https://www.navalnews.com/naval-news/2026/12/tridentis-unveils-super-frigate-workboat-show/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Frigate",
+        "US Navy"
+      ],
+      "sourceExcerpt": {
+        "text": "U.S. firm Tridentis unveiled its clean-sheet SUPER FRIGATE warship concept at WorkBoat Show 2026, pitching an 8,878-ton American-built combatant. The…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/Tridentis-SUPER-FRIGATE-1-768x411.jpg",
+        "kind": "article",
+        "alt": "Tridentis SUPER FRIGATE",
+        "credit": "Chris Cavas)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/tridentis-unveils-super-frigate-workboat-show/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/tridentis-unveils-super-frigate-workboat-show/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-03",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/Tridentis-SUPER-FRIGATE-1-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T17:51:24+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "La Marine nationale a créé sa première flottille de drones navals",
+      "url": "https://www.opex360.com/2026/12/02/la-marine-nationale-a-cree-sa-premiere-flottille-de-drones-navals/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces navales",
+        "amiral Cluzel",
+        "Brest",
+        "drone",
+        "drone de surface",
+        "dronisation",
+        "FADN",
+        "Flottille Atlantique de Drones Navals",
+        "Marine Nationale"
+      ],
+      "sourceExcerpt": {
+        "text": "Depuis 2024, la Flottille 36F, basée à Hyères [Var] est chargée de mettre en œuvre tous les six drones aériens…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/slamf-20200529.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « La Marine nationale a créé sa première flottille de drones navals ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/02/la-marine-nationale-a-cree-sa-premiere-flottille-de-drones-navals/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/02/la-marine-nationale-a-cree-sa-premiere-flottille-de-drones-navals/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-03",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/slamf-20200529.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T14:45:47+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Hanwha Ocean Unveils OCEAN 2000 LAFKEN Submarine and FRIGATE 4000 at ExpoNaval 2026",
+      "url": "https://www.navalnews.com/naval-news/2026/12/hanwha-ocean-unveils-ocean-2000-frigate-4000-exponaval-2026/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Chile",
+        "Frigate",
+        "Hanwha Ocean",
+        "Submarine"
+      ],
+      "sourceExcerpt": {
+        "text": "Hanwha Ocean unveils the OCEAN 2000 LAFKEN lithium-ion submarine and FRIGATE 4000 surface combatant at ExpoNaval 2026 in Santiago, Chile…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/OCEAN-2000-LAFKEN-Submarine-768x432.jpg",
+        "kind": "article",
+        "alt": "OCEAN 2000 LAFKEN Submarine",
+        "credit": "Hanwha Ocean image",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/hanwha-ocean-unveils-ocean-2000-frigate-4000-exponaval-2026/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/hanwha-ocean-unveils-ocean-2000-frigate-4000-exponaval-2026/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-03",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/OCEAN-2000-LAFKEN-Submarine-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T14:05:47+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "La marine chinoise sort de l’ombre son hélicoptère sans pilote, déjà aperçu sur un porte-hélicoptères d’assaut, mais dont elle garde…",
+      "url": "https://www.forum-militaire.fr/la-marine-chinoise-sort-de-lombre-son-helicoptere-sans-pilote-deja-apercu-sur-un-porte-helicopteres-dassaut-mais-dont-elle-garde-toutes-les-performances-secretes/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Armées de l'air",
+        "drone"
+      ],
+      "sourceExcerpt": {
+        "text": "La marine chinoise exposera du 7 au 13 décembre, au salon Airshow China de Zhuhai, son hélicoptère sans pilote WZ-2,…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T13:34:14+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Chine : un siècle après les premières ordinations",
+      "url": "https://www.revueconflits.com/chine-un-siecle-apres-les-premieres-ordinations/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Religions et Géopolitique",
+        "Abonné",
+        "Chine",
+        "Christianisme",
+        "Vatican"
+      ],
+      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/02/SIPA_sipahub60117579_000011-scaled.jpg",
+        "kind": "article",
+        "alt": "Chine : un siècle après les premières ordinations",
+        "credit": "Léon XIV Â©EvandroInetti_via ZUMA Wire (Credit Image: © Evandro Inetti/ZUMA Press Wire)/20260208_zaf_i15_011/ZEUS/2602081402",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/chine-un-siecle-apres-les-premieres-ordinations/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/chine-un-siecle-apres-les-premieres-ordinations/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-03",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/02/SIPA_sipahub60117579_000011-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T09:41:48+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Après la France, c’est avec le Royaume-Uni que l’Allemagne risque de se heurter à la délicate question du partage industriel de son futur…",
+      "url": "https://www.forum-militaire.fr/les-representants-des-salaries-dairbus-refusent-le-gcap/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées de l'air",
+        "avion"
+      ],
+      "sourceExcerpt": {
+        "text": "Six mois après avoir fait dérailler le SCAF avec la France sur la brique NGF, Berlin ne sait toujours pas…",
+        "kind": "feed-excerpt"
+      }
+    },
     {
       "date": "2026-12-02",
       "publishedAt": "2026-12-02T00:01:03+00:00",
@@ -31,6 +416,19 @@ window.LDV_NEWS = {
         "evidence": "official-editorial-lead",
         "checkedAt": "2026-12-02"
       }
+    },
+    {
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-01T23:00:00+00:00",
+      "source": "Sénat — Défense",
+      "sourceType": "Source officielle",
+      "title": "Accord France - Moldova (défense) - Texte de la commission n° 214",
+      "url": "https://www.senat.fr/leg/pjl26-214.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00"
     },
     {
       "date": "2026-12-01",
@@ -531,6 +929,36 @@ window.LDV_NEWS = {
         "checkedAt": "2026-12-02",
         "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2025/06/74-Rome-scaled.jpeg",
         "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T00:01:00+00:00",
+      "source": "Ministère britannique de la Défense",
+      "sourceType": "Source officielle",
+      "title": "Major defence investment summit brings total private investment into UK defence this year to £16 billion",
+      "url": "https://www.gov.uk/government/news/major-defence-investment-summit-brings-total-private-investment-into-uk-defence-this-year-to-16-billion",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Ministère britannique de la Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "sourceExcerpt": {
+        "text": "More cutting-edge military technology will be available to UK Armed Forces personnel, following the most significant collaboration between UK defence…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00",
+      "image": {
+        "src": "https://assets.publishing.service.gov.uk/media/63495d468fa8f5346732690e/s300_ministry-of-defence-building.jpg",
+        "kind": "article",
+        "alt": "Image fournie avec cette publication par le ministère britannique de la Défense.",
+        "credit": "Ministry of Defence / Crown copyright",
+        "license": "OGL v3",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "sourceUrl": "https://www.gov.uk/government/news/major-defence-investment-summit-brings-total-private-investment-into-uk-defence-this-year-to-16-billion",
+        "provider": "gov-uk",
+        "rightsUrl": "https://www.gov.uk/government/news/major-defence-investment-summit-brings-total-private-investment-into-uk-defence-this-year-to-16-billion",
+        "evidence": "official-editorial-lead",
+        "checkedAt": "2026-12-03"
       }
     },
     {
@@ -3466,7 +3894,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00"
+      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00"
     },
     {
       "date": "2026-11-23",
@@ -4834,7 +5262,7 @@ window.LDV_NEWS = {
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00"
+      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00"
     },
     {
       "date": "2026-11-20",
@@ -19958,7 +20386,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00"
+      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00"
     },
     {
       "date": "2026-10-23",
@@ -19971,7 +20399,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00"
+      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00"
     },
     {
       "date": "2026-10-22",
@@ -20595,7 +21023,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00"
+      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00"
     },
     {
       "date": "2026-10-21",
@@ -27698,7 +28126,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00"
+      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00"
     },
     {
       "date": "2026-10-07",
@@ -27912,10 +28340,10 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-02T03:42:48.861008+00:00"
+      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00"
     }
   ],
-  "checkedAt": "2026-12-02T03:42:44.190760+00:00",
+  "checkedAt": "2026-12-03T08:22:39.882813+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -27928,13 +28356,13 @@ window.LDV_NEWS = {
       {
         "source": "Sénat — Défense",
         "ok": true,
-        "recentItems": 0,
+        "recentItems": 1,
         "error": null
       },
       {
         "source": "Ministère britannique de la Défense",
         "ok": true,
-        "recentItems": 4,
+        "recentItems": 3,
         "error": null
       },
       {
@@ -27952,7 +28380,7 @@ window.LDV_NEWS = {
       {
         "source": "Forum Militaire",
         "ok": true,
-        "recentItems": 14,
+        "recentItems": 13,
         "error": null
       },
       {
@@ -27964,13 +28392,13 @@ window.LDV_NEWS = {
       {
         "source": "Blablachars",
         "ok": true,
-        "recentItems": 5,
+        "recentItems": 7,
         "error": null
       },
       {
         "source": "Forces Operations Blog",
         "ok": true,
-        "recentItems": 3,
+        "recentItems": 4,
         "error": null
       },
       {
@@ -27988,12 +28416,12 @@ window.LDV_NEWS = {
       {
         "source": "Areion — Géopolitique",
         "ok": true,
-        "recentItems": 3,
+        "recentItems": 1,
         "error": null
       }
     ],
-    "newItems": 15,
-    "articleImages": 680,
+    "newItems": 13,
+    "articleImages": 690,
     "duplicateHeadlinesSkipped": 0
   }
 };
