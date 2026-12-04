@@ -1,7 +1,390 @@
 window.LDV_NEWS = {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T07:53:47+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Espagne pourrait se tourner vers le Rafale Marine français pour remplacer ses Harrier mais il lui faudrait construire un nouveau…",
+      "url": "https://www.forum-militaire.fr/lespagne-pourrait-se-tourner-vers-le-rafale-marine-francais-pour-remplacer-ses-harrier-mais-il-lui-faudrait-construire-un-nouveau-porte-avions/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées de l'air",
+        "Industrie",
+        "Marines militaires",
+        "avion",
+        "contrat"
+      ],
+      "sourceExcerpt": {
+        "text": "L’Espagne risque de perdre son aviation de chasse embarquée en 2032 avec le retrait de ses derniers Harrier. Alors que…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T06:00:00+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Desan to Build Royal Malaysian Navy Multi-Purpose Command Platform",
+      "url": "https://www.navalnews.com/naval-news/2026/12/desan-build-royal-malaysian-navy-multi-purpose-command-platform/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Desan Shipyard",
+        "Malaysia",
+        "Royal Malaysian Navy"
+      ],
+      "sourceExcerpt": {
+        "text": "Turkish shipbuilder Desan has been selected to build a 94.5-meter Multi-Purpose Command Platform (MPCP) for the Royal Malaysian Navy. The…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-04T09:03:26.163680+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/desan-malaysian-navy-mpcp-render-768x508.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Desan to Build Royal Malaysian Navy Multi-Purpose Command Platform ».",
+        "credit": "Desan Shipyard render of the Multi Purpose Command Platform it will build for the Royal Malaysian Navy",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/desan-build-royal-malaysian-navy-multi-purpose-command-platform/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/desan-build-royal-malaysian-navy-multi-purpose-command-platform/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-04",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/desan-malaysian-navy-mpcp-render.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T03:00:07+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Géopolitique de l’Ukraine : entretien avec Mickaël Levystone",
+      "url": "https://www.revueconflits.com/geopolitique-de-lukraine-entretien-avec-mickael-levystone/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Conflits armés",
+        "Entretien",
+        "Europe de l'Est",
+        "Abonné",
+        "Guerre en Ukraine"
+      ],
+      "imageCheckedAt": "2026-12-04T09:03:26.163680+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/11/maksym-diachenko-YWi4CseEX4E-unsplash-scaled.jpg",
+        "kind": "article",
+        "alt": "Géopolitique de l’Ukraine : entretien avec Mickaël Levystone",
+        "credit": "(C) Unsplash.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/geopolitique-de-lukraine-entretien-avec-mickael-levystone/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/geopolitique-de-lukraine-entretien-avec-mickael-levystone/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-04",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/11/maksym-diachenko-YWi4CseEX4E-unsplash-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T02:52:28+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Podcast – Propriété privée",
+      "url": "https://www.revueconflits.com/podcast-propriete-privee/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Podcasts",
+        "Podcasts Philosophie & Littérature",
+        "Économie"
+      ],
+      "imageCheckedAt": "2026-12-04T09:03:26.163680+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/11/vignette-youtube_propriete-privee.png",
+        "kind": "article",
+        "alt": "Podcast – Propriété privée",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/podcast-propriete-privee/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/podcast-propriete-privee/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-04",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/11/vignette-youtube_propriete-privee.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T02:02:31+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "BepiColombo : huit ans pour savoir freiner",
+      "url": "https://www.revueconflits.com/bepicolombo-huit-ans-pour-savoir-freiner/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Économie, énergies et entreprises",
+        "Abonné",
+        "Espace"
+      ],
+      "imageCheckedAt": "2026-12-04T09:03:26.163680+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/11/AFP__20261121__C72P8G6__v1__PNGRetina__BepicolomboUneMissionDEtudeDeMercureLongueEtC.png",
+        "kind": "article",
+        "alt": "BepiColombo : huit ans pour savoir freiner",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/bepicolombo-huit-ans-pour-savoir-freiner/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/bepicolombo-huit-ans-pour-savoir-freiner/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-04",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/11/AFP__20261121__C72P8G6__v1__PNGRetina__BepicolomboUneMissionDEtudeDeMercureLongueEtC.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T21:39:13+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Indonesia Conducts First Open-Water Torpedo Test from KSOT Submarine",
+      "url": "https://www.navalnews.com/naval-news/2026/12/indonesia-first-open-water-torpedo-test-ksot-submarine/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Indonesia",
+        "PT PAL",
+        "TNI AL",
+        "XLUUV"
+      ],
+      "sourceExcerpt": {
+        "text": "PT PAL Indonesia conducted the first open-water torpedo test from its KSOT autonomous submarine off East Java with LPD KRI…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-04T09:03:26.163680+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/KSOT-in-KRI-Makassars-well-deck.-TNI-AL-picture-768x614.jpg",
+        "kind": "article",
+        "alt": "Indonesia Conducts First Open-Water Torpedo Test from KSOT Submarine",
+        "credit": "KSOT in KRI Makassar's well deck. TNI AL picture.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/indonesia-first-open-water-torpedo-test-ksot-submarine/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/indonesia-first-open-water-torpedo-test-ksot-submarine/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-04",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/KSOT-in-KRI-Makassars-well-deck.-TNI-AL-picture.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T18:40:29+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "L’armée de l’Air et de l’Espace a déployé un drone MQ-9A Reaper à Djibouti",
+      "url": "https://www.opex360.com/2026/12/03/larmee-de-lair-et-de-lespace-a-deploye-un-drone-mq-9a-reaper-a-djibouti/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces aériennes",
+        "33e ESRA",
+        "aAE",
+        "armée de l'Air & de l'Espace",
+        "BA 188",
+        "Djibouti",
+        "Forces françaises stationnées à Djibouti",
+        "mer Rouge",
+        "MQ-9A Reaper",
+        "Reaper"
+      ],
+      "sourceExcerpt": {
+        "text": "Même s’ils peuvent être engagés au-dessus du territoire national pour des missions ponctuelles [dispositifs de sûreté et de protection aérienne,…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-04T09:03:26.163680+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/reaper-djibouti-20261203.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « L’armée de l’Air et de l’Espace a déployé un drone MQ-9A Reaper à Djibouti ».",
+        "credit": "1er decollage du Reaper sur le site de Chabelley le 09/11/2026 à Djibouti – armée de l’Air & de l’Espace",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/03/larmee-de-lair-et-de-lespace-a-deploye-un-drone-mq-9a-reaper-a-djibouti/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/03/larmee-de-lair-et-de-lespace-a-deploye-un-drone-mq-9a-reaper-a-djibouti/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-04",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/reaper-djibouti-20261203.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T17:36:25+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Thales a lancé la seconde phase du projet européen de combat collaboratif terrestre LATACC",
+      "url": "https://www.opex360.com/2026/12/03/thales-a-lance-la-second-phase-du-projet-europeen-de-combat-collaboratif-terrestre-latacc/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces terrestres",
+        "armée de terre",
+        "combat collaboratif",
+        "ECOWAR",
+        "forces terrestres",
+        "LAnd TActical Collaborative Combat",
+        "LATACC",
+        "PESCO",
+        "Thales"
+      ],
+      "sourceExcerpt": {
+        "text": "En janvier 2024, en lien avec le programme ECOWAR [EU Collaborative Warfare Capabilities], mené au titre de la Coopération structurée…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-04T09:03:26.163680+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/latacc-20240117.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Thales a lancé la seconde phase du projet européen de combat collaboratif terrestre LATACC ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/03/thales-a-lance-la-second-phase-du-projet-europeen-de-combat-collaboratif-terrestre-latacc/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/03/thales-a-lance-la-second-phase-du-projet-europeen-de-combat-collaboratif-terrestre-latacc/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-04",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/latacc-20240117.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T17:02:17+00:00",
+      "source": "Ministère britannique de la Défense",
+      "sourceType": "Source officielle",
+      "title": "UK jobs and security boost as Norway chooses British helicopters to hunt Russian submarines",
+      "url": "https://www.gov.uk/government/news/uk-jobs-and-security-boost-as-norway-chooses-british-helicopters-to-hunt-russian-submarines",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Ministère britannique de la Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "sourceExcerpt": {
+        "text": "2,000 British jobs will be supported as Norway chooses UK-built helicopters to operate alongside its British-made Type 26 frigates, strengthening…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-04T09:03:26.163680+00:00",
+      "image": {
+        "src": "https://assets.publishing.service.gov.uk/media/63495d468fa8f5346732690e/s300_ministry-of-defence-building.jpg",
+        "kind": "article",
+        "alt": "Image fournie avec cette publication par le ministère britannique de la Défense.",
+        "credit": "Ministry of Defence / Crown copyright",
+        "license": "OGL v3",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "sourceUrl": "https://www.gov.uk/government/news/uk-jobs-and-security-boost-as-norway-chooses-british-helicopters-to-hunt-russian-submarines",
+        "provider": "gov-uk",
+        "rightsUrl": "https://www.gov.uk/government/news/uk-jobs-and-security-boost-as-norway-chooses-british-helicopters-to-hunt-russian-submarines",
+        "evidence": "official-editorial-lead",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T14:21:59+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "La France crée une flottille de drones navals pour garder libres les routes de sa dissuasion nucléaire, mais son amiral refuse de…",
+      "url": "https://www.forum-militaire.fr/la-france-cree-une-flottille-de-drones-navals-pour-garder-libres-les-routes-de-sa-dissuasion-nucleaire-mais-son-amiral-refuse-de-fantasmer-sur-les-machines/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Marines militaires",
+        "France",
+        "marine"
+      ],
+      "sourceExcerpt": {
+        "text": "L’amiral Christophe Cluzel a inauguré le 2 décembre à Brest la Flottille Atlantique de Drones Navals et son Shore Operation…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T08:28:56+00:00",
+      "source": "Forces Operations Blog",
+      "sourceType": "Presse spécialisée",
+      "title": "Arquus à la charge sur le successeur du Leclerc",
+      "url": "https://forcesoperations.com/arquus-a-la-charge-sur-le-successeur-du-leclerc/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forces Operations Blog. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualités",
+        "Arquus",
+        "capacité intermédiaire",
+        "char Lecler",
+        "KNDS"
+      ],
+      "sourceExcerpt": {
+        "text": "Et si Arquus était la clef pour motoriser cette capacité de char intermédiaire recherchée par l'armée de Terre ? Allié…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-04T09:03:26.163680+00:00",
+      "image": {
+        "src": "https://forcesoperations.com/wp-content/uploads/2023/06/Fin-de-non-recevoir-pour-un-eventuel-Leclerc-Mk-3-394x218.png",
+        "kind": "article",
+        "alt": "Image principale de l’article « Arquus à la charge sur le successeur du Leclerc ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://forcesoperations.com/arquus-a-la-charge-sur-le-successeur-du-leclerc/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://forcesoperations.com/arquus-a-la-charge-sur-le-successeur-du-leclerc/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-04",
+        "assetUrl": "https://forcesoperations.com/wp-content/uploads/2023/06/Fin-de-non-recevoir-pour-un-eventuel-Leclerc-Mk-3-394x218.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-12-03",
       "publishedAt": "2026-12-03T02:59:30+00:00",
@@ -107,6 +490,45 @@ window.LDV_NEWS = {
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-03",
         "assetUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHJB-hzR37xlGWuXFyTzwRfA-_rk01s9oVTZXNQmho7VcVU2T766z1oZ0ET9KeuQv7uLXLKkfBYMb3FJ2SYpA6cSGK3oNd-eSgJdM0FL6rh2i8mPESpJ1egXuCwJ-_KYKkF7d5lfcUTYXQGlpM79BQKAc4ckKEX40Qm5d5ptqSmXH27UizB-m9k4kUdi8/w1200-h630-p-k-no-nu/VT-4B%202.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T20:50:57+00:00",
+      "source": "Blablachars",
+      "sourceType": "Presse spécialisée",
+      "title": "PROJETS BLINDES ISRAELIENS",
+      "url": "https://blablachars.blogspot.com/2026/12/projets-blindes-israeliens.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Blablachars. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Drones",
+        "Eitan",
+        "Israel",
+        "Merkava",
+        "Modernisation"
+      ],
+      "sourceExcerpt": {
+        "text": "La DefenseTech Week qui se tient en ce moment à Tel Aviv a été le cadre d'une intervention du chef…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-04T09:03:26.163680+00:00",
+      "image": {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVzFgeVl7nBh07Dx-FKNWxR9QZpRjxFjuELja9mMhknE7YCTKBND7g433PAVx91OSqxyjDBEiGJE9F4ro3blLXjDYv44GdHexi_W6YLjMsiP7FpoJSVplBhRiYencBthZkLMGTeYGG_COARqoC0VG5kzKLkGcCederSbbTL5VdFQ9y0HTeigJGA0Rxx9c/w1200-h630-p-k-no-nu/Israel-Eithan-plus-unmanned_005.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « PROJETS BLINDES ISRAELIENS ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://blablachars.blogspot.com/2026/12/projets-blindes-israeliens.html",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://blablachars.blogspot.com/2026/12/projets-blindes-israeliens.html",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-04",
+        "assetUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVzFgeVl7nBh07Dx-FKNWxR9QZpRjxFjuELja9mMhknE7YCTKBND7g433PAVx91OSqxyjDBEiGJE9F4ro3blLXjDYv44GdHexi_W6YLjMsiP7FpoJSVplBhRiYencBthZkLMGTeYGG_COARqoC0VG5kzKLkGcCederSbbTL5VdFQ9y0HTeigJGA0Rxx9c/w1200-h630-p-k-no-nu/Israel-Eithan-plus-unmanned_005.jpg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -389,6 +811,44 @@ window.LDV_NEWS = {
     },
     {
       "date": "2026-12-02",
+      "publishedAt": "2026-12-02T06:58:25+00:00",
+      "source": "Areion — Géopolitique",
+      "sourceType": "Presse spécialisée",
+      "title": "Le système agricole mondial à l’épreuve du climat et de la géopolitique",
+      "url": "https://www.areion24.news/2026/12/02/le-systeme-agricole-mondial-a-lepreuve-du-climat-et-de-la-geopolitique/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Areion — Géopolitique. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Magazine Les Grands Dossiers de Diplomatie"
+      ],
+      "themes": [
+        "Géopolitique"
+      ],
+      "sourceExcerpt": {
+        "text": "Comment définiriez-vous la sécurité alimentaire globale aujourd’hui ? Quels sont les principaux défis qui la menacent et les risques qu’elle…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-04T09:03:26.163680+00:00",
+      "image": {
+        "src": "https://www.areion24.news/wp-content/uploads/2026/11/XxjpbeE000323_20260412_PEPFN0A001.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le système agricole mondial à l’épreuve du climat et de la géopolitique ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.areion24.news/2026/12/02/le-systeme-agricole-mondial-a-lepreuve-du-climat-et-de-la-geopolitique/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.areion24.news/2026/12/02/le-systeme-agricole-mondial-a-lepreuve-du-climat-et-de-la-geopolitique/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-04",
+        "assetUrl": "https://www.areion24.news/wp-content/uploads/2026/11/XxjpbeE000323_20260412_PEPFN0A001.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-02",
       "publishedAt": "2026-12-02T00:01:03+00:00",
       "source": "Ministère britannique de la Défense",
       "sourceType": "Source officielle",
@@ -428,7 +888,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00"
+      "imageCheckedAt": "2026-12-04T09:03:26.163680+00:00"
     },
     {
       "date": "2026-12-01",
@@ -3894,7 +4354,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00"
+      "imageCheckedAt": "2026-12-04T09:03:26.163680+00:00"
     },
     {
       "date": "2026-11-23",
@@ -5262,7 +5722,7 @@ window.LDV_NEWS = {
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00"
+      "imageCheckedAt": "2026-12-04T09:03:26.163680+00:00"
     },
     {
       "date": "2026-11-20",
@@ -20386,7 +20846,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00"
+      "imageCheckedAt": "2026-12-04T09:03:26.163680+00:00"
     },
     {
       "date": "2026-10-23",
@@ -20399,7 +20859,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00"
+      "imageCheckedAt": "2026-12-04T09:03:26.163680+00:00"
     },
     {
       "date": "2026-10-22",
@@ -21023,7 +21483,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00"
+      "imageCheckedAt": "2026-12-04T09:03:26.163680+00:00"
     },
     {
       "date": "2026-10-21",
@@ -28126,7 +28586,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00"
+      "imageCheckedAt": "2026-12-04T09:03:26.163680+00:00"
     },
     {
       "date": "2026-10-07",
@@ -28340,10 +28800,10 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-03T08:22:46.814804+00:00"
+      "imageCheckedAt": "2026-12-04T09:03:26.163680+00:00"
     }
   ],
-  "checkedAt": "2026-12-03T08:22:39.882813+00:00",
+  "checkedAt": "2026-12-04T09:03:20.385447+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -28362,7 +28822,7 @@ window.LDV_NEWS = {
       {
         "source": "Ministère britannique de la Défense",
         "ok": true,
-        "recentItems": 3,
+        "recentItems": 1,
         "error": null
       },
       {
@@ -28380,7 +28840,7 @@ window.LDV_NEWS = {
       {
         "source": "Forum Militaire",
         "ok": true,
-        "recentItems": 13,
+        "recentItems": 14,
         "error": null
       },
       {
@@ -28392,7 +28852,7 @@ window.LDV_NEWS = {
       {
         "source": "Blablachars",
         "ok": true,
-        "recentItems": 7,
+        "recentItems": 5,
         "error": null
       },
       {
@@ -28410,18 +28870,18 @@ window.LDV_NEWS = {
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 5,
+        "recentItems": 4,
         "error": null
       },
       {
         "source": "Areion — Géopolitique",
         "ok": true,
-        "recentItems": 1,
+        "recentItems": 2,
         "error": null
       }
     ],
     "newItems": 13,
-    "articleImages": 690,
+    "articleImages": 701,
     "duplicateHeadlinesSkipped": 0
   }
 };

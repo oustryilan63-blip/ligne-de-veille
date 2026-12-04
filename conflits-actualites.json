@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-03T08:22:39.882813+00:00",
+  "checkedAt": "2026-12-04T09:03:20.385447+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -16,8 +16,16 @@
   },
   "topics": {
     "ukraine-guerre-enjeux": {
-      "changedAt": "2026-11-29T22:56:25.068000+00:00",
+      "changedAt": "2026-12-04T09:03:20.385447+00:00",
       "items": [
+        {
+          "title": "Géopolitique de l’Ukraine : entretien avec Mickaël Levystone",
+          "url": "https://www.revueconflits.com/geopolitique-de-lukraine-entretien-avec-mickael-levystone/",
+          "source": "Revue Conflits",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-12-04T03:00:07+00:00",
+          "language": "fr"
+        },
         {
           "title": "L’Ukraine commande des radars de surveillance aérienne Giraffe 1X à la Suède pour 450 millions d’euros",
           "url": "https://www.opex360.com/2026/11/29/lukraine-commande-des-radars-de-surveillance-aerienne-giraffe-1x-a-la-suede-pour-450-millions-deuros/",
@@ -41,22 +49,30 @@
           "sourceType": "Presse spécialisée",
           "publishedAt": "2026-11-26T10:50:54+00:00",
           "language": "fr"
-        },
-        {
-          "title": "First UK Defence Secretary to visit Kharkiv as UK ramps up support for Ukraine",
-          "url": "https://www.gov.uk/government/news/first-uk-defence-secretary-to-visit-kharkiv-as-uk-ramps-up-support-for-ukraine",
-          "source": "Ministère britannique de la Défense",
-          "sourceType": "Source officielle",
-          "publishedAt": "2026-11-24T15:09:26+00:00",
-          "language": "en"
         }
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-03T08:22:55.890464+00:00",
-        "updatedAt": "2026-12-03T08:22:55.890464+00:00",
+        "checkedAt": "2026-12-04T09:03:55.911774+00:00",
+        "updatedAt": "2026-12-04T09:03:55.911774+00:00",
         "status": "updated",
         "paragraphs": [
+          {
+            "title": "De Khartoum à Kharkiv, la lutte contre le VIH ne désarme pas",
+            "text": "Au Soudan, la guerre fait vaciller le système de santé et menace l'accès aux traitements contre le VIH. En Ukraine, un ancien combattant séropositif raconte comment il a tenu sur le front sans jamais renoncer à se soigner. De Khartoum à Kharkiv, deux conflits, deux trajectoires, un même combat : empêcher la guerre de condamner les personnes vivant avec le VIH.",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159928",
+            "publishedAt": "2026-12-01T12:00:00+00:00"
+          },
+          {
+            "title": "Dans l’Ukraine occupée, la Russie organise la confiscation des logements des déplacés",
+            "text": "Des milliers d’Ukrainiens qui ont fui l’invasion russe de février 2022 risquent désormais de perdre leur logement. Dans un document publié lundi, l’ONU décrit un arsenal juridique et administratif mis en place par Moscou dans les territoires occupés, qui permet aux autorités de confisquer des biens immobiliers en violation du droit international humanitaire. Plus de 56 000 logements ont déjà été recensés comme étant « sans propriétaire ».",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/11/1159921",
+            "publishedAt": "2026-11-30T12:00:00+00:00"
+          },
           {
             "title": "De l’Ukraine à la Corée au Nord : le camp Songdowon mêlé au scandale des enfants déportés",
             "text": "La Corée du Nord a expulsé l’attaché diplomatique suisse à Pyongyang en réponse à la décision de Berne de sanctionner un camp pour enfants accusé d’aider la Russie dans son programme de déportation et de rééducation forcée d’enfants ukrainiens. L’UE et le Royaume-Uni ont également pris des sanctions contre ce centre géré par le régime nord-coréen, l'un des principaux alliés de la Russie dans sa guerre en Ukraine.",
@@ -64,20 +80,12 @@
             "source": "France 24",
             "url": "https://www.france24.com/fr/asie-pacifique/20261126-de-l-ukraine-a-la-coree-au-nord-le-camp-songdowon-m%C3%AAl%C3%A9-au-scandale-des-enfants-deportes",
             "publishedAt": "2026-11-26T17:38:11+00:00"
-          },
-          {
-            "title": "Valise nucléaire de Poutine : la mise en scène calculée du Kremlin",
-            "text": "Une vidéo largement relayée ces deux derniers jours montre l’aide de camp de Vladimir Poutine porter la valise nucléaire en marge de la rencontre trilatérale en Chine. Une séquence authentique mise en avant par la Russie pour menacer directement les alliés de l’Ukraine.",
-            "truncated": false,
-            "source": "France 24",
-            "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261120-valise-nucl%C3%A9aire-de-poutine-la-mise-en-sc%C3%A8ne-calcul%C3%A9e-du-kremlin",
-            "publishedAt": "2026-11-20T21:31:51+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",
@@ -108,7 +116,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-03T08:22:55.890464+00:00",
+        "checkedAt": "2026-12-04T09:03:55.911774+00:00",
         "updatedAt": "2026-11-30T19:46:36.272875+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -150,44 +158,52 @@
       }
     },
     "moyen-orient-conflits": {
-      "changedAt": "2026-12-03T08:22:39.882813+00:00",
+      "changedAt": "2026-12-04T09:03:20.385447+00:00",
       "items": [
         {
-          "title": "L’Iran et la stratégie de l’anaconda",
-          "url": "https://www.revueconflits.com/liran-et-la-strategie-de-lanaconda/",
-          "source": "Revue Conflits",
+          "title": "PROJETS BLINDES ISRAELIENS",
+          "url": "https://blablachars.blogspot.com/2026/12/projets-blindes-israeliens.html",
+          "source": "Blablachars",
           "sourceType": "Presse spécialisée",
-          "publishedAt": "2026-11-19T13:59:33+00:00",
+          "publishedAt": "2026-12-02T20:50:57+00:00",
           "language": "fr"
         }
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-03T08:22:55.890464+00:00",
-        "updatedAt": "2026-12-03T08:22:55.890464+00:00",
+        "checkedAt": "2026-12-04T09:03:55.911774+00:00",
+        "updatedAt": "2026-12-04T09:03:55.911774+00:00",
         "status": "updated",
         "paragraphs": [
           {
-            "title": "Moyen-Orient en direct : Houthis et Saoudiens s'accusent de nouvelles frappes sur leurs capitales",
-            "text": "Les Houthis du Yémen et les autorités saoudiennes ont fait état jeudi de nouvelles frappes dans la nuit sur leurs capitales respectives, avec quatre blessés légers recensés à Riyad. L'armée gouvernementale yéménite a de son côté affirmé qu'une frappe de drone houthie contre un camp de déplacés dans la province de Lahj, dans le sud du pays, avait tué quatre enfants d'une même famille. Suivez notre direct.",
+            "title": "Arabie saoudite : le centre de Riyad touché pour la première fois par une frappe des Houthis",
+            "text": "Jeudi matin, pour la première fois depuis que l'Arabie saoudite est intervenue en 2015 au Yémen, le centre de la capitale Riyad a été touché par les débris d'un missile attribué aux Houthis et intercepté par les forces saoudiennes. Au Yémen, une frappe de drone houthie contre un camp de déplacés a tué quatre enfants d'une même famille.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261203-en-direct-moyen-orient-arabie-saoudite-intercepte-missile-houthi-yemen-iran-israel-liban",
-            "publishedAt": "2026-12-03T03:18:56+00:00"
+            "url": "https://www.france24.com/fr/moyen-orient/20261203-arabie-saoudite-le-centre-de-riyad-touch%C3%A9-pour-la-premi%C3%A8re-fois-par-une-frappe-des-houthis",
+            "publishedAt": "2026-12-03T17:03:35+00:00"
           },
           {
-            "title": "Cisjordanie occupée : deux églises et un monastère visés par des attaques de colons israéliens",
-            "text": "Mardi, des colons israéliens ⁠ont incendié trois lieux de culte chrétiens dans les villages de Taybeh et d'Aboud, en Cisjordanie occupée. Il s'agit de la dernière attaque en date perpétrée par des colons ‌dans le territoire occupé, où l'on constate une recrudescence des violences visant les sites religieux.",
+            "title": "À la frontière irano-irakienne, le commerce sous pression",
+            "text": "L'économie irakienne est fragilisée par neuf mois d'arrêt presque total de ses exportations pétrolières via le détroit d'Ormuz. Malgré une reprise progressive, les pertes pour 2026 sont estimées à 60 milliards de dollars par le ministre des Affaires étrangères. Bagdad doit aussi faire face aux pressions américaines pour fermer sa frontière commerciale avec l'Iran, une décision qui aurait de lourdes conséquences sur le marché irakien.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261201-cisjordanie-occup%C3%A9e-deux-%C3%A9glises-vis%C3%A9es-par-des-attaques-de-colons-isra%C3%A9liens",
-            "publishedAt": "2026-12-01T09:50:32+00:00"
+            "url": "https://www.france24.com/fr/%C3%A9missions/focus/20261203-%C3%A0-la-fronti%C3%A8re-irano-irakienne-le-commerce-sous-pression",
+            "publishedAt": "2026-12-03T14:07:07+00:00"
+          },
+          {
+            "title": "Gaza : les inondations aggravent la détresse des Palestiniens, alerte Guterres",
+            "text": "Les intempéries qui frappent la bande de Gaza aggravent encore les conditions de vie déjà désastreuses de la population palestinienne. Plus de 2.800 abris ont été inondés ou endommagés par les dernières pluies et les vents violents, laissant des milliers de personnes exposées au froid et aux intempéries, a alerté jeudi le Secrétaire général de l’ONU, António Guterres.",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159951",
+            "publishedAt": "2026-12-03T12:00:00+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",
