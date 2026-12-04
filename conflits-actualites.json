@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-04T09:03:20.385447+00:00",
+  "checkedAt": "2026-12-04T23:34:59.111523+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -16,11 +16,19 @@
   },
   "topics": {
     "ukraine-guerre-enjeux": {
-      "changedAt": "2026-12-04T09:03:20.385447+00:00",
+      "changedAt": "2026-12-04T23:34:59.111523+00:00",
       "items": [
         {
           "title": "Géopolitique de l’Ukraine : entretien avec Mickaël Levystone",
           "url": "https://www.revueconflits.com/geopolitique-de-lukraine-entretien-avec-mickael-levystone/",
+          "source": "Revue Conflits",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-12-04T03:00:07+00:00",
+          "language": "fr"
+        },
+        {
+          "title": "Géopolitique de l’Ukraine : entretien avec Michaël Levystone",
+          "url": "https://www.revueconflits.com/geopolitique-de-lukraine-entretien-avec-michael-levystone/",
           "source": "Revue Conflits",
           "sourceType": "Presse spécialisée",
           "publishedAt": "2026-12-04T03:00:07+00:00",
@@ -35,14 +43,6 @@
           "language": "fr"
         },
         {
-          "title": "Podcast – Frenchie : témoignage d’un soldat en Ukraine",
-          "url": "https://www.revueconflits.com/podcast-frenchie-temoignage-dun-soldat-en-ukraine/",
-          "source": "Revue Conflits",
-          "sourceType": "Presse spécialisée",
-          "publishedAt": "2026-11-27T02:43:02+00:00",
-          "language": "fr"
-        },
-        {
           "title": "ACCORD GERMANO-UKRAINIEN AUTOUR DU SYSTEME DELTA",
           "url": "https://blablachars.blogspot.com/2026/11/accord-germano-ukrainien-autour-du.html",
           "source": "Blablachars",
@@ -53,26 +53,10 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-04T09:03:55.911774+00:00",
-        "updatedAt": "2026-12-04T09:03:55.911774+00:00",
+        "checkedAt": "2026-12-04T23:35:04.655783+00:00",
+        "updatedAt": "2026-12-04T23:35:04.655783+00:00",
         "status": "updated",
         "paragraphs": [
-          {
-            "title": "De Khartoum à Kharkiv, la lutte contre le VIH ne désarme pas",
-            "text": "Au Soudan, la guerre fait vaciller le système de santé et menace l'accès aux traitements contre le VIH. En Ukraine, un ancien combattant séropositif raconte comment il a tenu sur le front sans jamais renoncer à se soigner. De Khartoum à Kharkiv, deux conflits, deux trajectoires, un même combat : empêcher la guerre de condamner les personnes vivant avec le VIH.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159928",
-            "publishedAt": "2026-12-01T12:00:00+00:00"
-          },
-          {
-            "title": "Dans l’Ukraine occupée, la Russie organise la confiscation des logements des déplacés",
-            "text": "Des milliers d’Ukrainiens qui ont fui l’invasion russe de février 2022 risquent désormais de perdre leur logement. Dans un document publié lundi, l’ONU décrit un arsenal juridique et administratif mis en place par Moscou dans les territoires occupés, qui permet aux autorités de confisquer des biens immobiliers en violation du droit international humanitaire. Plus de 56 000 logements ont déjà été recensés comme étant « sans propriétaire ».",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/11/1159921",
-            "publishedAt": "2026-11-30T12:00:00+00:00"
-          },
           {
             "title": "De l’Ukraine à la Corée au Nord : le camp Songdowon mêlé au scandale des enfants déportés",
             "text": "La Corée du Nord a expulsé l’attaché diplomatique suisse à Pyongyang en réponse à la décision de Berne de sanctionner un camp pour enfants accusé d’aider la Russie dans son programme de déportation et de rééducation forcée d’enfants ukrainiens. L’UE et le Royaume-Uni ont également pris des sanctions contre ce centre géré par le régime nord-coréen, l'un des principaux alliés de la Russie dans sa guerre en Ukraine.",
@@ -85,7 +69,7 @@
         "sources": [
           {
             "source": "ONU Info",
-            "ok": true
+            "ok": false
           },
           {
             "source": "France 24",
@@ -116,7 +100,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-04T09:03:55.911774+00:00",
+        "checkedAt": "2026-12-04T23:35:04.655783+00:00",
         "updatedAt": "2026-11-30T19:46:36.272875+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -171,39 +155,31 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-04T09:03:55.911774+00:00",
-        "updatedAt": "2026-12-04T09:03:55.911774+00:00",
+        "checkedAt": "2026-12-04T23:35:04.655783+00:00",
+        "updatedAt": "2026-12-04T23:35:04.655783+00:00",
         "status": "updated",
         "paragraphs": [
           {
-            "title": "Arabie saoudite : le centre de Riyad touché pour la première fois par une frappe des Houthis",
-            "text": "Jeudi matin, pour la première fois depuis que l'Arabie saoudite est intervenue en 2015 au Yémen, le centre de la capitale Riyad a été touché par les débris d'un missile attribué aux Houthis et intercepté par les forces saoudiennes. Au Yémen, une frappe de drone houthie contre un camp de déplacés a tué quatre enfants d'une même famille.",
+            "title": "Iran : une photo prouve que les Gardiens de la Révolution utilisent des terminaux Starlink",
+            "text": "L’Iran utilise bien des terminaux Starlink dans sa guerre contre les États-Unis : c’est ce que prouve une photo publiée sur les réseaux sociaux par des comptes iraniens proches des Gardiens de la révolution et repérée par la rédaction des Observateurs de France 24. Cette image contredit les récents démentis de Starlink, la société d’Elon Musk, sur l'utilisation militaire iranienne de son service Internet par satellite.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261203-arabie-saoudite-le-centre-de-riyad-touch%C3%A9-pour-la-premi%C3%A8re-fois-par-une-frappe-des-houthis",
-            "publishedAt": "2026-12-03T17:03:35+00:00"
+            "url": "https://www.france24.com/fr/moyen-orient/20261204-photo-preuve-iran-utilise-starlink-contre-etats-unis",
+            "publishedAt": "2026-12-04T17:20:50+00:00"
           },
           {
-            "title": "À la frontière irano-irakienne, le commerce sous pression",
-            "text": "L'économie irakienne est fragilisée par neuf mois d'arrêt presque total de ses exportations pétrolières via le détroit d'Ormuz. Malgré une reprise progressive, les pertes pour 2026 sont estimées à 60 milliards de dollars par le ministre des Affaires étrangères. Bagdad doit aussi faire face aux pressions américaines pour fermer sa frontière commerciale avec l'Iran, une décision qui aurait de lourdes conséquences sur le marché irakien.",
+            "title": "Déploiement des forces internationales pour faire avancer ses projets pour Gaza",
+            "text": "La Force internationale de stabilisation (ISF), chargée de préparer l'après-guerre dans la bande de Gaza aux termes du plan de Donald Trump, compte déployer «jusqu'à 500 soldats» dans le territoire palestinien au cours des deux prochains mois, a annoncé jeudi son responsable.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/%C3%A9missions/focus/20261203-%C3%A0-la-fronti%C3%A8re-irano-irakienne-le-commerce-sous-pression",
-            "publishedAt": "2026-12-03T14:07:07+00:00"
-          },
-          {
-            "title": "Gaza : les inondations aggravent la détresse des Palestiniens, alerte Guterres",
-            "text": "Les intempéries qui frappent la bande de Gaza aggravent encore les conditions de vie déjà désastreuses de la population palestinienne. Plus de 2.800 abris ont été inondés ou endommagés par les dernières pluies et les vents violents, laissant des milliers de personnes exposées au froid et aux intempéries, a alerté jeudi le Secrétaire général de l’ONU, António Guterres.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159951",
-            "publishedAt": "2026-12-03T12:00:00+00:00"
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-d%C3%A9ploiement-des-forces-internationales-pour-faire-avancer-ses-projets-pour-gaza",
+            "publishedAt": "2026-12-04T13:50:41+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": true
+            "ok": false
           },
           {
             "source": "France 24",

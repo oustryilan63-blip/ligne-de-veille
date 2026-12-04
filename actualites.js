@@ -1,7 +1,235 @@
 window.LDV_NEWS = {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T18:49:18+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le Luxembourg envisagerait d’acquérir deux systèmes de défense aérienne SAMP/T NG",
+      "url": "https://www.opex360.com/2026/12/04/le-luxembourg-envisagerait-dacquerir-deux-systemes-de-defense-aerienne-samp-t-ng/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Défense antimissile",
+        "Europe",
+        "Industrie",
+        "Benelux",
+        "budget",
+        "défense",
+        "défense aérienne",
+        "Eurosam",
+        "Luxembourg",
+        "Otan",
+        "Patriot",
+        "SAMP/T NG"
+      ],
+      "sourceExcerpt": {
+        "text": "Estimant que «la sécurité ne s’arrête pas à ses frontières» et qu’il est nécessaire de «rester solidaire avec ses alliés»,…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-04T23:35:02.757658+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/mamba-20221231.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le Luxembourg envisagerait d’acquérir deux systèmes de défense aérienne SAMP/T NG ».",
+        "credit": "État-major des armées",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/04/le-luxembourg-envisagerait-dacquerir-deux-systemes-de-defense-aerienne-samp-t-ng/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/04/le-luxembourg-envisagerait-dacquerir-deux-systemes-de-defense-aerienne-samp-t-ng/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-04",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/mamba-20221231.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T17:47:07+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le projet de développer un missile balistique sol-sol de 2 500 km de portée pour l’armée de Terre ne fait pas l’unanimité",
+      "url": "https://www.opex360.com/2026/12/04/le-projet-de-developper-un-missile-balistique-sol-sol-de-2-500-km-de-portee-pour-larmee-de-terre-ne-fait-pas-lunanimite/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces terrestres",
+        "Industrie",
+        "Allemagne",
+        "ArianeGroup",
+        "armée de terre",
+        "Deep Precision Strike",
+        "DGA",
+        "ELSA",
+        "France",
+        "longue portée",
+        "missile sol-sol",
+        "Royaume-Uni"
+      ],
+      "sourceExcerpt": {
+        "text": "En juillet 2024, la France, l’Allemagne, l’Italie et la Pologne lancèrent l’initiative ELSA [European Long Strike Approach] afin de développer…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-04T23:35:02.757658+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/vmax-20230627.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le projet de développer un missile balistique sol-sol de 2 500 km de portée pour l’armée de Terre ne fait pas l’unanimité ».",
+        "credit": "VMAX – DGA",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/04/le-projet-de-developper-un-missile-balistique-sol-sol-de-2-500-km-de-portee-pour-larmee-de-terre-ne-fait-pas-lunanimite/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/04/le-projet-de-developper-un-missile-balistique-sol-sol-de-2-500-km-de-portee-pour-larmee-de-terre-ne-fait-pas-lunanimite/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-04",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/vmax-20230627.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T14:49:52+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "France, UK, and 17 Partner Nations Pledge Stepped-Up Naval Boardings Against Russia’s Shadow Fleet",
+      "url": "https://www.navalnews.com/naval-news/2026/12/france-uk-allies-naval-boardings-russian-shadow-fleet/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "France",
+        "Shadow Fleet",
+        "UK"
+      ],
+      "sourceExcerpt": {
+        "text": "France, the UK, and 17 partner nations agreed in Paris to step up naval boardings, UNCLOS inspections, and insurance checks…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-04T23:35:02.757658+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/03/fast_rope_vbss-2-768x432.jpg",
+        "kind": "article",
+        "alt": "Shadow Fleet Tanker Impounded by Belgium and France",
+        "credit": "Thermal imagery of an NH90 helicopter hovering over the MV Ethera during her impounding. Belgian Air Force image.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/france-uk-allies-naval-boardings-russian-shadow-fleet/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/france-uk-allies-naval-boardings-russian-shadow-fleet/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-04",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/03/fast_rope_vbss-2.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T14:08:22+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "La France est en passe de battre le Patriot américain au Luxembourg après le Danemark : deux batteries SAMP/T NG et leurs missiles Aster…",
+      "url": "https://www.forum-militaire.fr/la-france-est-en-passe-de-battre-le-patriot-americain-au-luxembourg-apres-le-danemark-deux-batteries-samp-t-ng-et-leurs-missiles-aster-pour-3-milliards-deuros/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Armées de terre",
+        "Blindé",
+        "France"
+      ],
+      "sourceExcerpt": {
+        "text": "Le Luxembourg s’oriente vers l’achat de deux batteries de défense aérienne SAMP/T NG, le système franco-italien d’Eurosam, de préférence au…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T14:02:27+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Turkish Navy Conducts SIPER-1D Qualification Firing from TCG İstanbul",
+      "url": "https://www.navalnews.com/naval-news/2026/12/turkish-navy-conducts-siper-1d-qualification-firing-from-tcg-istanbul/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "I-class",
+        "MIDLAS",
+        "Siper",
+        "Turkish Navy"
+      ],
+      "sourceExcerpt": {
+        "text": "The Turkish Navy has conducted a test and qualification firing of the SIPER-1D long-range surface-to-air missile from TCG İstanbul The…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-04T23:35:02.757658+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/Turkish-Navy-Conducts-SIPER-1D-Qualification-Firing-from-TCG-Istanbul-768x428.jpg",
+        "kind": "article",
+        "alt": "Turkish Navy Conducts SIPER-1D Qualification Firing from TCG İstanbul",
+        "credit": "The first I-class frigate firing SIPER-1D surface to air missile in the Black Sea (Screenshot from Turkish MoD video)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/turkish-navy-conducts-siper-1d-qualification-firing-from-tcg-istanbul/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/turkish-navy-conducts-siper-1d-qualification-firing-from-tcg-istanbul/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-04",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/Turkish-Navy-Conducts-SIPER-1D-Qualification-Firing-from-TCG-Istanbul.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T10:00:53+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Kim Jong-un en visite d’État en Chine",
+      "url": "https://www.revueconflits.com/kim-jong-un-en-visite-detat-en-chine/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Asie de l'Est",
+        "Abonné",
+        "Chine",
+        "Corée du Nord",
+        "États-Unis"
+      ],
+      "imageCheckedAt": "2026-12-04T23:35:02.757658+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/SIPA_01321953_000002-scaled.jpg",
+        "kind": "article",
+        "alt": "Kim Jong-un en visite d’État en Chine",
+        "credit": "(C) Sipa / Li Xiang (2612011749)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/kim-jong-un-en-visite-detat-en-chine/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/kim-jong-un-en-visite-detat-en-chine/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-04",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/SIPA_01321953_000002-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-12-04",
       "publishedAt": "2026-12-04T07:53:47+00:00",
@@ -94,6 +322,41 @@ window.LDV_NEWS = {
         "sourceUrl": "https://www.revueconflits.com/geopolitique-de-lukraine-entretien-avec-mickael-levystone/",
         "provider": "publisher-permission",
         "rightsUrl": "https://www.revueconflits.com/geopolitique-de-lukraine-entretien-avec-mickael-levystone/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-04",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/11/maksym-diachenko-YWi4CseEX4E-unsplash-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T03:00:07+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Géopolitique de l’Ukraine : entretien avec Michaël Levystone",
+      "url": "https://www.revueconflits.com/geopolitique-de-lukraine-entretien-avec-michael-levystone/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Conflits armés",
+        "Entretien",
+        "Europe de l'Est",
+        "Abonné",
+        "Guerre en Ukraine"
+      ],
+      "imageCheckedAt": "2026-12-04T23:35:02.757658+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/11/maksym-diachenko-YWi4CseEX4E-unsplash-scaled.jpg",
+        "kind": "article",
+        "alt": "Géopolitique de l’Ukraine : entretien avec Michaël Levystone",
+        "credit": "(C) Unsplash.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/geopolitique-de-lukraine-entretien-avec-michael-levystone/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/geopolitique-de-lukraine-entretien-avec-michael-levystone/",
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-04",
         "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/11/maksym-diachenko-YWi4CseEX4E-unsplash-scaled.jpg",
@@ -343,6 +606,29 @@ window.LDV_NEWS = {
       ],
       "sourceExcerpt": {
         "text": "L’amiral Christophe Cluzel a inauguré le 2 décembre à Brest la Flottille Atlantique de Drones Navals et son Shore Operation…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T10:01:32+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Pour tenir ce vétéran jusqu’à l’âge record de 100 ans, les États-Unis investissent 20 milliards d’euros pour notamment changer ses moteurs…",
+      "url": "https://www.forum-militaire.fr/pour-tenir-ce-veteran-jusqua-lage-record-de-100-ans-les-etats-unis-investissent-20-milliards-deuros-pour-notamment-changer-ses-moteurs-antediluviens-le-b-52/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées de l'air",
+        "avion",
+        "Histoire"
+      ],
+      "sourceExcerpt": {
+        "text": "En avril 1952, le prototype du B-52 décollait pour la première fois de Seattle. Près d’un siècle plus tard, le…",
         "kind": "feed-excerpt"
       }
     },
@@ -784,6 +1070,40 @@ window.LDV_NEWS = {
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-03",
         "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/02/SIPA_sipahub60117579_000011-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T10:44:02+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Gaz : l’Europe face à un hiver sous tension",
+      "url": "https://www.revueconflits.com/gaz-leurope-face-a-un-hiver-sous-tension/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Économie, énergies et entreprises",
+        "Europe",
+        "Abonné",
+        "Gaz"
+      ],
+      "imageCheckedAt": "2026-12-04T23:35:02.757658+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/Vignettes-videos-2026-12-02T112622.317.png",
+        "kind": "article",
+        "alt": "Gaz : l’Europe face à un hiver sous tension",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/gaz-leurope-face-a-un-hiver-sous-tension/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/gaz-leurope-face-a-un-hiver-sous-tension/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-04",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/Vignettes-videos-2026-12-02T112622.317.png",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -28803,7 +29123,7 @@ window.LDV_NEWS = {
       "imageCheckedAt": "2026-12-04T09:03:26.163680+00:00"
     }
   ],
-  "checkedAt": "2026-12-04T09:03:20.385447+00:00",
+  "checkedAt": "2026-12-04T23:34:59.111523+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -28852,13 +29172,13 @@ window.LDV_NEWS = {
       {
         "source": "Blablachars",
         "ok": true,
-        "recentItems": 5,
+        "recentItems": 4,
         "error": null
       },
       {
         "source": "Forces Operations Blog",
         "ok": true,
-        "recentItems": 4,
+        "recentItems": 3,
         "error": null
       },
       {
@@ -28870,7 +29190,7 @@ window.LDV_NEWS = {
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 4,
+        "recentItems": 6,
         "error": null
       },
       {
@@ -28880,8 +29200,8 @@ window.LDV_NEWS = {
         "error": null
       }
     ],
-    "newItems": 13,
-    "articleImages": 701,
+    "newItems": 9,
+    "articleImages": 708,
     "duplicateHeadlinesSkipped": 0
   }
 };
