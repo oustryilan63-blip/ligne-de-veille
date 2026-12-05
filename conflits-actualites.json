@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-05T15:58:07.563359+00:00",
+  "checkedAt": "2026-12-05T22:52:32.755279+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -10,9 +10,11 @@
     "timezone": "Europe/Paris"
   },
   "coverage": {
-    "ok": 11,
+    "ok": 10,
     "total": 11,
-    "unavailable": []
+    "unavailable": [
+      "Sénat — Défense"
+    ]
   },
   "topics": {
     "ukraine-guerre-enjeux": {
@@ -53,9 +55,9 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-05T15:58:17.588282+00:00",
+        "checkedAt": "2026-12-05T22:53:00.882882+00:00",
         "updatedAt": "2026-12-05T15:58:17.588282+00:00",
-        "status": "updated",
+        "status": "unchanged",
         "paragraphs": [
           {
             "title": "Kiev sous les drones russes, l’ONU dénonce des attaques « inacceptables »",
@@ -116,7 +118,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-05T15:58:17.588282+00:00",
+        "checkedAt": "2026-12-05T22:53:00.882882+00:00",
         "updatedAt": "2026-11-30T19:46:36.272875+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -171,13 +173,21 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-05T15:58:17.588282+00:00",
-        "updatedAt": "2026-12-05T15:58:17.588282+00:00",
+        "checkedAt": "2026-12-05T22:53:00.882882+00:00",
+        "updatedAt": "2026-12-05T22:53:00.882882+00:00",
         "status": "updated",
         "paragraphs": [
           {
-            "title": "En direct : un pilote américain secouru après le crash d'un F-16 près du détroit d'Ormuz",
-            "text": "Donald Trump a annoncé vendredi le sauvetage d'un pilote américain après le crash d'un F-16 aux abords du détroit d'Ormuz, près de l'Iran. Le président américain a indiqué que le militaire était en bonne santé, tandis que le haut commandement militaire iranien a déclaré que l'avion en question avait été abattu par un tir ami. Suivez notre direct.",
+            "title": "Reportage à Gaza : les déplacés du conflit à la merci de la pluie",
+            "text": "Nour Khalifa a tout juste accouché la veille. Elle tient son nouveau-né dans ses bras, au milieu des eaux de pluie qui ont envahi la tente où elle vit avec ses enfants, dans un camp de déplacés à l’ouest de Gaza-ville.",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159955",
+            "publishedAt": "2026-12-05T12:00:00+00:00"
+          },
+          {
+            "title": "Un pilote américain secouru après le crash d'un F-16 près du détroit d'Ormuz",
+            "text": "Donald Trump a annoncé vendredi le sauvetage d'un pilote américain après le crash d'un F-16 aux abords du détroit d'Ormuz, près de l'Iran. Le président américain a indiqué que le militaire était en bonne santé, tandis que le haut commandement militaire iranien a déclaré que l'avion en question avait été abattu par un tir ami. Revivez les événements.",
             "truncated": false,
             "source": "France 24",
             "url": "https://www.france24.com/fr/moyen-orient/20261205-en-direct-trump-annonce-sauvetage-pilote-am%C3%A9ricain-apres-le-crash-d-un-f16-iran-d%C3%A9troit-d-ormuz",
@@ -190,14 +200,6 @@
             "source": "France 24",
             "url": "https://www.france24.com/fr/moyen-orient/20261204-photo-preuve-iran-utilise-starlink-contre-etats-unis",
             "publishedAt": "2026-12-04T17:20:50+00:00"
-          },
-          {
-            "title": "Yémen : un premier convoi humanitaire de l’ONU se dirige vers Taëz encerclée",
-            "text": "Un premier convoi humanitaire organisé par les Nations Unies depuis l’escalade des hostilités entre les rebelles houthistes et les forces progouvernementales au Yémen a quitté vendredi Aden en direction de Taëz, dans le sud-ouest du pays, s’est félicité un porte-parole du Secrétaire général de l’ONU.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159960",
-            "publishedAt": "2026-12-04T12:00:00+00:00"
           }
         ],
         "sources": [

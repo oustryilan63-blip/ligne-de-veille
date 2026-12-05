@@ -4,6 +4,76 @@ window.LDV_NEWS = {
   "items": [
     {
       "date": "2026-12-05",
+      "publishedAt": "2026-12-05T21:36:02+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "HII Lays Keel of Aircraft Carrier Doris Miller (CVN 81)",
+      "url": "https://www.navalnews.com/naval-news/2026/12/hii-lays-keel-of-aircraft-carrier-doris-miller-cvn-81/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Aircraft Carrier",
+        "CVN 81",
+        "HII"
+      ],
+      "sourceExcerpt": {
+        "text": "HII’s Newport News Shipbuilding laid the keel for the U.S. Navy aircraft carrier Doris Miller (CVN 81) on Dec. 5,…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-05T22:52:59.686101+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/HII-Lays-Keel-of-Aircraft-Carrier-Doris-Miller-CVN-81-768x512.jpg",
+        "kind": "article",
+        "alt": "HII Lays Keel of Aircraft Carrier Doris Miller (CVN 81)",
+        "credit": "Ashley Cowan/HII).",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/hii-lays-keel-of-aircraft-carrier-doris-miller-cvn-81/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/hii-lays-keel-of-aircraft-carrier-doris-miller-cvn-81/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-05",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/HII-Lays-Keel-of-Aircraft-Carrier-Doris-Miller-CVN-81.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T21:18:35+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Abou Moumen le Tchétchène dans le Nil-Bleu : les organisations djihadistes peuvent-elles retrouver un ancrage au Soudan ?",
+      "url": "https://www.revueconflits.com/abou-moumen-le-tchetchene-dans-le-nil-bleu-les-organisations-djihadistes-peuvent-elles-retrouver-un-ancrage-au-soudan/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Afrique",
+        "Soudan"
+      ],
+      "imageCheckedAt": "2026-12-05T22:52:59.686101+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2023/04/Soudan-carte.png",
+        "kind": "article",
+        "alt": "Abou Moumen le Tchétchène dans le Nil-Bleu : les organisations djihadistes peuvent-elles retrouver un ancrage au Soudan ?",
+        "credit": "Soudan (c) Conflits",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/abou-moumen-le-tchetchene-dans-le-nil-bleu-les-organisations-djihadistes-peuvent-elles-retrouver-un-ancrage-au-soudan/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/abou-moumen-le-tchetchene-dans-le-nil-bleu-les-organisations-djihadistes-peuvent-elles-retrouver-un-ancrage-au-soudan/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-05",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2023/04/Soudan-carte.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-05",
       "publishedAt": "2026-12-05T14:51:42+00:00",
       "source": "Zone Militaire — Opex360",
       "sourceType": "Presse spécialisée",
@@ -109,6 +179,50 @@ window.LDV_NEWS = {
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-05",
         "assetUrl": "https://www.opex360.com/wp-content/uploads/capint-knds-20260615.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T11:15:09+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "La Chine a tenté d’intercepter un missile balistique depuis un satellite placé sur une orbite basse",
+      "url": "https://www.opex360.com/2026/12/05/la-chine-a-tente-dintercepter-un-missile-balistique-depuis-un-satellite-place-sur-une-orbite-basse/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Asie-Pacifique",
+        "Espace",
+        "arme spatiale",
+        "Chine",
+        "Défense antimissile",
+        "Etats-Unis",
+        "Golden Dome",
+        "interception",
+        "missile",
+        "Shiyan-33"
+      ],
+      "sourceExcerpt": {
+        "text": "Reprenant les grandes lignes de l’Initiative de défense stratégique [IDS, surnommée «Guerre des étoiles»] abandonnée après la fin de la…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-05T22:52:59.686101+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/vantor-20261205.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « La Chine a tenté d’intercepter un missile balistique depuis un satellite placé sur une orbite basse ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/05/la-chine-a-tente-dintercepter-un-missile-balistique-depuis-un-satellite-place-sur-une-orbite-basse/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/05/la-chine-a-tente-dintercepter-un-missile-balistique-depuis-un-satellite-place-sur-une-orbite-basse/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-05",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/vantor-20261205.jpg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -376,6 +490,52 @@ window.LDV_NEWS = {
     },
     {
       "date": "2026-12-04",
+      "publishedAt": "2026-12-04T15:36:01+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "La Norvège commande des hélicoptères AW101 Merlin auprès du Royaume-Uni pour équiper ses futures frégates",
+      "url": "https://www.opex360.com/2026/12/04/la-norvege-commande-des-helicopteres-aw101-merlin-aupres-du-royaume-uni-pour-equiper-ses-futures-fregates/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Forces aériennes",
+        "Forces navales",
+        "AW101",
+        "frégate Type 26",
+        "Grand Nord",
+        "Leonardo UK",
+        "Lunna House",
+        "lutte anti-sous-marine",
+        "Merlin",
+        "Norvège",
+        "Royaume-Uni"
+      ],
+      "sourceExcerpt": {
+        "text": "En juin 2022, jugeant leur disponibilité insuffisante au regard des sommes dépensées pour assurer leur maintien en condition opérationnelle [MCO],…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-05T22:52:59.686101+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/merlinhc4-20260603.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « La Norvège commande des hélicoptères AW101 Merlin auprès du Royaume-Uni pour équiper ses futures frégates ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/04/la-norvege-commande-des-helicopteres-aw101-merlin-aupres-du-royaume-uni-pour-equiper-ses-futures-fregates/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/04/la-norvege-commande-des-helicopteres-aw101-merlin-aupres-du-royaume-uni-pour-equiper-ses-futures-fregates/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-05",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/merlinhc4-20260603.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-04",
       "publishedAt": "2026-12-04T14:49:52+00:00",
       "source": "Naval News",
       "sourceType": "Presse spécialisée",
@@ -511,6 +671,43 @@ window.LDV_NEWS = {
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-05",
         "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/vlcsnap-2026-12-04-13h50m43s563.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T10:29:16+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Fincantieri signs contract with Albanian Ministry of Defence for one new naval vessel",
+      "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-signs-contract-with-albanian-ministry-of-defence-for-one-new-naval-vessel/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Albania",
+        "Fincantieri"
+      ],
+      "sourceExcerpt": {
+        "text": "Fincantieri has signed a contract with the Ministry of Defense of the Republic of Albania for the design and construction…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-05T22:52:59.686101+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/fincantieri-albania-1024x527.png",
+        "kind": "article",
+        "alt": "Image principale de l’article « Fincantieri signs contract with Albanian Ministry of Defence for one new naval vessel ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/fincantieri-signs-contract-with-albanian-ministry-of-defence-for-one-new-naval-vessel/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/fincantieri-signs-contract-with-albanian-ministry-of-defence-for-one-new-naval-vessel/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-05",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/fincantieri-albania-1024x527.png",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -29455,7 +29652,7 @@ window.LDV_NEWS = {
       "imageCheckedAt": "2026-12-05T15:58:11.695479+00:00"
     }
   ],
-  "checkedAt": "2026-12-05T15:58:07.563359+00:00",
+  "checkedAt": "2026-12-05T22:52:32.755279+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -29467,9 +29664,9 @@ window.LDV_NEWS = {
     "sources": [
       {
         "source": "Sénat — Défense",
-        "ok": true,
-        "recentItems": 2,
-        "error": null
+        "ok": false,
+        "recentItems": 0,
+        "error": "<urlopen error [Errno 101] Network is unreachable>"
       },
       {
         "source": "Ministère britannique de la Défense",
@@ -29532,8 +29729,8 @@ window.LDV_NEWS = {
         "error": null
       }
     ],
-    "newItems": 10,
-    "articleImages": 715,
+    "newItems": 5,
+    "articleImages": 720,
     "duplicateHeadlinesSkipped": 0
   }
 };
