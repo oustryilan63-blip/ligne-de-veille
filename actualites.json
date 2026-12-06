@@ -1,7 +1,213 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T14:08:29+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "La France développe un drone de combat pour épauler son Rafale F5, la Chine dévoile un chasseur furtif qui fait les deux : le LDMF vole…",
+      "url": "https://www.forum-militaire.fr/la-france-developpe-un-drone-de-combat-pour-epauler-son-rafale-f5-la-chine-devoile-un-chasseur-furtif-qui-fait-les-deux-le-ldmf-vole-avec-ou-sans-pilote/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Armées de l'air",
+        "drone"
+      ],
+      "sourceExcerpt": {
+        "text": "À quelques jours du salon de Zhuhai, le constructeur chinois AVIC a installé deux maquettes d’un chasseur furtif léger, le…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T12:26:56+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "L’armée de l’Air & de l’Espace veut louer des avions de voltige à propulsion électrique",
+      "url": "https://www.opex360.com/2026/12/06/larmee-de-lair-de-lespace-veut-louer-des-avions-de-voltige-a-propulsion-electrique/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces aériennes",
+        "aAE",
+        "armée de l'Air & de l'Espace",
+        "AURA AERO",
+        "avion électrique",
+        "demande d'informations",
+        "DMAé",
+        "École de l'Air & de l'Espace",
+        "formation",
+        "voltige"
+      ],
+      "sourceExcerpt": {
+        "text": "En 2021, le général Philippe Lavigne, alors chef d’état-major de l’armée de l’Air & de l’Espace [CEMAAE], s’était dit «impressionné»…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/integral-m-20261206.png",
+        "kind": "article",
+        "alt": "Image principale de l’article « L’armée de l’Air & de l’Espace veut louer des avions de voltige à propulsion électrique ».",
+        "credit": "Integral M – Aura M / Aura Aero",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/06/larmee-de-lair-de-lespace-veut-louer-des-avions-de-voltige-a-propulsion-electrique/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/06/larmee-de-lair-de-lespace-veut-louer-des-avions-de-voltige-a-propulsion-electrique/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-06",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/integral-m-20261206.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T11:21:52+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Avec DINAMO, l’armée de Terre pourra produire et distribuer de l’électricité sur le champ de bataille",
+      "url": "https://www.opex360.com/2026/12/06/avec-dinamo-larmee-de-terre-pourra-produire-et-distribuer-de-lelectricite-sur-le-champ-de-bataille/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces terrestres",
+        "Technologie",
+        "armée de terre",
+        "CALT",
+        "CASU",
+        "DGA TT",
+        "DINAMO",
+        "DOUMENC 26",
+        "électricité",
+        "énergie",
+        "groupe électrogène",
+        "SIMMT"
+      ],
+      "sourceExcerpt": {
+        "text": "En octobre, le ministère des Armées a actualisé sa «Stratégie énergétique de défense» [SED] afin de prendre en compte l’hypothèse…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/dinamo-20261206.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Avec DINAMO, l’armée de Terre pourra produire et distribuer de l’électricité sur le champ de bataille ».",
+        "credit": "Capture d’écran",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/06/avec-dinamo-larmee-de-terre-pourra-produire-et-distribuer-de-lelectricite-sur-le-champ-de-bataille/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/06/avec-dinamo-larmee-de-terre-pourra-produire-et-distribuer-de-lelectricite-sur-le-champ-de-bataille/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-06",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/dinamo-20261206.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T09:25:22+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "« Les chars britanniques Challenger 2 se cachent pour mourir » : le Royaume-Uni ne sait pas quelle voie choisir entre les options…",
+      "url": "https://www.forum-militaire.fr/les-chars-britanniques-challenger-2-se-cachent-pour-mourir-le-royaume-uni-ne-sait-pas-quelle-voie-choisir-entre-les-options-francaise-allemande-et-americaine/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées de terre",
+        "char"
+      ],
+      "sourceExcerpt": {
+        "text": "Que faire des chars Challenger 2 britanniques qui n’ont pas été retenus pour la modernisation au standard Challenger 3 ?…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T03:00:30+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "De Nasser à Sissi : l’armée au cœur du capitalisme d’État égyptien",
+      "url": "https://www.revueconflits.com/de-nasser-a-sissi-larmee-au-coeur-du-capitalisme-detat-egyptien/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Économie, énergies et entreprises",
+        "Maghreb",
+        "Revue Conflits",
+        "Abonné",
+        "Économie",
+        "Égypte",
+        "Forces armées"
+      ],
+      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2025/01/adrian-dascal-22fcgpq8Xj4-unsplash-scaled-e1736529210325.jpg",
+        "kind": "article",
+        "alt": "De Nasser à Sissi : l’armée au cœur du capitalisme d’État égyptien",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/de-nasser-a-sissi-larmee-au-coeur-du-capitalisme-detat-egyptien/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/de-nasser-a-sissi-larmee-au-coeur-du-capitalisme-detat-egyptien/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-06",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2025/01/adrian-dascal-22fcgpq8Xj4-unsplash-scaled-e1736529210325.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T02:54:12+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Les funérailles en Côte d’Ivoire, entre douleur, tractations et dépenses exorbitantes",
+      "url": "https://www.revueconflits.com/les-funerailles-en-cote-divoire-entre-douleur-tractations-et-depenses-exorbitantes/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Afrique",
+        "Abonné",
+        "Côte d'Ivoire",
+        "Reportage"
+      ],
+      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/louis_abou-abidjan-4700467-scaled-e1796554566117.jpg",
+        "kind": "article",
+        "alt": "Les funérailles en Côte d’Ivoire, entre douleur, tractations et dépenses exorbitantes",
+        "credit": "(C) Pixabay.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/les-funerailles-en-cote-divoire-entre-douleur-tractations-et-depenses-exorbitantes/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/les-funerailles-en-cote-divoire-entre-douleur-tractations-et-depenses-exorbitantes/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-06",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/louis_abou-abidjan-4700467-scaled-e1796554566117.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-12-05",
       "publishedAt": "2026-12-05T21:36:02+00:00",
@@ -748,6 +954,45 @@
     },
     {
       "date": "2026-12-04",
+      "publishedAt": "2026-12-04T09:28:54+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
+      "url": "https://www.navalnews.com/naval-news/2026/12/french-navy-slam-f-naval-drone-flotilla-thales-brest/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "French Navy",
+        "Mine Warfare",
+        "SLAMF",
+        "Thales"
+      ],
+      "sourceExcerpt": {
+        "text": "The French Navy has inaugurated its Atlantic Naval Drone Flotilla and Thales-built SLAM-F Shore Operation Center in Brest to advance…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/2026_MBST_292_U_002_012-768x512.jpg",
+        "kind": "article",
+        "alt": "French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
+        "credit": "Romuald Le Hénaff/Marine Nationale/Défense",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/french-navy-slam-f-naval-drone-flotilla-thales-brest/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/french-navy-slam-f-naval-drone-flotilla-thales-brest/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-06",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/2026_MBST_292_U_002_012.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-04",
       "publishedAt": "2026-12-04T07:53:47+00:00",
       "source": "Forum Militaire",
       "sourceType": "Presse spécialisée",
@@ -981,6 +1226,44 @@
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-04",
         "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/KSOT-in-KRI-Makassars-well-deck.-TNI-AL-picture.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T20:43:58+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Brazil Conducts First MANSUP-ER Anti-Ship Missile Launch",
+      "url": "https://www.navalnews.com/naval-news/2026/12/brazil-conducts-first-mansup-er-anti-ship-missile-launch/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Anti-ship missile",
+        "Edge Group",
+        "MANSUP ER"
+      ],
+      "sourceExcerpt": {
+        "text": "Brazilian firm SIATT conducted the first launch of the MANSUP-ER anti-ship missile on November 27, 2026, validating initial flight and…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/MANSUP-ER-firing-768x432.jpeg",
+        "kind": "article",
+        "alt": "Brazil Conducts First MANSUP-ER Anti-Ship Missile Launch",
+        "credit": "The first firing of MANSUP ER anti-ship missile (Screenshot from SIATT video)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/brazil-conducts-first-mansup-er-anti-ship-missile-launch/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/brazil-conducts-first-mansup-er-anti-ship-missile-launch/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-06",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/MANSUP-ER-firing.jpeg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -1724,7 +2007,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-05T15:58:11.695479+00:00"
+      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00"
     },
     {
       "date": "2026-12-02",
@@ -1737,7 +2020,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-05T15:58:11.695479+00:00"
+      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00"
     },
     {
       "date": "2026-12-01",
@@ -5203,7 +5486,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-05T15:58:11.695479+00:00"
+      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00"
     },
     {
       "date": "2026-11-23",
@@ -6571,7 +6854,7 @@
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-12-05T15:58:11.695479+00:00"
+      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00"
     },
     {
       "date": "2026-11-20",
@@ -21695,7 +21978,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-05T15:58:11.695479+00:00"
+      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00"
     },
     {
       "date": "2026-10-23",
@@ -21708,7 +21991,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-05T15:58:11.695479+00:00"
+      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00"
     },
     {
       "date": "2026-10-22",
@@ -22332,7 +22615,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-05T15:58:11.695479+00:00"
+      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00"
     },
     {
       "date": "2026-10-21",
@@ -29435,7 +29718,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-05T15:58:11.695479+00:00"
+      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00"
     },
     {
       "date": "2026-10-07",
@@ -29649,10 +29932,10 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-05T15:58:11.695479+00:00"
+      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00"
     }
   ],
-  "checkedAt": "2026-12-05T22:52:32.755279+00:00",
+  "checkedAt": "2026-12-06T15:59:29.208214+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -29664,9 +29947,9 @@
     "sources": [
       {
         "source": "Sénat — Défense",
-        "ok": false,
-        "recentItems": 0,
-        "error": "<urlopen error [Errno 101] Network is unreachable>"
+        "ok": true,
+        "recentItems": 2,
+        "error": null
       },
       {
         "source": "Ministère britannique de la Défense",
@@ -29729,8 +30012,8 @@
         "error": null
       }
     ],
-    "newItems": 5,
-    "articleImages": 720,
+    "newItems": 8,
+    "articleImages": 726,
     "duplicateHeadlinesSkipped": 0
   }
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-05T22:52:32.755279+00:00",
+  "checkedAt": "2026-12-06T15:59:29.208214+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -10,11 +10,9 @@
     "timezone": "Europe/Paris"
   },
   "coverage": {
-    "ok": 10,
+    "ok": 11,
     "total": 11,
-    "unavailable": [
-      "Sénat — Défense"
-    ]
+    "unavailable": []
   },
   "topics": {
     "ukraine-guerre-enjeux": {
@@ -55,26 +53,10 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-05T22:53:00.882882+00:00",
-        "updatedAt": "2026-12-05T15:58:17.588282+00:00",
-        "status": "unchanged",
+        "checkedAt": "2026-12-06T15:59:42.133086+00:00",
+        "updatedAt": "2026-12-06T15:59:42.133086+00:00",
+        "status": "updated",
         "paragraphs": [
-          {
-            "title": "Kiev sous les drones russes, l’ONU dénonce des attaques « inacceptables »",
-            "text": "Les Nations Unies dénoncent une nouvelle intensification des frappes russes contre les grandes villes ukrainiennes, notamment Kiev, où les attaques de drones ont fait de nombreuses victimes civiles et endommagé des immeubles d’habitation, des bâtiments commerciaux et culturels ainsi que des infrastructures essentielles.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159958",
-            "publishedAt": "2026-12-04T12:00:00+00:00"
-          },
-          {
-            "title": "De Khartoum à Kharkiv, la lutte contre le VIH ne désarme pas",
-            "text": "Au Soudan, la guerre fait vaciller le système de santé et menace l'accès aux traitements contre le VIH. En Ukraine, un ancien combattant séropositif raconte comment il a tenu sur le front sans jamais renoncer à se soigner. De Khartoum à Kharkiv, deux conflits, deux trajectoires, un même combat : empêcher la guerre de condamner les personnes vivant avec le VIH.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159928",
-            "publishedAt": "2026-12-01T12:00:00+00:00"
-          },
           {
             "title": "De l’Ukraine à la Corée au Nord : le camp Songdowon mêlé au scandale des enfants déportés",
             "text": "La Corée du Nord a expulsé l’attaché diplomatique suisse à Pyongyang en réponse à la décision de Berne de sanctionner un camp pour enfants accusé d’aider la Russie dans son programme de déportation et de rééducation forcée d’enfants ukrainiens. L’UE et le Royaume-Uni ont également pris des sanctions contre ce centre géré par le régime nord-coréen, l'un des principaux alliés de la Russie dans sa guerre en Ukraine.",
@@ -87,7 +69,7 @@
         "sources": [
           {
             "source": "ONU Info",
-            "ok": true
+            "ok": false
           },
           {
             "source": "France 24",
@@ -118,7 +100,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-05T22:53:00.882882+00:00",
+        "checkedAt": "2026-12-06T15:59:42.133086+00:00",
         "updatedAt": "2026-11-30T19:46:36.272875+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -173,17 +155,17 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-05T22:53:00.882882+00:00",
-        "updatedAt": "2026-12-05T22:53:00.882882+00:00",
+        "checkedAt": "2026-12-06T15:59:42.133086+00:00",
+        "updatedAt": "2026-12-06T15:59:42.133086+00:00",
         "status": "updated",
         "paragraphs": [
           {
-            "title": "Reportage à Gaza : les déplacés du conflit à la merci de la pluie",
-            "text": "Nour Khalifa a tout juste accouché la veille. Elle tient son nouveau-né dans ses bras, au milieu des eaux de pluie qui ont envahi la tente où elle vit avec ses enfants, dans un camp de déplacés à l’ouest de Gaza-ville.",
+            "title": "En direct : longtemps menacée par les Houthis, la tour Al-Faisaliah à Riyad touchée par un drone",
+            "text": "La tour Al-Faisaliah, un gratte-ciel emblématique de Riyad, a été touchée par un drone dimanche, selon un témoin de Reuters. Les Houthis, qui combattent le gouvernement yéménite soutenu par Riyad, avaient menacé de frapper cette tour. Le chef de la branche militaire du Hamas, Nafez Sabih, a été tué par une frappe israélienne menée dans la nuit, a annoncé le cabinet du Premier ministre israélien Benjamin Netanyahu.",
             "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159955",
-            "publishedAt": "2026-12-05T12:00:00+00:00"
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/moyen-orient/20261206-en-direct-israel-annonce-avoir-tue-chef-militaire-hamas-dans-frappe-gaza-guerre",
+            "publishedAt": "2026-12-06T06:14:58+00:00"
           },
           {
             "title": "Un pilote américain secouru après le crash d'un F-16 près du détroit d'Ormuz",
@@ -192,20 +174,12 @@
             "source": "France 24",
             "url": "https://www.france24.com/fr/moyen-orient/20261205-en-direct-trump-annonce-sauvetage-pilote-am%C3%A9ricain-apres-le-crash-d-un-f16-iran-d%C3%A9troit-d-ormuz",
             "publishedAt": "2026-12-05T07:33:57+00:00"
-          },
-          {
-            "title": "Iran : une photo prouve que les Gardiens de la Révolution utilisent des terminaux Starlink",
-            "text": "L’Iran utilise bien des terminaux Starlink dans sa guerre contre les États-Unis : c’est ce que prouve une photo publiée sur les réseaux sociaux par des comptes iraniens proches des Gardiens de la révolution et repérée par la rédaction des Observateurs de France 24. Cette image contredit les récents démentis de Starlink, la société d’Elon Musk, sur l'utilisation militaire iranienne de son service Internet par satellite.",
-            "truncated": false,
-            "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261204-photo-preuve-iran-utilise-starlink-contre-etats-unis",
-            "publishedAt": "2026-12-04T17:20:50+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": true
+            "ok": false
           },
           {
             "source": "France 24",
