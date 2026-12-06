@@ -4,6 +4,36 @@ window.LDV_NEWS = {
   "items": [
     {
       "date": "2026-12-06",
+      "publishedAt": "2026-12-06T17:13:50+00:00",
+      "source": "Ministère britannique de la Défense",
+      "sourceType": "Source officielle",
+      "title": "Ukraine's air force gets stronger with specialist UK training as Defence Secretary welcomes President Zelenskyy to RAF Brize Norton",
+      "url": "https://www.gov.uk/government/news/ukraines-air-force-gets-stronger-with-specialist-uk-training-as-defence-secretary-welcomes-president-zelenskyy-to-raf-brize-norton",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Ministère britannique de la Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "sourceExcerpt": {
+        "text": "The next generation of Ukrainian military pilots are being trained with specialist RAF support, as the Defence Secretary welcomes President…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-06T22:59:02.579259+00:00",
+      "image": {
+        "src": "https://assets.publishing.service.gov.uk/media/6b15977a2e2e489d043d19ce/s300_JCCU-20261206-0067-1311.jpg",
+        "kind": "article",
+        "alt": "Image fournie avec cette publication par le ministère britannique de la Défense.",
+        "credit": "Ministry of Defence / Crown copyright",
+        "license": "OGL v3",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "sourceUrl": "https://www.gov.uk/government/news/ukraines-air-force-gets-stronger-with-specialist-uk-training-as-defence-secretary-welcomes-president-zelenskyy-to-raf-brize-norton",
+        "provider": "gov-uk",
+        "rightsUrl": "https://www.gov.uk/government/news/ukraines-air-force-gets-stronger-with-specialist-uk-training-as-defence-secretary-welcomes-president-zelenskyy-to-raf-brize-norton",
+        "evidence": "official-editorial-lead",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "date": "2026-12-06",
       "publishedAt": "2026-12-06T14:08:29+00:00",
       "source": "Forum Militaire",
       "sourceType": "Presse spécialisée",
@@ -877,6 +907,48 @@ window.LDV_NEWS = {
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-05",
         "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/vlcsnap-2026-12-04-13h50m43s563.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T11:55:31+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Russie : Un incident sérieux est survenu dans un centre de recherche sur les armes nucléaires",
+      "url": "https://www.opex360.com/2026/12/04/russie-un-incident-serieux-est-survenu-dans-un-centre-de-recherche-sur-les-armes-nucleaires/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Non classé",
+        "arme nucléaire",
+        "incident",
+        "Institut panrusse de recherche scientifique en physique expérimentale",
+        "Rosatom",
+        "Russie",
+        "Sarov",
+        "VNIIEF"
+      ],
+      "sourceExcerpt": {
+        "text": "Implanté depuis 1946 à Sarov, ville située dans la région de Nijni Novgorod, à environ 450 km de Moscou, l’Institut…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-06T22:59:02.579259+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/russie-20261204.jpeg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Russie : Un incident sérieux est survenu dans un centre de recherche sur les armes nucléaires ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/04/russie-un-incident-serieux-est-survenu-dans-un-centre-de-recherche-sur-les-armes-nucleaires/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/04/russie-un-incident-serieux-est-survenu-dans-un-centre-de-recherche-sur-les-armes-nucleaires/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-06",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/russie-20261204.jpeg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -29935,7 +30007,7 @@ window.LDV_NEWS = {
       "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00"
     }
   ],
-  "checkedAt": "2026-12-06T15:59:29.208214+00:00",
+  "checkedAt": "2026-12-06T22:58:58.688378+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -29954,7 +30026,7 @@ window.LDV_NEWS = {
       {
         "source": "Ministère britannique de la Défense",
         "ok": true,
-        "recentItems": 1,
+        "recentItems": 2,
         "error": null
       },
       {
@@ -30012,8 +30084,8 @@ window.LDV_NEWS = {
         "error": null
       }
     ],
-    "newItems": 8,
-    "articleImages": 726,
+    "newItems": 2,
+    "articleImages": 728,
     "duplicateHeadlinesSkipped": 0
   }
 };
