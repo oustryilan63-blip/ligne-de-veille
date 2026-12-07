@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-06T22:58:58.688378+00:00",
+  "checkedAt": "2026-12-07T20:17:56.055029+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -53,26 +53,10 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-06T22:59:03.740233+00:00",
-        "updatedAt": "2026-12-06T22:59:03.740233+00:00",
+        "checkedAt": "2026-12-07T20:18:10.908072+00:00",
+        "updatedAt": "2026-12-07T20:18:10.908072+00:00",
         "status": "updated",
         "paragraphs": [
-          {
-            "title": "Kiev sous les drones russes, l’ONU dénonce des attaques « inacceptables »",
-            "text": "Les Nations Unies dénoncent une nouvelle intensification des frappes russes contre les grandes villes ukrainiennes, notamment Kiev, où les attaques de drones ont fait de nombreuses victimes civiles et endommagé des immeubles d’habitation, des bâtiments commerciaux et culturels ainsi que des infrastructures essentielles.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159958",
-            "publishedAt": "2026-12-04T12:00:00+00:00"
-          },
-          {
-            "title": "De Khartoum à Kharkiv, la lutte contre le VIH ne désarme pas",
-            "text": "Au Soudan, la guerre fait vaciller le système de santé et menace l'accès aux traitements contre le VIH. En Ukraine, un ancien combattant séropositif raconte comment il a tenu sur le front sans jamais renoncer à se soigner. De Khartoum à Kharkiv, deux conflits, deux trajectoires, un même combat : empêcher la guerre de condamner les personnes vivant avec le VIH.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159928",
-            "publishedAt": "2026-12-01T12:00:00+00:00"
-          },
           {
             "title": "De l’Ukraine à la Corée au Nord : le camp Songdowon mêlé au scandale des enfants déportés",
             "text": "La Corée du Nord a expulsé l’attaché diplomatique suisse à Pyongyang en réponse à la décision de Berne de sanctionner un camp pour enfants accusé d’aider la Russie dans son programme de déportation et de rééducation forcée d’enfants ukrainiens. L’UE et le Royaume-Uni ont également pris des sanctions contre ce centre géré par le régime nord-coréen, l'un des principaux alliés de la Russie dans sa guerre en Ukraine.",
@@ -85,7 +69,7 @@
         "sources": [
           {
             "source": "ONU Info",
-            "ok": true
+            "ok": false
           },
           {
             "source": "France 24",
@@ -116,7 +100,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-06T22:59:03.740233+00:00",
+        "checkedAt": "2026-12-07T20:18:10.908072+00:00",
         "updatedAt": "2026-11-30T19:46:36.272875+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -171,39 +155,31 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-06T22:59:03.740233+00:00",
-        "updatedAt": "2026-12-06T22:59:03.740233+00:00",
+        "checkedAt": "2026-12-07T20:18:10.908072+00:00",
+        "updatedAt": "2026-12-07T20:18:10.908072+00:00",
         "status": "updated",
         "paragraphs": [
           {
-            "title": "Au Liban, les partisans du Hezbollah manifestent pour le sixième jour consécutif",
-            "text": "Des partisans du Hezbollah ont bloqué dimanche la route de l'aéroport international de Beyrouth, manifestant pour la sixième journée consécutive et intensifiant leur protestation contre le gouvernement qui cherche à obtenir le désarmement du groupe pro-iranien. Le président Joseph Aoun avait plus tôt mis en garde contre une escalade des tensions.",
+            "title": "Liban : des partisans du Hezbollah bloquent la route de l’aéroport de Beyrouth",
+            "text": "Des partisans du Hezbollah ont bloqué dimanche soir la route de l'aéroport international de Beyrouth, protestant, pour la sixième journée consécutive, contre un durcissement gouvernemental envers leur mouvement, malgré un appel du président à ne pas aggraver les tensions dans le pays.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261206-liban-nouvelles-manifestations-de-partisans-du-hezbollah-apr%C3%A8s-une-mise-en-garde-du-pr%C3%A9sident",
-            "publishedAt": "2026-12-06T10:23:31+00:00"
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-liban-des-partisans-du-hezbollah-bloquent-la-route-de-l-a%C3%A9roport-de-beyrouth",
+            "publishedAt": "2026-12-07T17:11:19+00:00"
           },
           {
-            "title": "En direct : un drone des Houthis frappe la tour emblématique Al-Faisaliah de Riyad",
-            "text": "La tour Al-Faisaliah, un gratte-ciel emblématique de Riyad, en Arabie saoudite, a été frappée dimanche par un drone des Houthis. Dans les Territoires palestiniens, le chef de la branche militaire du Hamas, Nafez Sabih, a par ailleurs été tué par une frappe israélienne menée dans la nuit à Gaza, a annoncé le cabinet du Premier ministre Benjamin Netanyahu. Suivez notre direct.",
+            "title": "Manifestations du Hezbollah : \"La population libanaise ne sortira pas gagnante de ce bras de fer\"",
+            "text": "Opposé à son désarmement, le Hezbollah s'est lancé depuis une semaine dans une confrontation avec les autorités libanaises, protestant contre l'interdiction de ses activités militaires et le renvoi devant la plus haute juridiction du pays d'une affaire de trafic d’explosifs. Karim El Mufti, chargé d'enseignement à Sciences Po Paris et à l'Université Saint-Joseph de Beyrouth, revient sur les enjeux de ce bras de fer.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261206-en-direct-israel-annonce-avoir-tue-chef-militaire-hamas-dans-frappe-gaza-guerre",
-            "publishedAt": "2026-12-06T06:14:58+00:00"
-          },
-          {
-            "title": "Reportage à Gaza : les déplacés du conflit à la merci de la pluie",
-            "text": "Nour Khalifa a tout juste accouché la veille. Elle tient son nouveau-né dans ses bras, au milieu des eaux de pluie qui ont envahi la tente où elle vit avec ses enfants, dans un camp de déplacés à l’ouest de Gaza-ville.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159955",
-            "publishedAt": "2026-12-05T12:00:00+00:00"
+            "url": "https://www.france24.com/fr/moyen-orient/20261207-liban-manifestations-du-hezbollah-la-population-libanaise-ne-sortira-pas-gagnante-de-ce-bras-de-fer",
+            "publishedAt": "2026-12-07T16:54:22+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": true
+            "ok": false
           },
           {
             "source": "France 24",

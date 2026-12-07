@@ -1,7 +1,539 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T18:22:15+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Avec le «programme 410», le ministère des Armées veut expérimenter des robots humanoïdes",
+      "url": "https://www.opex360.com/2026/12/07/avec-le-programme-410-le-ministere-des-armees-veut-experimenter-des-robots-humanoides/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Technologie",
+        "Agence de l'innovation de Défense",
+        "DGA",
+        "Direction général de l'armement",
+        "humanoïde",
+        "ministère des Armées",
+        "programme 410",
+        "robotique"
+      ],
+      "sourceExcerpt": {
+        "text": "Alors que la Chine accélère ses travaux sur les robots humanoïdes pouvant faire office de «soldat», comme en témoigne le…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/phantom-20261207.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Avec le «programme 410», le ministère des Armées veut expérimenter des robots humanoïdes ».",
+        "credit": "PHantom MK1 de Foundation",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/07/avec-le-programme-410-le-ministere-des-armees-veut-experimenter-des-robots-humanoides/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/07/avec-le-programme-410-le-ministere-des-armees-veut-experimenter-des-robots-humanoides/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-07",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/phantom-20261207.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T17:20:30+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le ministère des Armées a lancé l’exercice de prospective «Défense 2040» pour se réapproprier la culture du temps long",
+      "url": "https://www.opex360.com/2026/12/07/le-ministere-des-armees-a-lance-lexercice-de-prospective-defense-2040-pour-se-reapproprier-la-culture-du-temps-long/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Politique de défense",
+        "Defense 2040",
+        "DGRIS",
+        "livre blanc",
+        "LPM",
+        "ministère des Armées",
+        "politique de défense",
+        "prospective",
+        "radar",
+        "Red Team"
+      ],
+      "sourceExcerpt": {
+        "text": "«L’avenir n’est jamais que du présent à mettre en ordre. Tu n’as pas à le prévoir, mais à le permettre»,…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/etudes-scorpion-20180910.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le ministère des Armées a lancé l’exercice de prospective «Défense 2040» pour se réapproprier la culture du temps long ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/07/le-ministere-des-armees-a-lance-lexercice-de-prospective-defense-2040-pour-se-reapproprier-la-culture-du-temps-long/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/07/le-ministere-des-armees-a-lance-lexercice-de-prospective-defense-2040-pour-se-reapproprier-la-culture-du-temps-long/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-07",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/etudes-scorpion-20180910.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T16:51:40+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Le plus grand rival du groupe français Naval Group confirme son année exceptionnelle qui le remet presque à niveau en attendant les…",
+      "url": "https://www.forum-militaire.fr/le-plus-grand-rival-du-groupe-francais-naval-group-confirme-son-annee-exceptionnelle-qui-le-remet-presque-a-niveau-en-attendant-les-sous-marins-canadiens-tkms/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Marines militaires"
+      ],
+      "sourceExcerpt": {
+        "text": "Un carnet de commandes record de 24,6 milliards d’euros, des négociations portant sur 12 sous-marins au Canada et de nouvelles…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T16:31:30+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "German Navy’s Fifth P-8A Poseidon has arrived in Germany",
+      "url": "https://www.navalnews.com/naval-news/2026/12/german-navys-fifth-p-8a-poseidon-has-arrived-in-germany/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "German Navy",
+        "MPA",
+        "P-8A Poseidon"
+      ],
+      "sourceExcerpt": {
+        "text": "The German Navy has taken delivery of its fifth Boeing P-8A Poseidon maritime patrol aircraft (MPA), completing the initial batch…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/German-navys-5th-p8a-arrived-germany.jpeg-768x432.webp",
+        "kind": "article",
+        "alt": "German Navy's Fifth P-8A Poseidon has arrived in Germany",
+        "credit": "German Armed Forces / Björn M.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/german-navys-fifth-p-8a-poseidon-has-arrived-in-germany/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/german-navys-fifth-p-8a-poseidon-has-arrived-in-germany/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-07",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/German-navys-5th-p8a-arrived-germany.jpeg.webp",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T15:35:14+00:00",
+      "source": "Blablachars",
+      "sourceType": "Presse spécialisée",
+      "title": "36 OBUSIERS ATMOS POUR L'ARGENTINE",
+      "url": "https://blablachars.blogspot.com/2026/12/36-obusiers-atmos-pour-largentine.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Blablachars. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Argentine",
+        "Atmos",
+        "Elbit Systems",
+        "M109",
+        "obusier de 155mm",
+        "Suisse"
+      ],
+      "sourceExcerpt": {
+        "text": "L'Argentine a annoncé avoir choisi l'obusier israélien ATMOS pour la modernisation de son artillerie qui devrait donc recevoir 36 exemplaires…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00",
+      "image": {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5FoWlJc5Odowru-skVymcYa66Yu33qEZi0ke4T_KSBjwN4CZjPucA06QEoJCRI_tBqvKmg2STvNzCRaVC0ODpbmGeQ1zn_DedQL3-yeiXfyW5LPBvHFlB80LP0u_I2U5RS8m_YKQXJbTDCF3LOZbAA86BQF2WgzbUBuBB5fogu06Mo2nn5GGzgN0Y5sw/w1200-h630-p-k-no-nu/ATMOS%20Elbit.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « 36 OBUSIERS ATMOS POUR L'ARGENTINE ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://blablachars.blogspot.com/2026/12/36-obusiers-atmos-pour-largentine.html",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://blablachars.blogspot.com/2026/12/36-obusiers-atmos-pour-largentine.html",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-07",
+        "assetUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5FoWlJc5Odowru-skVymcYa66Yu33qEZi0ke4T_KSBjwN4CZjPucA06QEoJCRI_tBqvKmg2STvNzCRaVC0ODpbmGeQ1zn_DedQL3-yeiXfyW5LPBvHFlB80LP0u_I2U5RS8m_YKQXJbTDCF3LOZbAA86BQF2WgzbUBuBB5fogu06Mo2nn5GGzgN0Y5sw/w1200-h630-p-k-no-nu/ATMOS%20Elbit.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T14:34:02+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "La France mise sur 200 obus par minute avec son RapidFire, la Corée du Sud répond aux drones par un canon Gatling qui en crache 4 200 : le…",
+      "url": "https://www.forum-militaire.fr/la-france-mise-sur-200-obus-par-minute-avec-son-rapidfire-la-coree-du-sud-repond-aux-drones-par-un-canon-gatling-qui-en-crache-4-200-le-l-ciws/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Armées de terre",
+        "drone"
+      ],
+      "sourceExcerpt": {
+        "text": "La Corée du Sud adapte à la terre ferme le canon Gatling de 30 mm de ses navires de guerre…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T14:16:43+00:00",
+      "source": "Ministère britannique de la Défense",
+      "sourceType": "Source officielle",
+      "title": "Support for crucial Royal Navy weapon mounts secured",
+      "url": "https://www.gov.uk/government/news/support-for-crucial-royal-navy-weapon-mounts-secured",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Ministère britannique de la Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "sourceExcerpt": {
+        "text": "National Armaments has awarded a five-year contract to ISTEC Services Limited to sustain the mounts used across the Royal Navy…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00",
+      "image": {
+        "src": "https://assets.publishing.service.gov.uk/media/6b169dce50b5854d96d52f0f/s300_BQ200002017.jpg",
+        "kind": "article",
+        "alt": "Crown Copyright",
+        "credit": "Ministry of Defence / Crown copyright",
+        "license": "OGL v3",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "sourceUrl": "https://www.gov.uk/government/news/support-for-crucial-royal-navy-weapon-mounts-secured",
+        "provider": "gov-uk",
+        "rightsUrl": "https://www.gov.uk/government/news/support-for-crucial-royal-navy-weapon-mounts-secured",
+        "evidence": "official-editorial-lead",
+        "checkedAt": "2026-12-07"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T14:15:30+00:00",
+      "source": "Blablachars",
+      "sourceType": "Presse spécialisée",
+      "title": "ROME SOUHAITE ACQUERIR 20 CENTAURO SUPPLEMENTAIRES",
+      "url": "https://blablachars.blogspot.com/2026/12/rome-souhaite-acquerir-20-centauro.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Blablachars. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "armée italienne",
+        "Centauro II",
+        "Italie",
+        "Iveco Defense Vehicles",
+        "Leonardo"
+      ],
+      "sourceExcerpt": {
+        "text": "Le ministre italien de la Défense, Guido Crosetto a soumis aux parlementaires italiens à la fin du mois de novembre…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00",
+      "image": {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWXS2DMVjZ7IYWN_kGwN25ytuu-B1G_04HwsjuSXJoZeeREtkZd7WFCa3IfvF4eUlErPJTktmygg8_VimkM5aNWFULK55aMVQE-6P2azXE_AL7IbP8s9qXL5Ti8xEoDo4vny_2GYwu7jJmFePX64QzEiV35pOORjzVuU_ddy9Bf9rbnBUljGLCzv4Gf2A/w1200-h630-p-k-no-nu/Centauro%20II.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « ROME SOUHAITE ACQUERIR 20 CENTAURO SUPPLEMENTAIRES ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://blablachars.blogspot.com/2026/12/rome-souhaite-acquerir-20-centauro.html",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://blablachars.blogspot.com/2026/12/rome-souhaite-acquerir-20-centauro.html",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-07",
+        "assetUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWXS2DMVjZ7IYWN_kGwN25ytuu-B1G_04HwsjuSXJoZeeREtkZd7WFCa3IfvF4eUlErPJTktmygg8_VimkM5aNWFULK55aMVQE-6P2azXE_AL7IbP8s9qXL5Ti8xEoDo4vny_2GYwu7jJmFePX64QzEiV35pOORjzVuU_ddy9Bf9rbnBUljGLCzv4Gf2A/w1200-h630-p-k-no-nu/Centauro%20II.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T13:59:12+00:00",
+      "source": "Ministère britannique de la Défense",
+      "sourceType": "Source officielle",
+      "title": "Thales UK contract secures RAF's High-G training centrifuge",
+      "url": "https://www.gov.uk/government/news/thales-uk-contract-secures-rafs-high-g-training-centrifuge",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Ministère britannique de la Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "sourceExcerpt": {
+        "text": "National Armaments has awarded a £31.7 million contract to Thales UK to continue to operate the High-G Testing and Training…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00",
+      "image": {
+        "src": "https://assets.publishing.service.gov.uk/media/6b16a0e5682df405dfebddcd/s300_CRN-OFFICIAL-20261203-1296-026.jpg",
+        "kind": "article",
+        "alt": "Image fournie avec cette publication par le ministère britannique de la Défense.",
+        "credit": "Ministry of Defence / Crown copyright",
+        "license": "OGL v3",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "sourceUrl": "https://www.gov.uk/government/news/thales-uk-contract-secures-rafs-high-g-training-centrifuge",
+        "provider": "gov-uk",
+        "rightsUrl": "https://www.gov.uk/government/news/thales-uk-contract-secures-rafs-high-g-training-centrifuge",
+        "evidence": "official-editorial-lead",
+        "checkedAt": "2026-12-07"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T13:20:20+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Royal Navy to Trial Northrop Grumman’s Talon CCA from Carrier in 2027",
+      "url": "https://www.navalnews.com/naval-news/2026/12/royal-navy-northrop-grumman-talon-cca-carrier-trials-2027/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "CCA",
+        "Northrop Grumman",
+        "Royal Navy"
+      ],
+      "sourceExcerpt": {
+        "text": "The UK Royal Navy and Northrop Grumman signed a Statement of Intent under Project Vanquish to launch the Talon CCA…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/Royal-Navy-to-Trial-Northrop-Grummans-Talon-CCA-from-Carrier-in-2027-768x512.jpg",
+        "kind": "article",
+        "alt": "Royal Navy to Trial Northrop Grumman’s Talon CCA from Carrier in 2027",
+        "credit": "Northrop Grumman’s YFQ-48A Talon Collaborative Combat Aircraft demonstrator (N444LX), which is slated for autonomous launch trials from a Royal Navy Queen Elizabeth-class aircraft carrier in late 2027 under Project Vanquish . (Northrop Grumman photo)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/royal-navy-northrop-grumman-talon-cca-carrier-trials-2027/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/royal-navy-northrop-grumman-talon-cca-carrier-trials-2027/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-07",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/Royal-Navy-to-Trial-Northrop-Grummans-Talon-CCA-from-Carrier-in-2027.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T13:00:22+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "L’armée de Terre face à la menace du drone",
+      "url": "https://www.revueconflits.com/larmee-de-terre-face-a-la-menace-du-drone/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Armes et armement",
+        "Entretien",
+        "Géopolitique de la France",
+        "Abonné",
+        "Armée de Terre",
+        "Armée française",
+        "Armement"
+      ],
+      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/2026.10.02-BGM-et-GGG-munition-5.56mm-sur-HK416-la-7.62mm-sur-MINI-MI-et-la-12mm-2306-scaled.jpg",
+        "kind": "article",
+        "alt": "L’armée de Terre face à la menace du drone",
+        "credit": "Exercice B2LT à Caylus. (C) Antoine Siffroi - Section technique de l'armée de Terre.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/larmee-de-terre-face-a-la-menace-du-drone/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/larmee-de-terre-face-a-la-menace-du-drone/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-07",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/2026.10.02-BGM-et-GGG-munition-5.56mm-sur-HK416-la-7.62mm-sur-MINI-MI-et-la-12mm-2306-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T07:54:23+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "La Syrie al-Sharaa a deux ans : la fin des illusions",
+      "url": "https://www.revueconflits.com/la-syrie-al-sharaa-a-deux-ans-la-fin-des-illusions/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Moyen-Orient",
+        "Syrie"
+      ],
+      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/10/syrie-al-charaa_web.png",
+        "kind": "article",
+        "alt": "La Syrie al-Sharaa a deux ans : la fin des illusions",
+        "credit": "La Syrie réunifiée par Ahmad al-Charaa. (C) Fabrice Balanche.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/la-syrie-al-sharaa-a-deux-ans-la-fin-des-illusions/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/la-syrie-al-sharaa-a-deux-ans-la-fin-des-illusions/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-07",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/10/syrie-al-charaa_web.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T06:56:00+00:00",
+      "source": "OpexNews",
+      "sourceType": "Presse spécialisée",
+      "title": "Le renseignement français, une armée des ombres à l’ère du chiffrement et de l’intelligence artificielle",
+      "url": "https://opexnews.fr/renseignement-francais-dgse-dgsi-jean-christophe-notin/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de OpexNews. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Focus",
+        "Académie du renseignement",
+        "Dans le secret des services",
+        "DGSE",
+        "DGSI",
+        "Direction du renseignement de la préfecture de police",
+        "Direction du renseignement et de la sécurité de la défense",
+        "Direction du renseignement militaire",
+        "Direction générale de la Sécurité extérieure",
+        "Direction générale de la sécurité intérieure",
+        "Direction nationale du renseignement et des enquêtes douanières",
+        "Direction nationale du renseignement territorial"
+      ],
+      "sourceExcerpt": {
+        "text": "« L’espionnage sert à chercher des fenêtres dans l’âme des hommes. » Robert Littell, La Compagnie Paris, boulevard Mortier, un…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00",
+      "image": {
+        "src": "https://opexnews.fr/wp-content/uploads/2026/12/img_9933.jpeg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le renseignement français, une armée des ombres à l’ère du chiffrement et de l’intelligence artificielle ».",
+        "credit": "Musée Sussex",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://opexnews.fr/renseignement-francais-dgse-dgsi-jean-christophe-notin/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://opexnews.fr/renseignement-francais-dgse-dgsi-jean-christophe-notin/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-07",
+        "assetUrl": "https://opexnews.fr/wp-content/uploads/2026/12/img_9933.jpeg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T06:12:17+00:00",
+      "source": "Areion — Géopolitique",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Asie centrale, d’inerte à inévitable",
+      "url": "https://www.areion24.news/2026/12/07/lasie-centrale-dinerte-a-inevitable/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Areion — Géopolitique. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Magazine Diplomatie"
+      ],
+      "themes": [
+        "Géopolitique"
+      ],
+      "sourceExcerpt": {
+        "text": "Kazakhstan, Ouzbékistan, Turkménistan, Kirghizstan et Tadjikistan, tous ont beau avoir proclamé leur indépendance d’une URSS déliquescente en 1991, ils ne…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00",
+      "image": {
+        "src": "https://www.areion24.news/wp-content/uploads/2026/12/P20251106DT-0906.png",
+        "kind": "article",
+        "alt": "Image principale de l’article « L’Asie centrale, d’inerte à inévitable ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.areion24.news/2026/12/07/lasie-centrale-dinerte-a-inevitable/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.areion24.news/2026/12/07/lasie-centrale-dinerte-a-inevitable/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-07",
+        "assetUrl": "https://www.areion24.news/wp-content/uploads/2026/12/P20251106DT-0906.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T04:52:49+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Chrétiens d’Orient : la fin du patriarche intouchable",
+      "url": "https://www.revueconflits.com/chretiens-dorient-la-fin-du-patriarche-intouchable/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Religions et Géopolitique",
+        "Catholicisme",
+        "Christianisme",
+        "Orient"
+      ],
+      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2020/08/SIPA_AP22370546_000004-scaled.jpg",
+        "kind": "article",
+        "alt": "Chrétiens d’Orient : la fin du patriarche intouchable",
+        "credit": "Chrétiens irakiens durant une messe près de Bagdad (c) SIPA/AP Photo/Khalid Mohammed)/BKM104/19235594227041//1908231854",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/chretiens-dorient-la-fin-du-patriarche-intouchable/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/chretiens-dorient-la-fin-du-patriarche-intouchable/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-07",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2020/08/SIPA_AP22370546_000004-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-12-06",
       "publishedAt": "2026-12-06T17:13:50+00:00",
@@ -2079,7 +2611,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00"
+      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00"
     },
     {
       "date": "2026-12-02",
@@ -2092,7 +2624,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00"
+      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00"
     },
     {
       "date": "2026-12-01",
@@ -5558,7 +6090,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00"
+      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00"
     },
     {
       "date": "2026-11-23",
@@ -6926,7 +7458,7 @@
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00"
+      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00"
     },
     {
       "date": "2026-11-20",
@@ -22050,7 +22582,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00"
+      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00"
     },
     {
       "date": "2026-10-23",
@@ -22063,7 +22595,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00"
+      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00"
     },
     {
       "date": "2026-10-22",
@@ -22687,7 +23219,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00"
+      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00"
     },
     {
       "date": "2026-10-21",
@@ -29790,7 +30322,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00"
+      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00"
     },
     {
       "date": "2026-10-07",
@@ -30004,10 +30536,10 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-06T15:59:33.944601+00:00"
+      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00"
     }
   ],
-  "checkedAt": "2026-12-06T22:58:58.688378+00:00",
+  "checkedAt": "2026-12-07T20:17:56.055029+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -30026,7 +30558,7 @@
       {
         "source": "Ministère britannique de la Défense",
         "ok": true,
-        "recentItems": 2,
+        "recentItems": 4,
         "error": null
       },
       {
@@ -30038,13 +30570,13 @@
       {
         "source": "OpexNews",
         "ok": true,
-        "recentItems": 0,
+        "recentItems": 1,
         "error": null
       },
       {
         "source": "Forum Militaire",
         "ok": true,
-        "recentItems": 14,
+        "recentItems": 15,
         "error": null
       },
       {
@@ -30056,7 +30588,7 @@
       {
         "source": "Blablachars",
         "ok": true,
-        "recentItems": 4,
+        "recentItems": 6,
         "error": null
       },
       {
@@ -30074,18 +30606,18 @@
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 6,
+        "recentItems": 5,
         "error": null
       },
       {
         "source": "Areion — Géopolitique",
         "ok": true,
-        "recentItems": 2,
+        "recentItems": 3,
         "error": null
       }
     ],
-    "newItems": 2,
-    "articleImages": 728,
+    "newItems": 15,
+    "articleImages": 741,
     "duplicateHeadlinesSkipped": 0
   }
 }
