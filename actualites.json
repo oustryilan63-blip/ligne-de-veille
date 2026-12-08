@@ -1,7 +1,462 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T18:31:26+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Avec GUEPE, un Mirage 2000D doté de la nacelle ASTAC peut analyser les signaux électromagnétiques en temps réel",
+      "url": "https://www.opex360.com/2026/12/08/avec-guepe-un-mirage-2000d-dote-de-la-nacelle-astac-peut-analyser-les-signaux-electromagnetiques-en-temps-reel/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces aériennes",
+        "Guerre électronique",
+        "Renseignement",
+        "armée de l'Air & de l'Espace",
+        "ASTAC",
+        "CEAM",
+        "ESIOC",
+        "GUEPE",
+        "guerre électronique",
+        "IA",
+        "Mirage 2000D",
+        "renseignement électronique"
+      ],
+      "sourceExcerpt": {
+        "text": "Fin novembre, à en croire les applications de suivi du trafic aérien, deux Mirage 2000D de la 3e Escadre de…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-08T19:09:16.032643+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/astac-20250304.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Avec GUEPE, un Mirage 2000D doté de la nacelle ASTAC peut analyser les signaux électromagnétiques en temps réel ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/08/avec-guepe-un-mirage-2000d-dote-de-la-nacelle-astac-peut-analyser-les-signaux-electromagnetiques-en-temps-reel/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/08/avec-guepe-un-mirage-2000d-dote-de-la-nacelle-astac-peut-analyser-les-signaux-electromagnetiques-en-temps-reel/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-08",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/astac-20250304.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T17:42:36+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "La Commission européenne a versé 2,3 milliards d’euros à la France au titre du dispositif «Agir pour la sécurité de l’Europe»",
+      "url": "https://www.opex360.com/2026/12/08/la-commission-europeenne-a-verse-23-milliards-deuros-a-la-france-au-titre-du-dispositif-agir-pour-la-securite-de-leurope/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Défense européenne",
+        "Politique de défense",
+        "Action pour la sécurité de l'Europe",
+        "budget",
+        "Commission européenne",
+        "LPM 2024-30",
+        "PLF 2027",
+        "politique de défense",
+        "prêt",
+        "SAFE"
+      ],
+      "sourceExcerpt": {
+        "text": "Sur les 36 milliards d’euros supplémentaires que la Loi de programmation militaire [LPM] 2024-30 actualité prévoit d’allouer à la mission…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-08T19:09:16.032643+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/globaleye-aae-20250618.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « La Commission européenne a versé 2,3 milliards d’euros à la France au titre du dispositif «Agir pour la sécurité de l’Europe» ».",
+        "credit": "Saab",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/08/la-commission-europeenne-a-verse-23-milliards-deuros-a-la-france-au-titre-du-dispositif-agir-pour-la-securite-de-leurope/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/08/la-commission-europeenne-a-verse-23-milliards-deuros-a-la-france-au-titre-du-dispositif-agir-pour-la-securite-de-leurope/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-08",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/globaleye-aae-20250618.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T16:44:32+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "U.S. Navy Accelerates SSN(X) Next Generation Nuclear Attack Submarine Program",
+      "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-accelerates-ssnx-attack-submarine-program/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "SSN(X)",
+        "Submarine",
+        "US Navy"
+      ],
+      "sourceExcerpt": {
+        "text": "The U.S. Navy's next-generation SSN(X) attack submarine is tracking one year ahead of schedule toward Milestone A approval, service officials…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-08T19:09:16.032643+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/11/SSN_X_render-768x401.jpg",
+        "kind": "article",
+        "alt": "Concept rendering of the U.S. Navy SSN(X) next-generation nuclear-powered attack submarine",
+        "credit": "SSN(X) conceptual rendering. U.S. Navy / Director Submarine Programs image.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/us-navy-accelerates-ssnx-attack-submarine-program/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/us-navy-accelerates-ssnx-attack-submarine-program/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-08",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/11/SSN_X_render.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T16:34:51+00:00",
+      "source": "Blablachars",
+      "sourceType": "Presse spécialisée",
+      "title": "NOUVELLES D'OUTRE MANCHE",
+      "url": "https://blablachars.blogspot.com/2026/12/nouvelles-doutre-manche.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Blablachars. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Ajax",
+        "Challenger 3",
+        "Coalition des Volontaires",
+        "Duke of Lancaster",
+        "Estonie",
+        "Infanterie",
+        "OTAN",
+        "Royaume-Uni"
+      ],
+      "sourceExcerpt": {
+        "text": "Le proverbe selon lequel \"quand je me vois, je me désole mais quand je te vois, je me console\" pourrait…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-08T19:09:16.032643+00:00",
+      "image": {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzrDwVZLSrEh2aGCHt76aPixMg5ShFxQWAQ7dcZYCxRZs2o4TlwcmH3LIkwxjfgpyZ3EXuEWAyrcqjdrie9PMnCHgMCkcgakeOWmKc5wcH1BDMs_zs3QkxNJA0HZjUY5hotTecojGy-Ug8L0KjnftdK5IlCfHmtzg5QBDvr6j9rS-qNmOfgrUwFhIyQeM/w1200-h630-p-k-no-nu/FR%20and%20UK%20soldiers.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « NOUVELLES D'OUTRE MANCHE ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://blablachars.blogspot.com/2026/12/nouvelles-doutre-manche.html",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://blablachars.blogspot.com/2026/12/nouvelles-doutre-manche.html",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-08",
+        "assetUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzrDwVZLSrEh2aGCHt76aPixMg5ShFxQWAQ7dcZYCxRZs2o4TlwcmH3LIkwxjfgpyZ3EXuEWAyrcqjdrie9PMnCHgMCkcgakeOWmKc5wcH1BDMs_zs3QkxNJA0HZjUY5hotTecojGy-Ug8L0KjnftdK5IlCfHmtzg5QBDvr6j9rS-qNmOfgrUwFhIyQeM/w1200-h630-p-k-no-nu/FR%20and%20UK%20soldiers.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T16:18:39+00:00",
+      "source": "Ministère britannique de la Défense",
+      "sourceType": "Source officielle",
+      "title": "National Armaments publishes Early Market Engagement Playbook",
+      "url": "https://www.gov.uk/government/news/national-armaments-publishes-early-market-engagement-playbook",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Ministère britannique de la Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "sourceExcerpt": {
+        "text": "The Ministry of Defence (MOD) has published the guide to involve businesses earlier in defence planning.",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-08T19:09:16.032643+00:00",
+      "image": {
+        "src": "https://assets.publishing.service.gov.uk/media/6afed70ab42780af16207816/s300_GOVUK-NA-Logo__2_.png",
+        "kind": "article",
+        "alt": "Image fournie avec cette publication par le ministère britannique de la Défense.",
+        "credit": "Ministry of Defence / Crown copyright",
+        "license": "OGL v3",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "sourceUrl": "https://www.gov.uk/government/news/national-armaments-publishes-early-market-engagement-playbook",
+        "provider": "gov-uk",
+        "rightsUrl": "https://www.gov.uk/government/news/national-armaments-publishes-early-market-engagement-playbook",
+        "evidence": "official-editorial-lead",
+        "checkedAt": "2026-12-08"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T16:09:16+00:00",
+      "source": "Forces Operations Blog",
+      "sourceType": "Presse spécialisée",
+      "title": "Le drone intercepteur de drones Blaze est désormais produit en France",
+      "url": "https://forcesoperations.com/le-drone-intercepteur-de-drones-blaze-est-desormais-produit-en-france/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forces Operations Blog. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualités",
+        "Blaze",
+        "DSV",
+        "lutte anti-drones"
+      ],
+      "sourceExcerpt": {
+        "text": "Ribeauvillé n’accueille pas qu’un marché de Noël atypique. C'est dans cette petite ville alsacienne que DSV produira, dès ce mois-ci,…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-08T19:09:16.032643+00:00",
+      "image": {
+        "src": "https://forcesoperations.com/wp-content/uploads/2026/12/Le-drone-intercepteur-de-drones-Blaze-est-desormais-produit-en-France_001-394x218.png",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le drone intercepteur de drones Blaze est désormais produit en France ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://forcesoperations.com/le-drone-intercepteur-de-drones-blaze-est-desormais-produit-en-france/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://forcesoperations.com/le-drone-intercepteur-de-drones-blaze-est-desormais-produit-en-france/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-08",
+        "assetUrl": "https://forcesoperations.com/wp-content/uploads/2026/12/Le-drone-intercepteur-de-drones-Blaze-est-desormais-produit-en-France_001-394x218.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T14:48:55+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Le successeur du char Leclerc devait rouler sur un châssis allemand vieux de quarante ans, un projet français de 45 tonnes sur chenilles…",
+      "url": "https://www.forum-militaire.fr/le-successeur-du-char-leclerc-devait-rouler-sur-un-chassis-allemand-vieux-de-quarante-ans-un-projet-francais-de-45-tonnes-sur-chenilles-en-gomme-veut-len-debarrasser/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Armées de terre",
+        "char",
+        "France"
+      ],
+      "sourceExcerpt": {
+        "text": "Un rapport du Sénat dévoile une offre d’Arquus pour succéder au char Leclerc : un engin d’environ 45 tonnes à…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T13:56:38+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "L’aménagement du territoire à l’assaut de la géopolitique : les « trois-verticales » de Jean-Louis Guigou",
+      "url": "https://www.revueconflits.com/lamenagement-du-territoire-a-lassaut-de-la-geopolitique-les-trois-verticales-de-jean-louis-guigou/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Livres",
+        "Livre"
+      ],
+      "imageCheckedAt": "2026-12-08T19:09:16.032643+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/07/livres_banniere_1-scaled.png",
+        "kind": "article",
+        "alt": "L’aménagement du territoire à l’assaut de la géopolitique : les « trois-verticales » de Jean-Louis Guigou",
+        "credit": "Livres (c) Conflits",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/lamenagement-du-territoire-a-lassaut-de-la-geopolitique-les-trois-verticales-de-jean-louis-guigou/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/lamenagement-du-territoire-a-lassaut-de-la-geopolitique-les-trois-verticales-de-jean-louis-guigou/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-08",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/07/livres_banniere_1-scaled.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T10:51:51+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "UK Royal Navy Readies Project ‘Mako’ Autonomous Mine Neutralisation System for Deployment",
+      "url": "https://www.navalnews.com/naval-news/2026/12/uk-royal-navy-project-mako-autonomous-mcm/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "MCM",
+        "ROV",
+        "Royal Navy"
+      ],
+      "sourceExcerpt": {
+        "text": "The UK Royal Navy has demonstrated Project Mako, a rapidly fielded autonomous mine neutralisation system pairing Vahana USVs with Rovtech…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-08T19:09:16.032643+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/NN-RN-Valor-MCM-hybrid-1-CC-MoD-26-768x512.jpg",
+        "kind": "article",
+        "alt": "New RN Autonomous MCM Capability Supports Operational and Strategic Aims",
+        "credit": "Crown copyright/UK Ministry of Defence, 2026)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/uk-royal-navy-project-mako-autonomous-mcm/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/uk-royal-navy-project-mako-autonomous-mcm/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-08",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/NN-RN-Valor-MCM-hybrid-1-CC-MoD-26-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T09:31:02+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Le plus grand pays d’Amérique du Sud négocie l’achat du bouclier antimissile franco-italien concurrent du Patriot américain : le SAMP/T",
+      "url": "https://www.forum-militaire.fr/le-plus-grand-pays-damerique-du-sud-negocie-lachat-du-bouclier-antimissile-franco-italien-concurrent-du-patriot-americain-le-samp-t/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armes / chasse",
+        "Industrie",
+        "contrat",
+        "missile"
+      ],
+      "sourceExcerpt": {
+        "text": "Le système de défense antiaérienne et antimissile franco-italien SAMP/T NG pourrait trouver un nouveau débouché de l’autre côté de l’Atlantique.…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T07:30:20+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Chrétiens : les grandes fractures. Entretien avec Jérôme Cordelier",
+      "url": "https://www.revueconflits.com/chretiens-les-grandes-fractures-entretien-avec-jerome-cordelier/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Religions et Géopolitique",
+        "Catholicisme",
+        "Christianisme",
+        "France"
+      ],
+      "imageCheckedAt": "2026-12-08T19:09:16.032643+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2023/05/notredame-4688554_1280.jpg",
+        "kind": "article",
+        "alt": "Chrétiens : les grandes fractures. Entretien avec Jérôme Cordelier",
+        "credit": "Notre-Dame de Paris. Wiki Commons",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/chretiens-les-grandes-fractures-entretien-avec-jerome-cordelier/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/chretiens-les-grandes-fractures-entretien-avec-jerome-cordelier/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-08",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2023/05/notredame-4688554_1280.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T03:00:09+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Diesel : des prix records",
+      "url": "https://www.revueconflits.com/diesel-des-prix-records/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Économie, énergies et entreprises",
+        "Revue Conflits",
+        "Abonné",
+        "Économie",
+        "Energie"
+      ],
+      "imageCheckedAt": "2026-12-08T19:09:16.032643+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/11/jakub-pabis-_pK_OlB-pjo-unsplash-scaled.jpg",
+        "kind": "article",
+        "alt": "Diesel : des prix records",
+        "credit": "(C) Unsplash.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/diesel-des-prix-records/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/diesel-des-prix-records/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-08",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/11/jakub-pabis-_pK_OlB-pjo-unsplash-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T00:01:00+00:00",
+      "source": "Ministère britannique de la Défense",
+      "sourceType": "Source officielle",
+      "title": "Defence Jobs Plan to tackle youth unemployment",
+      "url": "https://www.gov.uk/government/news/defence-jobs-plan-to-tackle-youth-unemployment",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Ministère britannique de la Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "sourceExcerpt": {
+        "text": "Plans for 50,000 defence job opportunities a year to tackle youth unemployment .",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-08T19:09:16.032643+00:00",
+      "image": {
+        "src": "https://assets.publishing.service.gov.uk/media/63495d468fa8f5346732690e/s300_ministry-of-defence-building.jpg",
+        "kind": "article",
+        "alt": "Image fournie avec cette publication par le ministère britannique de la Défense.",
+        "credit": "Ministry of Defence / Crown copyright",
+        "license": "OGL v3",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "sourceUrl": "https://www.gov.uk/government/news/defence-jobs-plan-to-tackle-youth-unemployment",
+        "provider": "gov-uk",
+        "rightsUrl": "https://www.gov.uk/government/news/defence-jobs-plan-to-tackle-youth-unemployment",
+        "evidence": "official-editorial-lead",
+        "checkedAt": "2026-12-08"
+      }
+    },
     {
       "date": "2026-12-07",
       "publishedAt": "2026-12-07T18:22:15+00:00",
@@ -30539,7 +30994,7 @@
       "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00"
     }
   ],
-  "checkedAt": "2026-12-07T20:17:56.055029+00:00",
+  "checkedAt": "2026-12-08T19:09:07.228141+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -30558,7 +31013,7 @@
       {
         "source": "Ministère britannique de la Défense",
         "ok": true,
-        "recentItems": 4,
+        "recentItems": 2,
         "error": null
       },
       {
@@ -30588,7 +31043,7 @@
       {
         "source": "Blablachars",
         "ok": true,
-        "recentItems": 6,
+        "recentItems": 7,
         "error": null
       },
       {
@@ -30606,18 +31061,18 @@
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 5,
+        "recentItems": 4,
         "error": null
       },
       {
         "source": "Areion — Géopolitique",
         "ok": true,
-        "recentItems": 3,
+        "recentItems": 2,
         "error": null
       }
     ],
-    "newItems": 15,
-    "articleImages": 741,
+    "newItems": 13,
+    "articleImages": 752,
     "duplicateHeadlinesSkipped": 0
   }
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-07T20:17:56.055029+00:00",
+  "checkedAt": "2026-12-08T19:09:07.228141+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -53,10 +53,18 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-07T20:18:10.908072+00:00",
-        "updatedAt": "2026-12-07T20:18:10.908072+00:00",
+        "checkedAt": "2026-12-08T19:09:19.895327+00:00",
+        "updatedAt": "2026-12-08T19:09:19.895327+00:00",
         "status": "updated",
         "paragraphs": [
+          {
+            "title": "Kiev sous les drones russes, l’ONU dénonce des attaques « inacceptables »",
+            "text": "Les Nations Unies dénoncent une nouvelle intensification des frappes russes contre les grandes villes ukrainiennes, notamment Kiev, où les attaques de drones ont fait de nombreuses victimes civiles et endommagé des immeubles d’habitation, des bâtiments commerciaux et culturels ainsi que des infrastructures essentielles.",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159958",
+            "publishedAt": "2026-12-04T12:00:00+00:00"
+          },
           {
             "title": "De l’Ukraine à la Corée au Nord : le camp Songdowon mêlé au scandale des enfants déportés",
             "text": "La Corée du Nord a expulsé l’attaché diplomatique suisse à Pyongyang en réponse à la décision de Berne de sanctionner un camp pour enfants accusé d’aider la Russie dans son programme de déportation et de rééducation forcée d’enfants ukrainiens. L’UE et le Royaume-Uni ont également pris des sanctions contre ce centre géré par le régime nord-coréen, l'un des principaux alliés de la Russie dans sa guerre en Ukraine.",
@@ -69,7 +77,7 @@
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",
@@ -100,7 +108,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-07T20:18:10.908072+00:00",
+        "checkedAt": "2026-12-08T19:09:19.895327+00:00",
         "updatedAt": "2026-11-30T19:46:36.272875+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -155,10 +163,18 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-07T20:18:10.908072+00:00",
-        "updatedAt": "2026-12-07T20:18:10.908072+00:00",
+        "checkedAt": "2026-12-08T19:09:19.895327+00:00",
+        "updatedAt": "2026-12-08T19:09:19.895327+00:00",
         "status": "updated",
         "paragraphs": [
+          {
+            "title": "De fausses images illustrant les vraies frappes des Houthis à Riyad circulent sur les réseaux sociaux",
+            "text": "Suite aux attaques commises par les Houthis à Riyad, en Arabie Saoudite, le 3 et 6 décembre, de fausses vidéos, parfois spectaculaires, ont circulé sur les réseaux sociaux et ont été reprises par des médias internationaux.",
+            "truncated": false,
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/moyen-orient/20261208-de-fausses-images-illustrant-les-vraies-frappes-des-houthis-%C3%A0-riyad-circulent-sur-les-r%C3%A9seaux-sociaux",
+            "publishedAt": "2026-12-08T17:37:06+00:00"
+          },
           {
             "title": "Liban : des partisans du Hezbollah bloquent la route de l’aéroport de Beyrouth",
             "text": "Des partisans du Hezbollah ont bloqué dimanche soir la route de l'aéroport international de Beyrouth, protestant, pour la sixième journée consécutive, contre un durcissement gouvernemental envers leur mouvement, malgré un appel du président à ne pas aggraver les tensions dans le pays.",
@@ -168,18 +184,18 @@
             "publishedAt": "2026-12-07T17:11:19+00:00"
           },
           {
-            "title": "Manifestations du Hezbollah : \"La population libanaise ne sortira pas gagnante de ce bras de fer\"",
-            "text": "Opposé à son désarmement, le Hezbollah s'est lancé depuis une semaine dans une confrontation avec les autorités libanaises, protestant contre l'interdiction de ses activités militaires et le renvoi devant la plus haute juridiction du pays d'une affaire de trafic d’explosifs. Karim El Mufti, chargé d'enseignement à Sciences Po Paris et à l'Université Saint-Joseph de Beyrouth, revient sur les enjeux de ce bras de fer.",
+            "title": "Nucléaire iranien : le Conseil de sécurité toujours enlisé dans la querelle des sanctions",
+            "text": "Plus d’un an après le rétablissement des sanctions internationales contre l’Iran, dont Moscou et Pékin contestent la légalité, le Conseil de sécurité de l’ONU peine à en assurer l’application. Dans le même temps, les inspecteurs internationaux restent privés d’accès aux installations nucléaires iraniennes les plus sensibles, sans pouvoir établir ce qu’il est advenu des stocks d’uranium hautement enrichi.",
             "truncated": false,
-            "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261207-liban-manifestations-du-hezbollah-la-population-libanaise-ne-sortira-pas-gagnante-de-ce-bras-de-fer",
-            "publishedAt": "2026-12-07T16:54:22+00:00"
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159966",
+            "publishedAt": "2026-12-07T12:00:00+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",
