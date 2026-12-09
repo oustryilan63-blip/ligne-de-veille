@@ -1,7 +1,421 @@
 window.LDV_NEWS = {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T18:19:29+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "La Défense belge va envoyer l’un de ses hélicoptères NH90 TTH au musée",
+      "url": "https://www.opex360.com/2026/12/09/la-defense-belge-va-envoyer-lun-de-ses-helicopteres-nh90-tth-au-musee/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces aériennes",
+        "Belgique",
+        "force aérienne belge",
+        "hélicoptère",
+        "musée",
+        "NH90",
+        "NH90 TTH",
+        "War Heritage Institute"
+      ],
+      "sourceExcerpt": {
+        "text": "En 2025, la Défense belge a retiré prématurément du service les quatre hélicoptères NH90 TTH [Tactical Transport Helicopter] qui lui…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/nh90-belge-20170504.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « La Défense belge va envoyer l’un de ses hélicoptères NH90 TTH au musée ».",
+        "credit": "Défense belge",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/09/la-defense-belge-va-envoyer-lun-de-ses-helicopteres-nh90-tth-au-musee/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/09/la-defense-belge-va-envoyer-lun-de-ses-helicopteres-nh90-tth-au-musee/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-09",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/nh90-belge-20170504.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T17:15:04+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le Pérou a commandé douze chasseurs-bombardiers F-16 Viper supplémentaires",
+      "url": "https://www.opex360.com/2026/12/09/le-perou-a-commande-douze-chasseurs-bombardiers-f-16-viper-supplementaires/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Amériques",
+        "Forces aériennes",
+        "avion de combat",
+        "commande",
+        "F-16V",
+        "Fuerza Aérea del Perú",
+        "Lockheed Martin",
+        "Pérou"
+      ],
+      "sourceExcerpt": {
+        "text": "L’an passé, des rumeurs insistantes affirmèrent que la force aérienne péruvienne [FAP – Fuerza Aérea del Perú] avait choisi le…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/f16v-20181203.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le Pérou a commandé douze chasseurs-bombardiers F-16 Viper supplémentaires ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/09/le-perou-a-commande-douze-chasseurs-bombardiers-f-16-viper-supplementaires/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/09/le-perou-a-commande-douze-chasseurs-bombardiers-f-16-viper-supplementaires/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-09",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/f16v-20181203.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T15:18:19+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Kongsberg Partners with VARD for Norway’s Standardized Vessels and Fincantieri for Vanguard Exports",
+      "url": "https://www.navalnews.com/naval-news/2026/12/kongsberg-vard-standardized-vessels-fincantieri-vanguard/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Fincantieri",
+        "Kongsberg",
+        "Standardized Vessels",
+        "VARD"
+      ],
+      "sourceExcerpt": {
+        "text": "Norwegian defense group Kongsberg and shipbuilder VARD have teamed up to pursue Norway’s standardized vessels program, while Kongsberg and Italian…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/vanguard-2-768x432.jpg",
+        "kind": "article",
+        "alt": "Kongsberg Partners with VARD for Norway’s Standardized Vessels and Fincantieri for Vanguard Exports",
+        "credit": "Artist’s rendering of Kongsberg’s Vanguard modular naval vessel family, showing two larger Blue Water Platform variants (rear) alongside two Sheltered Water Platform variants (foreground) configured with unmanned vehicles and Naval Strike Missiles. (Kongsberg image)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/kongsberg-vard-standardized-vessels-fincantieri-vanguard/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/kongsberg-vard-standardized-vessels-fincantieri-vanguard/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-09",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/vanguard-2-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T14:16:20+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "La Corée du Sud a déjà vendu 360 chars K2 à la Pologne et leur prépare une escorte de robots chenillés, la France cherche encore un…",
+      "url": "https://www.forum-militaire.fr/la-coree-du-sud-a-deja-vendu-360-chars-k2-a-la-pologne-et-leur-prepare-une-escorte-de-robots-chenilles-la-france-cherche-encore-un-successeur-a-son-leclerc/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Armées de terre",
+        "char"
+      ],
+      "sourceExcerpt": {
+        "text": "La Corée du Sud a dévoilé au salon K-DEX un char K2 amélioré, doté d’une protection active, et les premiers…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T13:36:38+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "U.S. Navy Destroyer USS Zumwalt Completes Hypersonic Missile Modernization",
+      "url": "https://www.navalnews.com/naval-news/2026/12/uss-zumwalt-ddg-1000-completes-cps-modernization/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "CPS",
+        "DDG 1000",
+        "HII",
+        "Zumwalt-class"
+      ],
+      "sourceExcerpt": {
+        "text": "USS Zumwalt (DDG 1000) has concluded its build yard modernization availability at HII's Ingalls Shipbuilding in Pascagoula, Mississippi, completing structural…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/LEAD-DDG-1000-Sail-Away_Luis-Solis_11-18-26-768x450.jpg",
+        "kind": "article",
+        "alt": "U.S. Navy Destroyer USS Zumwalt Completes Hypersonic Missile Modernization",
+        "credit": "USS Zumwalt (DDG 1000) departs HII’s Ingalls Shipbuilding division following the successful completion of an extensive build yard modernization availability. During its time at Ingalls, USS Zumwalt received technology upgrades supporting future integration of the Navy’s first Conventional Prompt Strike (CPS) weapon system. HII picture",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/uss-zumwalt-ddg-1000-completes-cps-modernization/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/uss-zumwalt-ddg-1000-completes-cps-modernization/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-09",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/LEAD-DDG-1000-Sail-Away_Luis-Solis_11-18-26.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T12:34:55+00:00",
+      "source": "Ministère britannique de la Défense",
+      "sourceType": "Source officielle",
+      "title": "MOD works with industry to ensure supply chain is cyber secure",
+      "url": "https://www.gov.uk/government/news/mod-works-with-industry-to-ensure-supply-chain-is-cyber-secure",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Ministère britannique de la Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "sourceExcerpt": {
+        "text": "Experts are encouraging more suppliers to engage with the Defence Cyber Certification (DCC) scheme.",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00",
+      "image": {
+        "src": "https://assets.publishing.service.gov.uk/media/6b1871e85eec5a27d8a8f9d2/s300_Cyber_security_image.jpg",
+        "kind": "article",
+        "alt": "Image fournie avec cette publication par le ministère britannique de la Défense.",
+        "credit": "Ministry of Defence / Crown copyright",
+        "license": "OGL v3",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "sourceUrl": "https://www.gov.uk/government/news/mod-works-with-industry-to-ensure-supply-chain-is-cyber-secure",
+        "provider": "gov-uk",
+        "rightsUrl": "https://www.gov.uk/government/news/mod-works-with-industry-to-ensure-supply-chain-is-cyber-secure",
+        "evidence": "official-editorial-lead",
+        "checkedAt": "2026-12-09"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T09:32:25+00:00",
+      "source": "Forces Operations Blog",
+      "sourceType": "Presse spécialisée",
+      "title": "Victoire au Danemark pour la mitrailleuse FN Evolys",
+      "url": "https://forcesoperations.com/victoire-au-danemark-pour-la-mitrailleuse-fn-evolys/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forces Operations Blog. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualités",
+        "Danemark",
+        "Evolys",
+        "FN Herstal",
+        "mitrailleuse"
+      ],
+      "sourceExcerpt": {
+        "text": "Après la France, la mitrailleuse légère FN Evolys de l'armurier belge FN Herstal a cette fois convaincu les forces armées…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00",
+      "image": {
+        "src": "https://forcesoperations.com/wp-content/uploads/2026/12/Victoire-au-Danemark-pour-la-mitrailleuse-FN-Evolys_001-394x218.png",
+        "kind": "article",
+        "alt": "Image principale de l’article « Victoire au Danemark pour la mitrailleuse FN Evolys ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://forcesoperations.com/victoire-au-danemark-pour-la-mitrailleuse-fn-evolys/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://forcesoperations.com/victoire-au-danemark-pour-la-mitrailleuse-fn-evolys/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-09",
+        "assetUrl": "https://forcesoperations.com/wp-content/uploads/2026/12/Victoire-au-Danemark-pour-la-mitrailleuse-FN-Evolys_001-394x218.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T09:19:32+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Mauvaise nouvelle pour le canon Caesar français qui aurait remporté les évaluations techniques en Argentine mais perdu le marché face à…",
+      "url": "https://www.forum-militaire.fr/le-caesar-francais-aurait-remporte-les-evaluations-techniques-en-argentine-mais-son-rival-israelien-lui-souffle-un-marche-de-36-canons-grace-au-prix/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées de terre",
+        "Blindé",
+        "contrat",
+        "France"
+      ],
+      "sourceExcerpt": {
+        "text": "Le Caesar français vient de subir un revers commercial en Amérique du Sud. L’Argentine a sélectionné l’obusier automoteur ATMOS 2000…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T07:28:22+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "La Chine déploie ses robots « loups-guerriers » et en verrouille l’exportation",
+      "url": "https://www.revueconflits.com/la-chine-deploie-ses-robots-loups-guerriers-et-en-verrouille-lexportation/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Armes et armement",
+        "Lu à l'étranger",
+        "Abonné",
+        "Armement",
+        "Chine"
+      ],
+      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/SIPA_sipahub60258586_000065-scaled.jpg",
+        "kind": "article",
+        "alt": "La Chine déploie ses robots « loups-guerriers » et en verrouille l’exportation",
+        "credit": "07 December 2026, China, Zhuhai: A soldier operating a four-legged robot can be seen at the China International Aviation and Aerospace Expo, better known as the Zhuhai Airshow. Johannes Neudecker/DPA/SIPA/2612070930",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/la-chine-deploie-ses-robots-loups-guerriers-et-en-verrouille-lexportation/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/la-chine-deploie-ses-robots-loups-guerriers-et-en-verrouille-lexportation/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-09",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/SIPA_sipahub60258586_000065-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T06:42:31+00:00",
+      "source": "Areion — Géopolitique",
+      "sourceType": "Presse spécialisée",
+      "title": "La Chine à la conquête des ports du monde",
+      "url": "https://www.areion24.news/2026/12/09/la-chine-a-la-conquete-des-ports-du-monde/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Areion — Géopolitique. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Magazine Carto"
+      ],
+      "themes": [
+        "Géopolitique"
+      ],
+      "sourceExcerpt": {
+        "text": "La montée en puissance de la Chine sur les océans ne se traduit pas uniquement par une flotte grandissante, mais…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00",
+      "image": {
+        "src": "https://www.areion24.news/wp-content/uploads/2026/12/0601_Asie_Chine_Monde_Port_Maritime_Economie_V5.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « La Chine à la conquête des ports du monde ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.areion24.news/2026/12/09/la-chine-a-la-conquete-des-ports-du-monde/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.areion24.news/2026/12/09/la-chine-a-la-conquete-des-ports-du-monde/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-09",
+        "assetUrl": "https://www.areion24.news/wp-content/uploads/2026/12/0601_Asie_Chine_Monde_Port_Maritime_Economie_V5.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T05:43:49+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Moyen-Orient : se former pour travailler dans la région",
+      "url": "https://www.revueconflits.com/moyen-orient-se-former-pour-travailler-dans-la-region/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Moyen-Orient"
+      ],
+      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/bandeau_formation-moyen-orient-scaled.png",
+        "kind": "article",
+        "alt": "Moyen-Orient : se former pour travailler dans la région",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/moyen-orient-se-former-pour-travailler-dans-la-region/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/moyen-orient-se-former-pour-travailler-dans-la-region/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-09",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/bandeau_formation-moyen-orient-scaled.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T04:22:21+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Pakistan : le pays des purs, ou l’éternelle théorie du complot indien",
+      "url": "https://www.revueconflits.com/pakistan-le-pays-des-purs-ou-leternelle-theorie-du-complot-indien/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Asie",
+        "Pakistan"
+      ],
+      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/Pakistan.png",
+        "kind": "article",
+        "alt": "Pakistan : le pays des purs, ou l’éternelle théorie du complot indien",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/pakistan-le-pays-des-purs-ou-leternelle-theorie-du-complot-indien/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/pakistan-le-pays-des-purs-ou-leternelle-theorie-du-complot-indien/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-09",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/Pakistan.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-12-08",
       "publishedAt": "2026-12-08T18:31:26+00:00",
@@ -72,7 +486,7 @@ window.LDV_NEWS = {
         "SAFE"
       ],
       "sourceExcerpt": {
-        "text": "Sur les 36 milliards d’euros supplémentaires que la Loi de programmation militaire [LPM] 2024-30 actualité prévoit d’allouer à la mission…",
+        "text": "Sur les 36 milliards d’euros supplémentaires que la Loi de programmation militaire [LPM] 2024-30 actualisée prévoit d’allouer à la mission…",
         "kind": "feed-excerpt"
       },
       "imageCheckedAt": "2026-12-08T19:09:16.032643+00:00",
@@ -3066,7 +3480,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00"
+      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00"
     },
     {
       "date": "2026-12-02",
@@ -3079,7 +3493,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00"
+      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00"
     },
     {
       "date": "2026-12-01",
@@ -6545,7 +6959,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00"
+      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00"
     },
     {
       "date": "2026-11-23",
@@ -7913,7 +8327,7 @@ window.LDV_NEWS = {
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00"
+      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00"
     },
     {
       "date": "2026-11-20",
@@ -23037,7 +23451,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00"
+      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00"
     },
     {
       "date": "2026-10-23",
@@ -23050,7 +23464,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00"
+      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00"
     },
     {
       "date": "2026-10-22",
@@ -23674,7 +24088,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00"
+      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00"
     },
     {
       "date": "2026-10-21",
@@ -30777,7 +31191,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00"
+      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00"
     },
     {
       "date": "2026-10-07",
@@ -30991,10 +31405,10 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-07T20:18:02.301839+00:00"
+      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00"
     }
   ],
-  "checkedAt": "2026-12-08T19:09:07.228141+00:00",
+  "checkedAt": "2026-12-09T21:52:52.599572+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -31007,7 +31421,7 @@ window.LDV_NEWS = {
       {
         "source": "Sénat — Défense",
         "ok": true,
-        "recentItems": 2,
+        "recentItems": 0,
         "error": null
       },
       {
@@ -31043,7 +31457,7 @@ window.LDV_NEWS = {
       {
         "source": "Blablachars",
         "ok": true,
-        "recentItems": 7,
+        "recentItems": 5,
         "error": null
       },
       {
@@ -31061,7 +31475,7 @@ window.LDV_NEWS = {
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 4,
+        "recentItems": 7,
         "error": null
       },
       {
@@ -31071,8 +31485,8 @@ window.LDV_NEWS = {
         "error": null
       }
     ],
-    "newItems": 13,
-    "articleImages": 752,
+    "newItems": 12,
+    "articleImages": 762,
     "duplicateHeadlinesSkipped": 0
   }
 };
