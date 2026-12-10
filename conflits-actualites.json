@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-09T21:52:52.599572+00:00",
+  "checkedAt": "2026-12-10T23:37:20.438257+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -53,9 +53,9 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-09T21:53:03.363130+00:00",
-        "updatedAt": "2026-12-09T21:53:03.363130+00:00",
-        "status": "updated",
+        "checkedAt": "2026-12-10T23:37:32.296286+00:00",
+        "updatedAt": "2026-12-10T23:37:32.296286+00:00",
+        "status": "retained",
         "paragraphs": [
           {
             "title": "En Ukraine, les pertes civiles au plus haut depuis les premiers mois de l’invasion russe",
@@ -72,20 +72,12 @@
             "source": "ONU Info",
             "url": "https://news.un.org/feed/view/fr/story/2026/12/1159981",
             "publishedAt": "2026-12-09T12:00:00+00:00"
-          },
-          {
-            "title": "De l’Ukraine à la Corée au Nord : le camp Songdowon mêlé au scandale des enfants déportés",
-            "text": "La Corée du Nord a expulsé l’attaché diplomatique suisse à Pyongyang en réponse à la décision de Berne de sanctionner un camp pour enfants accusé d’aider la Russie dans son programme de déportation et de rééducation forcée d’enfants ukrainiens. L’UE et le Royaume-Uni ont également pris des sanctions contre ce centre géré par le régime nord-coréen, l'un des principaux alliés de la Russie dans sa guerre en Ukraine.",
-            "truncated": false,
-            "source": "France 24",
-            "url": "https://www.france24.com/fr/asie-pacifique/20261126-de-l-ukraine-a-la-coree-au-nord-le-camp-songdowon-m%C3%AAl%C3%A9-au-scandale-des-enfants-deportes",
-            "publishedAt": "2026-11-26T17:38:11+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": true
+            "ok": false
           },
           {
             "source": "France 24",
@@ -95,8 +87,16 @@
       }
     },
     "taiwan-detroit-tensions": {
-      "changedAt": "2026-12-02T03:42:44.190760+00:00",
+      "changedAt": "2026-12-10T23:37:20.438257+00:00",
       "items": [
+        {
+          "title": "Taiwan Receives First Two MQ-9B SeaGuardian UAVs",
+          "url": "https://www.navalnews.com/naval-news/2026/12/taiwan-receives-first-two-mq-9b-seaguardian-uavs/",
+          "source": "Naval News",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-12-10T15:18:28+00:00",
+          "language": "en"
+        },
         {
           "title": "Élections locales à Taïwan : les enjeux pour la Chine",
           "url": "https://www.revueconflits.com/elections-locales-a-taiwan-les-enjeux-pour-la-chine/",
@@ -104,19 +104,11 @@
           "sourceType": "Presse spécialisée",
           "publishedAt": "2026-12-01T07:50:49+00:00",
           "language": "fr"
-        },
-        {
-          "title": "French Navy Trains with Philippine Coast Guard Ship from Taiwan",
-          "url": "https://www.navalnews.com/naval-news/2026/11/french-navy-trains-with-philippine-coast-guard-ship-from-taiwan/",
-          "source": "Naval News",
-          "sourceType": "Presse spécialisée",
-          "publishedAt": "2026-11-26T07:51:01+00:00",
-          "language": "en"
         }
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-09T21:53:03.363130+00:00",
+        "checkedAt": "2026-12-10T23:37:32.296286+00:00",
         "updatedAt": "2026-11-30T19:46:36.272875+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -171,39 +163,31 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-09T21:53:03.363130+00:00",
-        "updatedAt": "2026-12-09T21:53:03.363130+00:00",
+        "checkedAt": "2026-12-10T23:37:32.296286+00:00",
+        "updatedAt": "2026-12-10T23:37:32.296286+00:00",
         "status": "updated",
         "paragraphs": [
           {
-            "title": "Liban : quelle issue au bras de fer \"existentiel\" entre le Hezbollah et le gouvernement ?",
-            "text": "La décision du pouvoir libanais de renvoyer devant la Cour de justice 13 personnes soupçonnées d'avoir acheminé en contrebande des explosifs pour le compte du Hezbollah a provoqué une vague de contestation, marquée par des manifestations et des blocages routiers à Beyrouth. Malgré les risques et les menaces d'escalade du mouvement de protestation, l'État libanais semble déterminé à faire respecter son autorité et à restaurer sa souveraineté face au parti chiite.",
+            "title": "Après 19 ans cumulés de règne en Israël, Benjamin Netanyahu contraint au retrait",
+            "text": "À 77 ans, Benjamin Netanyahu quitte le poste de Premier ministre d'Israël après 19 ans cumulés de règne et cède la place à Gadi Eisenkot. Son règne restera marqué par l'attaque du 7-Octobre et la guerre à Gaza, tandis qu'il reste visé par des poursuites pour corruption et un mandat d'arrêt de la CPI.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261209-liban-quelle-issue-au-bras-de-fer-existentiel-entre-le-hezbollah-et-le-gouvernement",
-            "publishedAt": "2026-12-09T18:58:05+00:00"
+            "url": "https://www.france24.com/fr/moyen-orient/20261210-israel-apres-19-ans-cumules-regne-benjamin-netanyahu-contraint-au-retrait-gadi-eisenkot",
+            "publishedAt": "2026-12-10T22:30:03+00:00"
           },
           {
-            "title": "Une attaque houthie contre une tour de Riyad fait des blessés",
-            "text": "⁠Le Kingdom Centre, ​second plus haut gratte-ciel d'Arabie saoudite, a été ​endommagé par une attaque lancée aux premières heures de mercredi par les rebelles houthis du Yémen.",
+            "title": "Liban : à Beyrouth, peu d’espoir de changement avec Eisenkot à la tête du gouvernement israélien",
+            "text": "L’éventuelle arrivée de Gadi Eisenkot au pouvoir en Israël est plutôt bien accueillie à Beyrouth, mais elle ne devrait pas entraîner de changement majeur dans les relations entre les deux pays. « Personne ne s’attend à un changement radical de la politique d’Israël envers le Liban », souligne Serge Berberi, correspondant de France 24 à Beyrouth. Pour les autorités libanaises, les priorités restent la fin des frappes israéliennes et le retrait de l’armée israélienne du sud du Liban.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-une-attaque-houthie-contre-une-tour-de-riyad-fait-des-bless%C3%A9s",
-            "publishedAt": "2026-12-09T13:26:55+00:00"
-          },
-          {
-            "title": "Nucléaire iranien : le Conseil de sécurité toujours enlisé dans la querelle des sanctions",
-            "text": "Plus d’un an après le rétablissement des sanctions internationales contre l’Iran, dont Moscou et Pékin contestent la légalité, le Conseil de sécurité de l’ONU peine à en assurer l’application. Dans le même temps, les inspecteurs internationaux restent privés d’accès aux installations nucléaires iraniennes les plus sensibles, sans pouvoir établir ce qu’il est advenu des stocks d’uranium hautement enrichi.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159966",
-            "publishedAt": "2026-12-07T12:00:00+00:00"
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-liban-%C3%A0-beyrouth-peu-d-espoir-de-changement-avec-eisenkot-%C3%A0-la-t%C3%AAte-du-gouvernement-isra%C3%A9lien",
+            "publishedAt": "2026-12-10T17:08:02+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": true
+            "ok": false
           },
           {
             "source": "France 24",

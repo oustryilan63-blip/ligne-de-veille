@@ -1,7 +1,426 @@
 {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-11",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T21:48:27+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "U.S. Navy Establishes 9th Fleet to Command Strategic Nuclear Deterrence Forces",
+      "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-establishes-9th-fleet-strategic-deterrence/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "9th Fleet",
+        "Nuclear Deterrence",
+        "US Navy"
+      ],
+      "sourceExcerpt": {
+        "text": "The U.S. Navy has established U.S. 9th Fleet in Norfolk to command 6,000 sailors, ballistic missile submarines, and E-6B aircraft…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/U.S.-Navy-Establishes-9th-Fleet-to-Command-Strategic-Nuclear-Deterrence-Forces-768x389.jpg",
+        "kind": "article",
+        "alt": "U.S. Navy Establishes 9th Fleet to Command Strategic Nuclear Deterrence Forces",
+        "credit": ". U.S. 9th Fleet now exercises daily operational control over the Navy's ballistic missile submarine force. (U.S. Navy photo)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/us-navy-establishes-9th-fleet-strategic-deterrence/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/us-navy-establishes-9th-fleet-strategic-deterrence/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-10",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/U.S.-Navy-Establishes-9th-Fleet-to-Command-Strategic-Nuclear-Deterrence-Forces-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T18:33:52+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "La British Army retient Anduril UK pour concevoir un drone censé accompagner ses hélicoptères AH-64E Apache",
+      "url": "https://www.opex360.com/2026/12/10/la-british-army-retient-anduril-uk-pour-concevoir-un-drone-cense-accompagner-ses-helicopteres-ah-64e-apache/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Forces terrestres",
+        "AH-64E Apache",
+        "Anduril UK",
+        "British Army",
+        "drone",
+        "drone d'aérocombat",
+        "dronisation",
+        "Nyx",
+        "Royaume-Uni",
+        "Thunder"
+      ],
+      "sourceExcerpt": {
+        "text": "Considérant que l’hélicoptère de reconnaissance et d’attaque n’a pas encore dit son dernier mot malgré la généralisation des drones aériens…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/thunder-20261210.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « La British Army retient Anduril UK pour concevoir un drone censé accompagner ses hélicoptères AH-64E Apache ».",
+        "credit": "Anduril",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/10/la-british-army-retient-anduril-uk-pour-concevoir-un-drone-cense-accompagner-ses-helicopteres-ah-64e-apache/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/10/la-british-army-retient-anduril-uk-pour-concevoir-un-drone-cense-accompagner-ses-helicopteres-ah-64e-apache/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-10",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/thunder-20261210.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T18:00:48+00:00",
+      "source": "Forces Operations Blog",
+      "sourceType": "Presse spécialisée",
+      "title": "Un sursaut budgétaire nécessaire pour la défense opérationnelle du territoire",
+      "url": "https://forcesoperations.com/un-sursaut-budgetaire-necessaire-pour-la-defense-operationnelle-du-territoire/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forces Operations Blog. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualités",
+        "DOT",
+        "gendarmerie nationale",
+        "lutte anti-drones",
+        "menaces hybrides"
+      ],
+      "sourceExcerpt": {
+        "text": "C'est peu dire si les moyens manquent pour adapter la défense opérationnelle du territoire (DOT) aux nouveaux défis sécuritaires. Équiper…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00",
+      "image": {
+        "src": "https://forcesoperations.com/wp-content/uploads/2026/12/Un-effort-budgetaire-necessaire-pour-la-defense-operationnelle-du-territoire_001-394x218.png",
+        "kind": "article",
+        "alt": "Image principale de l’article « Un sursaut budgétaire nécessaire pour la défense opérationnelle du territoire ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://forcesoperations.com/un-sursaut-budgetaire-necessaire-pour-la-defense-operationnelle-du-territoire/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://forcesoperations.com/un-sursaut-budgetaire-necessaire-pour-la-defense-operationnelle-du-territoire/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-10",
+        "assetUrl": "https://forcesoperations.com/wp-content/uploads/2026/12/Un-effort-budgetaire-necessaire-pour-la-defense-operationnelle-du-territoire_001-394x218.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T17:30:17+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Berlin va se doter de satellites inspecteurs et d’armes spatiales dans le cadre d’un programme de «lancements réactifs»",
+      "url": "https://www.opex360.com/2026/12/10/berlin-va-se-doter-de-satellites-inspecteurs-et-darmes-spatiales-dans-le-cadre-dun-programme-de-lancements-reactifs/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Espace",
+        "Europe",
+        "Allemagne",
+        "Boris Pistorius",
+        "Bundeswehr",
+        "DLR",
+        "lancements réactifs",
+        "satellite effecteur",
+        "satellite inspecteur"
+      ],
+      "sourceExcerpt": {
+        "text": "Ayant observé des manœuvres «inamicales» effectuées par des engins «butineurs» près de ses satellites civils et militaires, la France a…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/reflex-20261210.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Berlin va se doter de satellites inspecteurs et d’armes spatiales dans le cadre d’un programme de «lancements réactifs» ».",
+        "credit": "Reflex Aerospace",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/10/berlin-va-se-doter-de-satellites-inspecteurs-et-darmes-spatiales-dans-le-cadre-dun-programme-de-lancements-reactifs/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/10/berlin-va-se-doter-de-satellites-inspecteurs-et-darmes-spatiales-dans-le-cadre-dun-programme-de-lancements-reactifs/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-10",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/reflex-20261210.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T16:11:36+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Livres – 11 décembre",
+      "url": "https://www.revueconflits.com/livres-11-deembre/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Livres",
+        "Abonné",
+        "Livre"
+      ],
+      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2024/10/conflits-lecteur-scaled-e1737970920644.jpg",
+        "kind": "article",
+        "alt": "Livres – 11 décembre",
+        "credit": "(C) Conflits.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/livres-11-deembre/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/livres-11-deembre/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-10",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2024/10/conflits-lecteur-scaled-e1737970920644.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T15:18:28+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Taiwan Receives First Two MQ-9B SeaGuardian UAVs",
+      "url": "https://www.navalnews.com/naval-news/2026/12/taiwan-receives-first-two-mq-9b-seaguardian-uavs/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "MQ-9B",
+        "SeaGuardian",
+        "Taiwan"
+      ],
+      "sourceExcerpt": {
+        "text": "The Republic of China Air Force (ROCAF) held a handover ceremony for its first two MQ-9B SeaGuardian unmanned aerial vehicles…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/taiwan-mq-9b-seaguardian-uav-handover-768x512.jpeg",
+        "kind": "article",
+        "alt": "Taiwan's first two MQ-9B SeaGuardian unmanned aerial vehicles",
+        "credit": "The ROCAF has received its first two MQ-9B medium-altitude long-endurance (MALE) UAVs (Taiwan MND picture)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/taiwan-receives-first-two-mq-9b-seaguardian-uavs/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/taiwan-receives-first-two-mq-9b-seaguardian-uavs/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-10",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/taiwan-mq-9b-seaguardian-uav-handover.jpeg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T14:45:11+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Les États-Unis chassent la France du ciel péruvien : 24 F-16 remplaceront les Mirage 2000 après avoir battu le Rafale, pour 3,2 milliards…",
+      "url": "https://www.forum-militaire.fr/les-etats-unis-chassent-la-france-du-ciel-peruvien-24-f-16-remplaceront-les-mirage-2000-apres-avoir-battu-le-rafale-pour-32-milliards-deuros/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Armées de l'air",
+        "avion",
+        "contrat",
+        "France"
+      ],
+      "sourceExcerpt": {
+        "text": "Douze F-16 Block 70 de plus pour le Pérou, signés le 7 décembre : avec 24 chasseurs américains commandés en…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T14:15:00+00:00",
+      "source": "Ministère britannique de la Défense",
+      "sourceType": "Source officielle",
+      "title": "Apache drone 'loyal wingmen' to be delivered by Anduril UK as Defence signs latest uncrewed contract",
+      "url": "https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Ministère britannique de la Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "sourceExcerpt": {
+        "text": "Autonomous aircraft which will accompany the Army's Apache helicopters are receiving £27 million investment today, as Anduril UK is confirmed…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00",
+      "image": {
+        "src": "https://assets.publishing.service.gov.uk/media/6b1abb2832c9f5eec411ed91/s300_ODI-20260627-0256-Armed_Forces_Day_Aldershot_S.jpg",
+        "kind": "article",
+        "alt": "Image fournie avec cette publication par le ministère britannique de la Défense.",
+        "credit": "Ministry of Defence / Crown copyright",
+        "license": "OGL v3",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "sourceUrl": "https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract",
+        "provider": "gov-uk",
+        "rightsUrl": "https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract",
+        "evidence": "official-editorial-lead",
+        "checkedAt": "2026-12-10"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T12:00:40+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Chypre s’apprête-t-elle à intégrer Schengen ?",
+      "url": "https://www.revueconflits.com/chypre-sapprete-t-elle-a-integrer-schengen/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Abonné",
+        "Union européenne"
+      ],
+      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/aboodi-vesakaran-xsvM6HdXvuw-unsplash-scaled-e1796809075268.jpg",
+        "kind": "article",
+        "alt": "Chypre s’apprête-t-elle à intégrer Schengen ?",
+        "credit": "Drapeau de Chypre. (C) Unsplash.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/chypre-sapprete-t-elle-a-integrer-schengen/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/chypre-sapprete-t-elle-a-integrer-schengen/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-10",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/aboodi-vesakaran-xsvM6HdXvuw-unsplash-scaled-e1796809075268.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T06:37:57+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Fortifier l’humain : préparer le combattant et la nation à la guerre de haute intensité",
+      "url": "https://www.revueconflits.com/fortifier-lhumain-preparer-le-combattant-et-la-nation-a-la-guerre-de-haute-intensite/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Conflits armés",
+        "Guerre",
+        "Livre"
+      ],
+      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/06/2-scaled-e1782095474845.jpg",
+        "kind": "article",
+        "alt": "Fortifier l’humain : préparer le combattant et la nation à la guerre de haute intensité",
+        "credit": "@Murray Wegeler",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/fortifier-lhumain-preparer-le-combattant-et-la-nation-a-la-guerre-de-haute-intensite/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/fortifier-lhumain-preparer-le-combattant-et-la-nation-a-la-guerre-de-haute-intensite/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-10",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/06/2-scaled-e1782095474845.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T06:08:31+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Increvable à 33 ans, cet avion français continue de servir de « laboratoire » avec le programme HypAIRion : le Mirage 2000D",
+      "url": "https://www.forum-militaire.fr/increvable-a-33-ans-cet-avion-francais-continue-de-servir-de-laboratoire-avec-le-programme-hypairion-le-mirage-2000d/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées de l'air",
+        "avion",
+        "France",
+        "high-tech"
+      ],
+      "sourceExcerpt": {
+        "text": "Plus de trente ans après son entrée en service, le Mirage 2000D vient d’endosser un drôle de rôle : préparer…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T06:06:50+00:00",
+      "source": "Areion — Géopolitique",
+      "sourceType": "Presse spécialisée",
+      "title": "La Finlande : en première ligne face à la Russie ?",
+      "url": "https://www.areion24.news/2026/12/10/la-finlande-en-premiere-ligne-face-a-la-russie/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Areion — Géopolitique. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Magazine Les Grands Dossiers de Diplomatie"
+      ],
+      "themes": [
+        "Géopolitique"
+      ],
+      "sourceExcerpt": {
+        "text": "Le président finlandais Alexander Stubb a déclaré qu’il était temps que les dirigeants européens s’adressent directement à la Russie (1).…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00",
+      "image": {
+        "src": "https://www.areion24.news/wp-content/uploads/2026/12/55155621057_a746cd60a9.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « La Finlande : en première ligne face à la Russie ? ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.areion24.news/2026/12/10/la-finlande-en-premiere-ligne-face-a-la-russie/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.areion24.news/2026/12/10/la-finlande-en-premiere-ligne-face-a-la-russie/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-10",
+        "assetUrl": "https://www.areion24.news/wp-content/uploads/2026/12/55155621057_a746cd60a9.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-12-09",
       "publishedAt": "2026-12-09T18:19:29+00:00",
@@ -83,6 +502,46 @@
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-09",
         "assetUrl": "https://www.opex360.com/wp-content/uploads/f16v-20181203.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T15:54:45+00:00",
+      "source": "Blablachars",
+      "sourceType": "Presse spécialisée",
+      "title": "ALERTE SUR LES MUNITIONS DE 120MM AUX ETATS-UNIS",
+      "url": "https://blablachars.blogspot.com/2026/12/alerte-sur-les-munitions-de-120mm-aux.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Blablachars. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Alliant Technologies",
+        "Etats-Unis",
+        "M1 Abrams",
+        "M1147 AMP",
+        "Munitions",
+        "Northrop Grumann"
+      ],
+      "sourceExcerpt": {
+        "text": "Si l'on parle beaucoup de la tension pouvant exister sur le recomplétement des stocks de munitions à longue portée, sérieusement…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00",
+      "image": {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB2_IlkqLkwvmT6mjST1sALT0g2FPzEwSMb8fGXY21g56h6DeulWHBUYECkHRepoHsM5uRuMdRKIzZa2VJpQmyNT66tKwlearJCmtbMATzTWzhJrA3ImXuOTu_TtXygwLMbGDP3EKZ4c1jHii4OIizJUqHw7buG-T25WGh5iG0vk2_Sq4uxHICrSQ2Fps/w1200-h630-p-k-no-nu/Tir%20M%201147.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « ALERTE SUR LES MUNITIONS DE 120MM AUX ETATS-UNIS ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://blablachars.blogspot.com/2026/12/alerte-sur-les-munitions-de-120mm-aux.html",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://blablachars.blogspot.com/2026/12/alerte-sur-les-munitions-de-120mm-aux.html",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-10",
+        "assetUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB2_IlkqLkwvmT6mjST1sALT0g2FPzEwSMb8fGXY21g56h6DeulWHBUYECkHRepoHsM5uRuMdRKIzZa2VJpQmyNT66tKwlearJCmtbMATzTWzhJrA3ImXuOTu_TtXygwLMbGDP3EKZ4c1jHii4OIizJUqHw7buG-T25WGh5iG0vk2_Sq4uxHICrSQ2Fps/w1200-h630-p-k-no-nu/Tir%20M%201147.jpg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -415,6 +874,19 @@
         "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/Pakistan.png",
         "permissionConfirmedAt": "2026-10-11"
       }
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-08T23:00:00+00:00",
+      "source": "Sénat — Défense",
+      "sourceType": "Source officielle",
+      "title": "Accord France - Fidji - Texte de la commission n° 256",
+      "url": "https://www.senat.fr/leg/pjl26-256.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00"
     },
     {
       "date": "2026-12-08",
@@ -3480,7 +3952,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00"
+      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00"
     },
     {
       "date": "2026-12-02",
@@ -3493,7 +3965,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00"
+      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00"
     },
     {
       "date": "2026-12-01",
@@ -6959,7 +7431,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00"
+      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00"
     },
     {
       "date": "2026-11-23",
@@ -8327,7 +8799,7 @@
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00"
+      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00"
     },
     {
       "date": "2026-11-20",
@@ -23451,7 +23923,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00"
+      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00"
     },
     {
       "date": "2026-10-23",
@@ -23464,7 +23936,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00"
+      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00"
     },
     {
       "date": "2026-10-22",
@@ -24088,7 +24560,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00"
+      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00"
     },
     {
       "date": "2026-10-21",
@@ -31191,7 +31663,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00"
+      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00"
     },
     {
       "date": "2026-10-07",
@@ -31405,10 +31877,10 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-09T21:52:56.822954+00:00"
+      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00"
     }
   ],
-  "checkedAt": "2026-12-09T21:52:52.599572+00:00",
+  "checkedAt": "2026-12-10T23:37:20.438257+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -31421,13 +31893,13 @@
       {
         "source": "Sénat — Défense",
         "ok": true,
-        "recentItems": 0,
+        "recentItems": 1,
         "error": null
       },
       {
         "source": "Ministère britannique de la Défense",
         "ok": true,
-        "recentItems": 2,
+        "recentItems": 3,
         "error": null
       },
       {
@@ -31457,7 +31929,7 @@
       {
         "source": "Blablachars",
         "ok": true,
-        "recentItems": 5,
+        "recentItems": 4,
         "error": null
       },
       {
@@ -31475,18 +31947,18 @@
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 7,
+        "recentItems": 6,
         "error": null
       },
       {
         "source": "Areion — Géopolitique",
         "ok": true,
-        "recentItems": 2,
+        "recentItems": 3,
         "error": null
       }
     ],
-    "newItems": 12,
-    "articleImages": 762,
+    "newItems": 14,
+    "articleImages": 773,
     "duplicateHeadlinesSkipped": 0
   }
 }
