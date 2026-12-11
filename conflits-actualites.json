@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-10T23:37:20.438257+00:00",
+  "checkedAt": "2026-12-11T23:58:32.494128+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -53,10 +53,18 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-10T23:37:32.296286+00:00",
-        "updatedAt": "2026-12-10T23:37:32.296286+00:00",
-        "status": "retained",
+        "checkedAt": "2026-12-11T23:58:51.574817+00:00",
+        "updatedAt": "2026-12-11T23:58:51.574817+00:00",
+        "status": "updated",
         "paragraphs": [
+          {
+            "title": "Guerre en Ukraine : l’ONU tente de préserver les routes du blé en mer Noire",
+            "text": "Face à la multiplication des attaques contre les navires et infrastructures portuaires en mer Noire, l'ONU explore la possibilité d’instaurer un mécanisme de sécurisation des échanges commerciaux des belligérants. Après avoir consulté les autorités ukrainiennes, l’organisation espère engager des discussions similaires avec Moscou. Les deux pays en guerre assurent à eux seuls près d’un tiers des exportations mondiales de blé.",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159994",
+            "publishedAt": "2026-12-10T12:00:00+00:00"
+          },
           {
             "title": "En Ukraine, les pertes civiles au plus haut depuis les premiers mois de l’invasion russe",
             "text": "Le nombre de civils tués ou blessés dans les territoires contrôlés par Kiev a bondi de 76 % en un an, selon un nouveau rapport des Nations Unies publié mercredi. La multiplication des attaques de drones et des bombardements, conjuguée à l’intensification des frappes contre les infrastructures énergétiques, fait craindre un hiver particulièrement éprouvant pour la population.",
@@ -64,20 +72,12 @@
             "source": "ONU Info",
             "url": "https://news.un.org/feed/view/fr/story/2026/12/1159987",
             "publishedAt": "2026-12-09T12:00:00+00:00"
-          },
-          {
-            "title": "Du Soudan à l’Ukraine, l’ONU alerte sur l’aggravation des violences contre les civils",
-            "text": "À la veille de la journée internationale des droits de l’homme, le chef des droits humains à l'ONU dénonce l’intensification des violences dans plusieurs zones de conflit. Au Soudan, en particulier, la sophistication croissante des drones fait craindre une escalade comparable à celle observée en Ukraine.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159981",
-            "publishedAt": "2026-12-09T12:00:00+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",
@@ -108,10 +108,18 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-10T23:37:32.296286+00:00",
-        "updatedAt": "2026-11-30T19:46:36.272875+00:00",
-        "status": "unchanged",
+        "checkedAt": "2026-12-11T23:58:51.574817+00:00",
+        "updatedAt": "2026-12-11T23:58:51.574817+00:00",
+        "status": "updated",
         "paragraphs": [
+          {
+            "title": "Puces Nvidia retrouvées en Chine : Taïwan demande des comptes au géant américain",
+            "text": "Après l'audition de Jensen Huang devant le Congrès américain, c'est au tour de Taïwan de demander des explications. Le ministère taïwanais de l'Économie veut savoir comment des puces Nvidia, assemblées sur l'île par la société Gigabyte Technology, ont pu se retrouver dans un centre de données à Shanghai malgré les restrictions américaines à l'exportation. Nvidia reconnaît s'exposer à des sanctions potentiellement « importantes ».",
+            "truncated": false,
+            "source": "RFI",
+            "url": "https://www.rfi.fr/fr/asie-pacifique/20261211-puces-nvidia-retrouv%C3%A9es-en-chine-ta%C3%AFwan-demande-des-comptes-au-g%C3%A9ant-am%C3%A9ricain",
+            "publishedAt": "2026-12-11T23:28:48+00:00"
+          },
           {
             "title": "La Chine juge la «réunification» irréversible après les élections locales à Taïwan",
             "text": "C'est un message que la Chine s'est empressée de délivrer. Deux jours seulement après les élections locales à Taïwan, des garde-côtes chinois ont effectué une nouvelle patrouille ce 30 novembre au large des côtes est de l'île. Le DPP – le parti au pouvoir à Taïwan – a gagné du terrain samedi dernier, doublant le nombre de villes qu'il contrôle.",
@@ -119,22 +127,6 @@
             "source": "RFI",
             "url": "https://www.rfi.fr/fr/asie-pacifique/20261130-la-chine-juge-la-r%C3%A9unification-irr%C3%A9versible-apr%C3%A8s-les-%C3%A9lections-locales-%C3%A0-ta%C3%AFwan",
             "publishedAt": "2026-11-30T18:23:40+00:00"
-          },
-          {
-            "title": "Taïwan: «Ces élections locales sont regardées comme un test politique pour les présidentielles dans 14 mois»",
-            "text": "Élections locales aujourd’hui dans les 22 municipalités et contées taïwanaises où le dépouillement est toujours en cours. La Chine surveille avec des jumelles l'issue du scrutin. À Taipei, la capitale, le candidat du Parti démocrate progressiste, critique de la Chine Puma Shen, vient d’être battu par le maire sortant Chiang Wan-an, plutôt favorable à un rapprochement avec Pékin.",
-            "truncated": false,
-            "source": "RFI",
-            "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261128-ta%C3%AFwan-ces-%C3%A9lections-locales-sont-regard%C3%A9es-comme-un-test-politique-pour-les-pr%C3%A9sidentielles-dans-14-mois",
-            "publishedAt": "2026-11-28T13:49:32+00:00"
-          },
-          {
-            "title": "Élections à Taïwan : à Taipei, l'outsider anti-Pékin Puma Shen annonce sa défaite",
-            "text": "Les Taïwanais étaient appelés ⁠aux urnes ​samedi pour des élections municipales. Le duel était particulièrement scruté à Taipei, où l'actuel maire pro-Pékin semblait au coude-à-coude avec le candidat surprise Puma Shen, fervent critique de Pékin. Ce dernier a finalement reconnu sa défaite.",
-            "truncated": false,
-            "source": "France 24",
-            "url": "https://www.france24.com/fr/asie-pacifique/20261127-%C3%A9lections-%C3%A0-ta%C3%AFwan-duel-serr%C3%A9-%C3%A0-taipei-entre-l-actuel-maire-et-l-outsider-anti-p%C3%A9kin-puma-shen",
-            "publishedAt": "2026-11-27T20:19:27+00:00"
           }
         ],
         "sources": [
@@ -163,31 +155,39 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-10T23:37:32.296286+00:00",
-        "updatedAt": "2026-12-10T23:37:32.296286+00:00",
+        "checkedAt": "2026-12-11T23:58:51.574817+00:00",
+        "updatedAt": "2026-12-11T23:58:51.574817+00:00",
         "status": "updated",
         "paragraphs": [
           {
-            "title": "Après 19 ans cumulés de règne en Israël, Benjamin Netanyahu contraint au retrait",
-            "text": "À 77 ans, Benjamin Netanyahu quitte le poste de Premier ministre d'Israël après 19 ans cumulés de règne et cède la place à Gadi Eisenkot. Son règne restera marqué par l'attaque du 7-Octobre et la guerre à Gaza, tandis qu'il reste visé par des poursuites pour corruption et un mandat d'arrêt de la CPI.",
+            "title": "Nouveau gouvernement israélien, manifestations du Hezbollah, examen du budget français",
+            "text": "Au sommaire de l'émission cette semaine : le jour d'après pour Gadi Ensenkot, qui prend la tête du nouveau gouvernement israélien dans un contexte particulièrement tendu ; le bras de fer au Liban entre les partisans du Hezbollah et le gouvernement ; l'examen du budget de la sécurité sociale, qui cristallise les tensions politiques en France alors que Sébastien Lecornu mobilise à nouveau l'article 49-3.",
+            "truncated": false,
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261211-nouveau-gouvernement-isra%C3%A9lien-manifestations-du-hezbollah-examen-du-budget-fran%C3%A7ais",
+            "publishedAt": "2026-12-11T19:24:48+00:00"
+          },
+          {
+            "title": "Après 19 ans cumulés de règne en Israël, Benjamin Netanyahu quitte le pouvoir",
+            "text": "À 77 ans, Benjamin Netanyahu quitte le poste de Premier ministre d'Israël après 19 ans cumulés au pouvoir et cède la place à Gadi Eisenkot. Son règne restera marqué par l'attaque du 7-Octobre et la guerre à Gaza, tandis qu'il reste visé par des poursuites pour corruption et un mandat d'arrêt de la CPI.",
             "truncated": false,
             "source": "France 24",
             "url": "https://www.france24.com/fr/moyen-orient/20261210-israel-apres-19-ans-cumules-regne-benjamin-netanyahu-contraint-au-retrait-gadi-eisenkot",
             "publishedAt": "2026-12-10T22:30:03+00:00"
           },
           {
-            "title": "Liban : à Beyrouth, peu d’espoir de changement avec Eisenkot à la tête du gouvernement israélien",
-            "text": "L’éventuelle arrivée de Gadi Eisenkot au pouvoir en Israël est plutôt bien accueillie à Beyrouth, mais elle ne devrait pas entraîner de changement majeur dans les relations entre les deux pays. « Personne ne s’attend à un changement radical de la politique d’Israël envers le Liban », souligne Serge Berberi, correspondant de France 24 à Beyrouth. Pour les autorités libanaises, les priorités restent la fin des frappes israéliennes et le retrait de l’armée israélienne du sud du Liban.",
+            "title": "Nucléaire iranien : le Conseil de sécurité toujours enlisé dans la querelle des sanctions",
+            "text": "Plus d’un an après le rétablissement des sanctions internationales contre l’Iran, dont Moscou et Pékin contestent la légalité, le Conseil de sécurité de l’ONU peine à en assurer l’application. Dans le même temps, les inspecteurs internationaux restent privés d’accès aux installations nucléaires iraniennes les plus sensibles, sans pouvoir établir ce qu’il est advenu des stocks d’uranium hautement enrichi.",
             "truncated": false,
-            "source": "France 24",
-            "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-liban-%C3%A0-beyrouth-peu-d-espoir-de-changement-avec-eisenkot-%C3%A0-la-t%C3%AAte-du-gouvernement-isra%C3%A9lien",
-            "publishedAt": "2026-12-10T17:08:02+00:00"
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159966",
+            "publishedAt": "2026-12-07T12:00:00+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",

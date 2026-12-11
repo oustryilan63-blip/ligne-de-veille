@@ -1,7 +1,420 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T18:43:00+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le ministère des Armées accélère le développement de l’ordinateur quantique PROQCIMA",
+      "url": "https://www.opex360.com/2026/12/11/le-ministere-des-armees-accelere-le-developpement-de-lordinateur-quantique-proqcima/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Politique de défense",
+        "Technologie",
+        "Agence de l'innovation de Défense",
+        "AID",
+        "",
+        "C12",
+        "ministère des Armées",
+        "ordinateur quantique",
+        "Pasqal",
+        "Proqcima",
+        "Quandela",
+        "quantique"
+      ],
+      "sourceExcerpt": {
+        "text": "Dans le discours qu’il a prononcé pour le 150e anniversaire de l’École de guerre, le 10 décembre, le président Macron…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/quantique-aid-20260925.jpeg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le ministère des Armées accélère le développement de l’ordinateur quantique PROQCIMA ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/11/le-ministere-des-armees-accelere-le-developpement-de-lordinateur-quantique-proqcima/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/11/le-ministere-des-armees-accelere-le-developpement-de-lordinateur-quantique-proqcima/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-11",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/quantique-aid-20260925.jpeg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T17:21:11+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "DGA Essais en vol a testé un algorithme d’IA dédié à la reconnaissance vocale à bord de l’un de ses Mirage 2000D",
+      "url": "https://www.opex360.com/2026/12/11/dga-essais-en-vol-a-teste-un-algorithme-dia-dedie-a-la-reconnaissance-vocale-a-bord-de-lun-de-ses-mirage-2000d/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "DGA",
+        "Forces aériennes",
+        "aAE",
+        "combat collaboratif",
+        "DGA EV",
+        "Essais en vol",
+        "HypAIRion",
+        "IA",
+        "intelligence artificielle",
+        "Mirage 2000D RMV",
+        "reconnaissance vocale",
+        "THUNDERBOLD"
+      ],
+      "sourceExcerpt": {
+        "text": "Le 9 décembre, le ministère des Armées a annoncé qu’un Mirage 2000D RMV de l’Escadron de chasse et d’expérimentation 1/30…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/m2000-dga-20261211.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « DGA Essais en vol a testé un algorithme d’IA dédié à la reconnaissance vocale à bord de l’un de ses Mirage 2000D ».",
+        "credit": "DGA Essais en vol",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/11/dga-essais-en-vol-a-teste-un-algorithme-dia-dedie-a-la-reconnaissance-vocale-a-bord-de-lun-de-ses-mirage-2000d/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/11/dga-essais-en-vol-a-teste-un-algorithme-dia-dedie-a-la-reconnaissance-vocale-a-bord-de-lun-de-ses-mirage-2000d/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-11",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/m2000-dga-20261211.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T14:57:11+00:00",
+      "source": "Ministère britannique de la Défense",
+      "sourceType": "Source officielle",
+      "title": "UK joins nine other nations in Norway to discuss space security",
+      "url": "https://www.gov.uk/government/news/uk-joins-nine-other-nations-in-norway-to-discuss-space-security",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Ministère britannique de la Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "sourceExcerpt": {
+        "text": "Combined Space Operations Initiative partners met in Oslo, Norway, to enhance space security.",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00",
+      "image": {
+        "src": "https://assets.publishing.service.gov.uk/media/6b1c0a64984d0a9fa8f8b47f/s300_CSpO_Principals_Board_2026.jpg",
+        "kind": "article",
+        "alt": "Image fournie avec cette publication par le ministère britannique de la Défense.",
+        "credit": "Ministry of Defence / Crown copyright",
+        "license": "OGL v3",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "sourceUrl": "https://www.gov.uk/government/news/uk-joins-nine-other-nations-in-norway-to-discuss-space-security",
+        "provider": "gov-uk",
+        "rightsUrl": "https://www.gov.uk/government/news/uk-joins-nine-other-nations-in-norway-to-discuss-space-security",
+        "evidence": "official-editorial-lead",
+        "checkedAt": "2026-12-11"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T14:44:13+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Le Tomahawk américain a désormais un rival européen sous contrat : la France commande le MdCN Mk2, un missile de croisière plus furtif à…",
+      "url": "https://www.forum-militaire.fr/le-tomahawk-americain-a-desormais-un-rival-europeen-sous-contrat-la-france-commande-le-mdcn-mk2-un-missile-de-croisiere-plus-furtif-a-plus-de-1-000-km/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Armées",
+        "Marines militaires",
+        "missile"
+      ],
+      "sourceExcerpt": {
+        "text": "La DGA et MBDA ont signé le contrat de développement et de production du MdCN Mk2, la nouvelle génération du…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T10:44:45+00:00",
+      "source": "Blablachars",
+      "sourceType": "Presse spécialisée",
+      "title": "LA MOBILITE STRATEGIQUE AU COEUR D'UN ACCORD EUROPEEN",
+      "url": "https://blablachars.blogspot.com/2026/12/la-mobilite-strategique-au-coeur-dun.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Blablachars. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Conflit",
+        "Europe",
+        "Logistique",
+        "Mobilité",
+        "Union Européenne"
+      ],
+      "sourceExcerpt": {
+        "text": "Le sujet de la mobilité stratégique européenne qui était sur la table depuis de longues années et qui avait connu…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00",
+      "image": {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgATJJ9PjGWrR_ZajWJog8K66CjACSImnwaT8GS2_dzAennrnGdhyC-k7kJVUP0eP9tOBg-88mM19zpS66qOeRJ7JuE6jwRp2dtqslNOzCFxi6isvYYP8_9uLV7M9J3BimqEuukzcJ6BCKOjNq11ylwNgCDwJx7-7a5BkxGD50aofsgIbOV9sp-6DAlgjU/w1200-h630-p-k-no-nu/Convoi%20XL.jpeg",
+        "kind": "article",
+        "alt": "Image principale de l’article « LA MOBILITE STRATEGIQUE AU COEUR D'UN ACCORD EUROPEEN ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://blablachars.blogspot.com/2026/12/la-mobilite-strategique-au-coeur-dun.html",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://blablachars.blogspot.com/2026/12/la-mobilite-strategique-au-coeur-dun.html",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-11",
+        "assetUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgATJJ9PjGWrR_ZajWJog8K66CjACSImnwaT8GS2_dzAennrnGdhyC-k7kJVUP0eP9tOBg-88mM19zpS66qOeRJ7JuE6jwRp2dtqslNOzCFxi6isvYYP8_9uLV7M9J3BimqEuukzcJ6BCKOjNq11ylwNgCDwJx7-7a5BkxGD50aofsgIbOV9sp-6DAlgjU/w1200-h630-p-k-no-nu/Convoi%20XL.jpeg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T10:42:27+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Naval Group Pitches 2030 FDI Delivery Slot to Belgium as ASWF Delays Mount",
+      "url": "https://www.navalnews.com/features/2026/12/naval-group-pitches-fdi-frigate-belgium-2030/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Features",
+        "News",
+        "Belgium",
+        "FDI",
+        "Naval Group"
+      ],
+      "sourceExcerpt": {
+        "text": "Naval Group is offering its FDI frigate to Belgium for 2030 delivery as the Dutch-Belgian ASWF program faces delays, with…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/FDI-Belgium-Themistocles-Castex-768x486.jpg",
+        "kind": "article",
+        "alt": "FDI Belgium Themistocles Castex",
+        "credit": "Hulls of the Hellenic Navy FDI frigate Themistocles (right) and the French Navy FDI frigate Amiral Castex (left) under construction inside the covered assembly hall at Naval Group’s Lorient shipyard in November 2026. (Naval News photo)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/features/2026/12/naval-group-pitches-fdi-frigate-belgium-2030/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/features/2026/12/naval-group-pitches-fdi-frigate-belgium-2030/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-11",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/FDI-Belgium-Themistocles-Castex.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T09:28:10+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "France Launches NCM Mk2 Naval Cruise Missile Program with MBDA",
+      "url": "https://www.navalnews.com/naval-news/2026/12/france-launches-ncm-mk2-naval-cruise-missile-mbda/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "French Navy",
+        "MBDA",
+        "Naval Cruise Missile"
+      ],
+      "sourceExcerpt": {
+        "text": "MBDA and France's DGA signed a contract to develop and produce the NCM Mk2 (MdCN Mk2) naval cruise missile, with…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/France-Launches-NCM-Mk2-Naval-Cruise-Missile-Program-with-MBDA-1-768x512.jpg",
+        "kind": "article",
+        "alt": "Full-scale model of MBDA NCM Mk2 and LCM Mk2 naval cruise missile at Euronaval 2026",
+        "credit": "Full-scale model of MBDA's LCM / NCM Mk2 cruise missile on display at Euronaval 2026 in Paris. Naval News photo.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/france-launches-ncm-mk2-naval-cruise-missile-mbda/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/france-launches-ncm-mk2-naval-cruise-missile-mbda/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-11",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/France-Launches-NCM-Mk2-Naval-Cruise-Missile-Program-with-MBDA-1.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T09:05:51+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Ce pays européen tourne la page de son artillerie soviétique avec 57 CAESAR français dans le cadre d’un programme à 686 millions d’euros",
+      "url": "https://www.forum-militaire.fr/ce-pays-europeen-tourne-la-page-de-son-artillerie-sovietique-avec-57-caesar-francais-dans-le-cadre-dun-programme-a-686-millions-deuros/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées de terre",
+        "Industrie",
+        "canon",
+        "contrat",
+        "France"
+      ],
+      "sourceExcerpt": {
+        "text": "La Bulgarie vient de rejoindre le cercle des clients européens du CAESAR français avec un programme de modernisation de son…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T04:00:27+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Armement : l’Amérique domine, mais la croissance est ailleurs",
+      "url": "https://www.revueconflits.com/armement-lamerique-domine-mais-la-croissance-est-ailleurs/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Armes et armement",
+        "Abonné",
+        "Armement"
+      ],
+      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/11/AFP__20260421__A8HZ3KE__v1__PNGRetina__LesPrincipauxFabricantsDArmesDansLeMonde.png",
+        "kind": "article",
+        "alt": "Armement : l’Amérique domine, mais la croissance est ailleurs",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/armement-lamerique-domine-mais-la-croissance-est-ailleurs/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/armement-lamerique-domine-mais-la-croissance-est-ailleurs/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-11",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/11/AFP__20260421__A8HZ3KE__v1__PNGRetina__LesPrincipauxFabricantsDArmesDansLeMonde.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T02:42:34+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Dorothée Belle (EY France) : « La défense n’est plus seulement un secteur, c’est la capacité collective d’un pays à préserver sa liberté…",
+      "url": "https://www.revueconflits.com/dorothee-belle-ey-france-la-defense-nest-plus-seulement-un-secteur-cest-la-capacite-collective-dun-pays-a-preserver-sa-liberte-daction/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Entretien",
+        "Armement"
+      ],
+      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/photo_2026-12-10-17.43.39.jpeg",
+        "kind": "article",
+        "alt": "Dorothée Belle (EY France) : « La défense n’est plus seulement un secteur, c’est la capacité collective d’un pays à préserver sa liberté d’action »",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/dorothee-belle-ey-france-la-defense-nest-plus-seulement-un-secteur-cest-la-capacite-collective-dun-pays-a-preserver-sa-liberte-daction/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/dorothee-belle-ey-france-la-defense-nest-plus-seulement-un-secteur-cest-la-capacite-collective-dun-pays-a-preserver-sa-liberte-daction/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-11",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/photo_2026-12-10-17.43.39.jpeg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T02:42:06+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Fromages, terroir et libre‑échange : l’Argentine prise entre l’Europe et les États‑Unis",
+      "url": "https://www.revueconflits.com/fromages-terroir-et-libre-echange-largentine-prise-entre-leurope-et-les-etats-unis/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Amérique",
+        "Amérique latine",
+        "Argentine"
+      ],
+      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2023/03/argentinian-flag-3544708_1920.jpg",
+        "kind": "article",
+        "alt": "Fromages, terroir et libre‑échange : l’Argentine prise entre l’Europe et les États‑Unis",
+        "credit": "Drapeau de l'Argentine. Pixabay",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/fromages-terroir-et-libre-echange-largentine-prise-entre-leurope-et-les-etats-unis/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/fromages-terroir-et-libre-echange-largentine-prise-entre-leurope-et-les-etats-unis/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-11",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2023/03/argentinian-flag-3544708_1920.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T00:01:00+00:00",
+      "source": "Ministère britannique de la Défense",
+      "sourceType": "Source officielle",
+      "title": "£3.85 billion deal to back 1,200 jobs and keep RAF Typhoons ready to fly, fight and defend the UK",
+      "url": "https://www.gov.uk/government/news/385-billion-deal-to-back-1200-jobs-and-keep-raf-typhoons-ready-to-fly-fight-and-defend-the-uk",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Ministère britannique de la Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "sourceExcerpt": {
+        "text": "The RAF's Typhoon fighter jet fleet will remain ready to fly, fight and defend the UK for the next decade…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00",
+      "image": {
+        "src": "https://assets.publishing.service.gov.uk/media/6b1ae07a32c9f5eec411edd1/s300_DefSec_Typhoon1.jpg",
+        "kind": "article",
+        "alt": "Image fournie avec cette publication par le ministère britannique de la Défense.",
+        "credit": "Ministry of Defence / Crown copyright",
+        "license": "OGL v3",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "sourceUrl": "https://www.gov.uk/government/news/385-billion-deal-to-back-1200-jobs-and-keep-raf-typhoons-ready-to-fly-fight-and-defend-the-uk",
+        "provider": "gov-uk",
+        "rightsUrl": "https://www.gov.uk/government/news/385-billion-deal-to-back-1200-jobs-and-keep-raf-typhoons-ready-to-fly-fight-and-defend-the-uk",
+        "evidence": "official-editorial-lead",
+        "checkedAt": "2026-12-11"
+      }
+    },
     {
       "date": "2026-12-10",
       "publishedAt": "2026-12-10T21:48:27+00:00",
@@ -886,7 +1299,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00"
+      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00"
     },
     {
       "date": "2026-12-08",
@@ -3952,7 +4365,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00"
+      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00"
     },
     {
       "date": "2026-12-02",
@@ -3965,7 +4378,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00"
+      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00"
     },
     {
       "date": "2026-12-01",
@@ -7431,7 +7844,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00"
+      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00"
     },
     {
       "date": "2026-11-23",
@@ -8799,7 +9212,7 @@
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00"
+      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00"
     },
     {
       "date": "2026-11-20",
@@ -23923,7 +24336,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00"
+      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00"
     },
     {
       "date": "2026-10-23",
@@ -23936,7 +24349,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00"
+      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00"
     },
     {
       "date": "2026-10-22",
@@ -24560,7 +24973,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00"
+      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00"
     },
     {
       "date": "2026-10-21",
@@ -31663,7 +32076,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00"
+      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00"
     },
     {
       "date": "2026-10-07",
@@ -31877,10 +32290,10 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00"
+      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00"
     }
   ],
-  "checkedAt": "2026-12-10T23:37:20.438257+00:00",
+  "checkedAt": "2026-12-11T23:58:32.494128+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -31899,7 +32312,7 @@
       {
         "source": "Ministère britannique de la Défense",
         "ok": true,
-        "recentItems": 3,
+        "recentItems": 5,
         "error": null
       },
       {
@@ -31929,7 +32342,7 @@
       {
         "source": "Blablachars",
         "ok": true,
-        "recentItems": 4,
+        "recentItems": 5,
         "error": null
       },
       {
@@ -31947,7 +32360,7 @@
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 6,
+        "recentItems": 3,
         "error": null
       },
       {
@@ -31957,8 +32370,8 @@
         "error": null
       }
     ],
-    "newItems": 14,
-    "articleImages": 773,
+    "newItems": 12,
+    "articleImages": 783,
     "duplicateHeadlinesSkipped": 0
   }
 }
