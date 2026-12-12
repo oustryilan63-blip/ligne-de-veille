@@ -3,6 +3,308 @@ window.LDV_NEWS = {
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
     {
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T20:52:55+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "USS Montana Operates Torpedo-Tube Launched TETRA ROV in Western Pacific",
+      "url": "https://www.navalnews.com/naval-news/2026/12/uss-montana-operates-tetra-rov-western-pacific/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "ROV",
+        "seabed warfare",
+        "US Navy",
+        "Virginia-class"
+      ],
+      "sourceExcerpt": {
+        "text": "The Virginia-class fast-attack submarine launched and recovered the real-time controlled TETRA remotely operated vehicle while submerged to expand undersea domain…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-12T22:47:25.732328+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/USS-Montana-Operates-Torpedo-Tube-Launched-TETRA-ROV-in-Western-Pacific-767x430.jpg",
+        "kind": "article",
+        "alt": "USS Montana Operates Torpedo-Tube Launched TETRA ROV in Western Pacific",
+        "credit": "PACIFIC OCEAN-The exterior of Virginia-class fast-attack submarine USS Montana (SSN 794) is shown from a TETRA remotely operated vehicle (ROV). Montana integrated and conducted operations with the TETRA ROV capability during the submarine's first deployment to the Western Pacific, which concluded Aug. 27, 2026. (U.S. Navy photo illustration by Commander, Submarine Force, U.S. Pacific Fleet Public Affairs) This image has been digitally altered to obscure sensitive information for operational security purposes.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/uss-montana-operates-tetra-rov-western-pacific/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/uss-montana-operates-tetra-rov-western-pacific/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-12",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/USS-Montana-Operates-Torpedo-Tube-Launched-TETRA-ROV-in-Western-Pacific.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T15:21:41+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Usines d’armement : l’Europe de l’Est dans le brasier",
+      "url": "https://www.revueconflits.com/usines-darmement-leurope-de-lest-dans-le-brasier/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Armes et armement",
+        "Guerre en Ukraine"
+      ],
+      "imageCheckedAt": "2026-12-12T22:47:25.732328+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/usines-armement-europe-est.png",
+        "kind": "article",
+        "alt": "Usines d’armement : l’Europe de l’Est dans le brasier",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/usines-darmement-leurope-de-lest-dans-le-brasier/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/usines-darmement-leurope-de-lest-dans-le-brasier/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-12",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/usines-armement-europe-est.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T14:51:14+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Avec la Flottille 41F, la Marine nationale disposera d’une première unité exclusivement dédiée aux drones aériens",
+      "url": "https://www.opex360.com/2026/12/12/avec-la-flottille-41f-la-marine-nationale-disposera-dune-premiere-unite-exclusivement-dediee-aux-drones-aeriens/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces navales",
+        "aéronautique navale",
+        "amiral Cluzel",
+        "composante drone",
+        "drones aériens",
+        "Flottille 41F",
+        "Hyères",
+        "Marine Nationale"
+      ],
+      "sourceExcerpt": {
+        "text": "Selon le dernier numéro de Cols Bleus, le magazine officiel de la Marine nationale, le Centre d’expérimentation pratiques et de…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-12T22:47:25.732328+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/s100-20201215.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Avec la Flottille 41F, la Marine nationale disposera d’une première unité exclusivement dédiée aux drones aériens ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/12/avec-la-flottille-41f-la-marine-nationale-disposera-dune-premiere-unite-exclusivement-dediee-aux-drones-aeriens/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/12/avec-la-flottille-41f-la-marine-nationale-disposera-dune-premiere-unite-exclusivement-dediee-aux-drones-aeriens/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-12",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/s100-20201215.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T14:09:12+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "La Chine affirme avoir rattrapé les États-Unis et la France sur son plus vieux point faible : un moteur d’avion de chasse maison, le…",
+      "url": "https://www.forum-militaire.fr/la-chine-affirme-avoir-rattrape-les-etats-unis-et-la-france-sur-son-plus-vieux-point-faible-un-moteur-davion-de-chasse-maison-le-tianshan-devoile-sans-aucun-chiffre/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Armées de l'air",
+        "avion"
+      ],
+      "sourceExcerpt": {
+        "text": "La Chine a présenté au salon de Zhuhai le Tianshan, un turboréacteur militaire de forte poussée qu’elle dit entièrement conçu…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T12:11:40+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Défense opérationnelle du territoire : La Gendarmerie nationale a besoin de 50 blindés Centaure supplémentaires",
+      "url": "https://www.opex360.com/2026/12/12/defense-operationnelle-du-territoire-la-gendarmerie-nationale-a-besoin-de-50-blindes-centaure-supplementaires/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Gendarmerie",
+        "blindé",
+        "CENTAURE",
+        "Défense opérationnelle du territoire",
+        "DOT",
+        "Gendarmerie nationale",
+        "général Bonneau",
+        "Soframe"
+      ],
+      "sourceExcerpt": {
+        "text": "Comme le rappelle régulièrement le général Hubert Bonneau, son directeur, la Gendarmerie nationale, force militaire, aura évidemment un rôle à…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-12T22:47:25.732328+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/centaure-20240403.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Défense opérationnelle du territoire : La Gendarmerie nationale a besoin de 50 blindés Centaure supplémentaires ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/12/defense-operationnelle-du-territoire-la-gendarmerie-nationale-a-besoin-de-50-blindes-centaure-supplementaires/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/12/defense-operationnelle-du-territoire-la-gendarmerie-nationale-a-besoin-de-50-blindes-centaure-supplementaires/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-12",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/centaure-20240403.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T09:35:21+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Abandonné par l’Allemagne, le Tigre européen entame une nouvelle carrière grâce à la France et à l’Espagne",
+      "url": "https://www.forum-militaire.fr/abandonne-par-lallemagne-au-profit-de-lapache-americain-le-tigre-europeen-entame-une-nouvelle-carriere-grace-a-la-france-et-a-lespagne/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées de l'air",
+        "France",
+        "hélicoptère"
+      ],
+      "sourceExcerpt": {
+        "text": "La France et l’Espagne font le pari de prolonger la carrière de l’appareil européen avec un programme de modernisation de…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T09:30:34+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Japan Completes Type 12 Anti-Ship Missile Firing Tests Near Iwo Jima",
+      "url": "https://www.navalnews.com/naval-news/2026/12/japan-completes-ship-launched-upgraded-type-12-tests/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Anti-ship missile",
+        "JMSDF",
+        "Type 12"
+      ],
+      "sourceExcerpt": {
+        "text": "Japan's Ministry of Defense completed six firing tests of the ship-launched upgraded Type 12 missile near Iwo Jima in October…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-12T22:47:25.732328+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/Japan-Completes-Type-12-Anti-Ship-Missile-Firing-Tests-Near-Iwo-Jima-767x615.png",
+        "kind": "article",
+        "alt": "Close-up of a ship-launched upgraded Type 12 anti-ship missile firing from a quad box launcher forward of the bridge aboard JS Asuka (ASE-6102).",
+        "credit": "Close-up view of the ship-launched upgraded Type 12 anti-ship missile exiting a quad box launcher forward of the bridge superstructure aboard JS Asuka (ASE-6102), showing the missile's faceted forward fuselage and solid-fuel booster in operation. (Japan MoD photo)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/japan-completes-ship-launched-upgraded-type-12-tests/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/japan-completes-ship-launched-upgraded-type-12-tests/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-12",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/Japan-Completes-Type-12-Anti-Ship-Missile-Firing-Tests-Near-Iwo-Jima.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T07:13:25+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Lancement de l’association France Australe. Entretien avec Éric Descheemaeker",
+      "url": "https://www.revueconflits.com/lancement-de-lassociation-france-australe-entretien-avec-eric-descheemaeker/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Géopolitique de la France",
+        "Outre-mer"
+      ],
+      "imageCheckedAt": "2026-12-12T22:47:25.732328+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/Capture-decran-2026-12-09-a-18.14.17.png",
+        "kind": "article",
+        "alt": "Lancement de l’association France Australe. Entretien avec Éric Descheemaeker",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/lancement-de-lassociation-france-australe-entretien-avec-eric-descheemaeker/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/lancement-de-lassociation-france-australe-entretien-avec-eric-descheemaeker/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-12",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/Capture-decran-2026-12-09-a-18.14.17.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T04:54:05+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "L’ordre institutionnel occidental à l’épreuve de la multipolarité",
+      "url": "https://www.revueconflits.com/lordre-institutionnel-occidental-a-lepreuve-de-la-multipolarite/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Asie"
+      ],
+      "imageCheckedAt": "2026-12-12T22:47:25.732328+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/SIPA_ap23077764_000001-scaled.jpg",
+        "kind": "article",
+        "alt": "L’ordre institutionnel occidental à l’épreuve de la multipolarité",
+        "credit": "Shenzhen in southern China's Guangdong Province, Thursday, Nov. 19, 2026. (AP Photo/Mark Schiefelbein)/XMAS432/26323324305469//2612010630",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/lordre-institutionnel-occidental-a-lepreuve-de-la-multipolarite/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/lordre-institutionnel-occidental-a-lepreuve-de-la-multipolarite/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-12",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/SIPA_ap23077764_000001-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
       "date": "2026-12-11",
       "publishedAt": "2026-12-11T18:43:00+00:00",
       "source": "Zone Militaire — Opex360",
@@ -593,7 +895,6 @@ window.LDV_NEWS = {
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
       "publisherCategories": [
         "Livres",
-        "Abonné",
         "Livre"
       ],
       "imageCheckedAt": "2026-12-10T23:37:24.979375+00:00",
@@ -833,6 +1134,32 @@ window.LDV_NEWS = {
         "assetUrl": "https://www.areion24.news/wp-content/uploads/2026/12/55155621057_a746cd60a9.jpg",
         "permissionConfirmedAt": "2026-10-11"
       }
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-09T23:00:00+00:00",
+      "source": "Sénat — Défense",
+      "sourceType": "Source officielle",
+      "title": "Résilience des infrastructures critiques et renforcement de la cybersécurité - Texte de la commission n° 267",
+      "url": "https://www.senat.fr/leg/pjl26-267.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "imageCheckedAt": "2026-12-12T22:47:25.732328+00:00"
+    },
+    {
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-09T23:00:00+00:00",
+      "source": "Sénat — Défense",
+      "sourceType": "Source officielle",
+      "title": "Résilience des infrastructures critiques et renforcement de la cybersécurité - Rapport n° 266",
+      "url": "https://www.senat.fr/rap/l26-266/l26-266.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "imageCheckedAt": "2026-12-12T22:47:25.732328+00:00"
     },
     {
       "date": "2026-12-09",
@@ -32293,7 +32620,7 @@ window.LDV_NEWS = {
       "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00"
     }
   ],
-  "checkedAt": "2026-12-11T23:58:32.494128+00:00",
+  "checkedAt": "2026-12-12T22:47:19.167716+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -32306,13 +32633,13 @@ window.LDV_NEWS = {
       {
         "source": "Sénat — Défense",
         "ok": true,
-        "recentItems": 1,
+        "recentItems": 3,
         "error": null
       },
       {
         "source": "Ministère britannique de la Défense",
         "ok": true,
-        "recentItems": 5,
+        "recentItems": 4,
         "error": null
       },
       {
@@ -32348,7 +32675,7 @@ window.LDV_NEWS = {
       {
         "source": "Forces Operations Blog",
         "ok": true,
-        "recentItems": 4,
+        "recentItems": 3,
         "error": null
       },
       {
@@ -32370,8 +32697,8 @@ window.LDV_NEWS = {
         "error": null
       }
     ],
-    "newItems": 12,
-    "articleImages": 783,
+    "newItems": 11,
+    "articleImages": 790,
     "duplicateHeadlinesSkipped": 0
   }
 };

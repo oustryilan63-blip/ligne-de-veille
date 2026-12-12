@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-11T23:58:32.494128+00:00",
+  "checkedAt": "2026-12-12T22:47:19.167716+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -53,9 +53,9 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-11T23:58:51.574817+00:00",
+        "checkedAt": "2026-12-12T22:47:28.357244+00:00",
         "updatedAt": "2026-12-11T23:58:51.574817+00:00",
-        "status": "updated",
+        "status": "unchanged",
         "paragraphs": [
           {
             "title": "Guerre en Ukraine : l’ONU tente de préserver les routes du blé en mer Noire",
@@ -108,9 +108,9 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-11T23:58:51.574817+00:00",
+        "checkedAt": "2026-12-12T22:47:28.357244+00:00",
         "updatedAt": "2026-12-11T23:58:51.574817+00:00",
-        "status": "updated",
+        "status": "unchanged",
         "paragraphs": [
           {
             "title": "Puces Nvidia retrouvées en Chine : Taïwan demande des comptes au géant américain",
@@ -155,10 +155,26 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-11T23:58:51.574817+00:00",
-        "updatedAt": "2026-12-11T23:58:51.574817+00:00",
+        "checkedAt": "2026-12-12T22:47:28.357244+00:00",
+        "updatedAt": "2026-12-12T22:47:28.357244+00:00",
         "status": "updated",
         "paragraphs": [
+          {
+            "title": "Nouvelles frappes des Houthis en Arabie saoudite, après une attaque meurtrière à Aden au Yémen",
+            "text": "Les Houthis du Yémen ont annoncé samedi plusieurs frappes en Arabie saoudite. Plus tôt, les autorités yéménites ont fait état de quatre morts dans une attaque des Houthis contre le quartier général des garde-côtes à Aden, dans le sud du pays, menée \"en représailles\" à l'interception d'une cargaison d'armes pour les combattants pro-iraniens.",
+            "truncated": false,
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/moyen-orient/20261212-nouvelles-frappes-des-houthis-en-arabie-saoudite-apr%C3%A8s-une-attaque-meurtri%C3%A8re-%C3%A0-aden-au-y%C3%A9men",
+            "publishedAt": "2026-12-12T21:45:39+00:00"
+          },
+          {
+            "title": "Détroit d’Ormuz : un nageur d'endurance alerte sur les ravages environnementaux de la guerre",
+            "text": "Nageur d’endurance et défenseur des océans, Lewis Pugh a parcouru le mois dernier 15 kilomètres à la nage dans le détroit d’Ormuz, en trois jours, pour attirer l’attention sur les conséquences environnementales du conflit qui sévit au Moyen-Orient. Au-delà des victimes humaines, il entend dénoncer les dommages durables infligés aux écosystèmes marins par les attaques contre les navires pétroliers et gaziers.",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159986",
+            "publishedAt": "2026-12-12T12:00:00+00:00"
+          },
           {
             "title": "Nouveau gouvernement israélien, manifestations du Hezbollah, examen du budget français",
             "text": "Au sommaire de l'émission cette semaine : le jour d'après pour Gadi Ensenkot, qui prend la tête du nouveau gouvernement israélien dans un contexte particulièrement tendu ; le bras de fer au Liban entre les partisans du Hezbollah et le gouvernement ; l'examen du budget de la sécurité sociale, qui cristallise les tensions politiques en France alors que Sébastien Lecornu mobilise à nouveau l'article 49-3.",
@@ -166,22 +182,6 @@
             "source": "France 24",
             "url": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261211-nouveau-gouvernement-isra%C3%A9lien-manifestations-du-hezbollah-examen-du-budget-fran%C3%A7ais",
             "publishedAt": "2026-12-11T19:24:48+00:00"
-          },
-          {
-            "title": "Après 19 ans cumulés de règne en Israël, Benjamin Netanyahu quitte le pouvoir",
-            "text": "À 77 ans, Benjamin Netanyahu quitte le poste de Premier ministre d'Israël après 19 ans cumulés au pouvoir et cède la place à Gadi Eisenkot. Son règne restera marqué par l'attaque du 7-Octobre et la guerre à Gaza, tandis qu'il reste visé par des poursuites pour corruption et un mandat d'arrêt de la CPI.",
-            "truncated": false,
-            "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261210-israel-apres-19-ans-cumules-regne-benjamin-netanyahu-contraint-au-retrait-gadi-eisenkot",
-            "publishedAt": "2026-12-10T22:30:03+00:00"
-          },
-          {
-            "title": "Nucléaire iranien : le Conseil de sécurité toujours enlisé dans la querelle des sanctions",
-            "text": "Plus d’un an après le rétablissement des sanctions internationales contre l’Iran, dont Moscou et Pékin contestent la légalité, le Conseil de sécurité de l’ONU peine à en assurer l’application. Dans le même temps, les inspecteurs internationaux restent privés d’accès aux installations nucléaires iraniennes les plus sensibles, sans pouvoir établir ce qu’il est advenu des stocks d’uranium hautement enrichi.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159966",
-            "publishedAt": "2026-12-07T12:00:00+00:00"
           }
         ],
         "sources": [
