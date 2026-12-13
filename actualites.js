@@ -1,7 +1,270 @@
 window.LDV_NEWS = {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T13:56:53+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Le rival du Rafale coûte toujours plus cher à garder en vol : le Royaume-Uni signe 4,6 milliards d’euros pour entretenir ses Typhoon dix…",
+      "url": "https://www.forum-militaire.fr/le-rival-du-rafale-coute-toujours-plus-cher-a-garder-en-vol-le-royaume-uni-signe-46-milliards-deuros-pour-entretenir-ses-typhoon-dix-ans-presque-le-double-davant/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Armées de l'air",
+        "avion",
+        "contrat"
+      ],
+      "sourceExcerpt": {
+        "text": "Le Royaume-Uni vient de confier à BAE Systems dix années d’entretien de ses chasseurs Eurofighter Typhoon pour 3,85 milliards de…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T12:33:31+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "La Direction générale de l’armement développe une technologie «prometteuse» pour les drones d’interception",
+      "url": "https://www.opex360.com/2026/12/13/la-direction-generale-de-larmement-developpe-une-technologie-prometteuse-pour-les-drones-dinterception/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "DGA",
+        "ASB Aerospatiale Batteries",
+        "CeRDroT",
+        "DGA TT",
+        "Direction générale de l'armement",
+        "drone",
+        "pile thermique",
+        "POWER"
+      ],
+      "sourceExcerpt": {
+        "text": "Constituée de «cellules» comprenant chacune une anode, une cathode et un électrolyte solide, associées à des pastilles chauffantes, une pile…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/power-20261213.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « La Direction générale de l’armement développe une technologie «prometteuse» pour les drones d’interception ».",
+        "credit": "Direction générale de l’armement",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/13/la-direction-generale-de-larmement-developpe-une-technologie-prometteuse-pour-les-drones-dinterception/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/13/la-direction-generale-de-larmement-developpe-une-technologie-prometteuse-pour-les-drones-dinterception/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-13",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/power-20261213.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T11:40:59+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "La Marine nationale veut louer un navire d’essais et de mesures acoustiques avec une option d’achat",
+      "url": "https://www.opex360.com/2026/12/13/la-marine-nationale-veut-louer-un-navire-dessais-et-de-mesures-acoustiques-avec-une-option-dachat/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces navales",
+        "combat naval",
+        "demande d'information",
+        "discrétion acoustique",
+        "Marine Nationale",
+        "navire d'essais et de mesures acoustiques",
+        "Service de soutien de la Flotte",
+        "SSF"
+      ],
+      "sourceExcerpt": {
+        "text": "Dans le combat naval, la furtivité d’un navire, qu’il s’agisse d’un bâtiment de surface ou d’un sous-marin, est essentielle. Les…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/bruit-fremm-20261213.jpeg",
+        "kind": "article",
+        "alt": "Image principale de l’article « La Marine nationale veut louer un navire d’essais et de mesures acoustiques avec une option d’achat ».",
+        "credit": "Image conçue par IA",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/13/la-marine-nationale-veut-louer-un-navire-dessais-et-de-mesures-acoustiques-avec-une-option-dachat/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/13/la-marine-nationale-veut-louer-un-navire-dessais-et-de-mesures-acoustiques-avec-une-option-dachat/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-13",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/bruit-fremm-20261213.jpeg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T10:46:47+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Arms: the United States crushes the world market",
+      "url": "https://www.revueconflits.com/arms-the-united-states-crushes-the-world-market/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Conflits in English",
+        "Abonné"
+      ],
+      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/11/AFP__20260421__A8HZ3KE__v1__PNGRetina__LesPrincipauxFabricantsDArmesDansLeMonde.png",
+        "kind": "article",
+        "alt": "Arms: the United States crushes the world market",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/arms-the-united-states-crushes-the-world-market/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/arms-the-united-states-crushes-the-world-market/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-13",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/11/AFP__20260421__A8HZ3KE__v1__PNGRetina__LesPrincipauxFabricantsDArmesDansLeMonde.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T10:44:14+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Arms factories: Eastern Europe ablaze",
+      "url": "https://www.revueconflits.com/arms-factories-eastern-europe-ablaze/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Conflits in English",
+        "Abonné"
+      ],
+      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/SIPA_ap23080188_000039-scaled.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Arms factories: Eastern Europe ablaze ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/arms-factories-eastern-europe-ablaze/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/arms-factories-eastern-europe-ablaze/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-13",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/SIPA_ap23080188_000039-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T10:34:48+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "« Money controls the world » — David Baverez",
+      "url": "https://www.revueconflits.com/money-controls-the-world-david-baverez/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Conflits in English"
+      ],
+      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/Sans-titre.png",
+        "kind": "article",
+        "alt": "« Money controls the world » — David Baverez",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/money-controls-the-world-david-baverez/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/money-controls-the-world-david-baverez/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-13",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/Sans-titre.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T09:52:15+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "La France accélère dans la course mondiale à l’ordinateur quantique et triple les financements de ses trois champions technologiques pour…",
+      "url": "https://www.forum-militaire.fr/la-france-accelere-dans-la-course-mondiale-a-lordinateur-quantique-et-triple-les-financements-de-ses-trois-champions-technologiques/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "France",
+        "informatique"
+      ],
+      "sourceExcerpt": {
+        "text": "La France vient de sélectionner les trois entreprises qui poursuivront la compétition pour développer ses futurs ordinateurs quantiques dans le…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T08:55:43+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Norway Advances Procurement of New Standardized Vessels",
+      "url": "https://www.navalnews.com/naval-news/2026/12/norway-advances-procurement-of-new-standardized-vessels/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Norwegian Coast Guard",
+        "Royal Norwegian Navy",
+        "Standardized Vessels"
+      ],
+      "sourceExcerpt": {
+        "text": "The deadline for applying for prequalification for the competition to build new ocean-going standardized vessels for the Norwegian Armed Forces…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/norway-standardized-naval-coast-guard-vessel-procurement-768x432.jpg",
+        "kind": "article",
+        "alt": "Norwegian Armed Forces personnel aboard a naval vessel during Norway's naval modernization programme.",
+        "credit": ": Norwegian Armed Forces",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/norway-advances-procurement-of-new-standardized-vessels/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/norway-advances-procurement-of-new-standardized-vessels/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-13",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/norway-standardized-naval-coast-guard-vessel-procurement-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-12-12",
       "publishedAt": "2026-12-12T20:52:55+00:00",
@@ -54,7 +317,9 @@ window.LDV_NEWS = {
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
       "publisherCategories": [
         "Armes et armement",
-        "Guerre en Ukraine"
+        "Guerre en Ukraine",
+        "Abonné",
+        "Armement"
       ],
       "imageCheckedAt": "2026-12-12T22:47:25.732328+00:00",
       "image": {
@@ -979,6 +1244,44 @@ window.LDV_NEWS = {
     },
     {
       "date": "2026-12-10",
+      "publishedAt": "2026-12-10T14:32:52+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Europe’s MMPC Patrol Corvette Enters Stage 2 Development",
+      "url": "https://www.navalnews.com/naval-news/2026/12/mmpc-patrol-corvette-stage-2-development/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Corvette",
+        "EPC",
+        "MMPC"
+      ],
+      "sourceExcerpt": {
+        "text": "OCCAR signs Stage 2 contracts with Navantia, Fincantieri, Naval Group, and Hydrus to advance detailed design for Europe’s MMPC patrol…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/MMPC-768x432.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Europe’s MMPC Patrol Corvette Enters Stage 2 Development ».",
+        "credit": "Artist’s impression of four Modular and Multirole Patrol Corvette (MMPC) / European Patrol Corvette (EPC) variants sailing in formation, illustrating a common hull design fitted with distinct national sensor and mast configurations. MMPC illustration supplied by OCCAR.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/mmpc-patrol-corvette-stage-2-development/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/mmpc-patrol-corvette-stage-2-development/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-13",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/MMPC.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-10",
       "publishedAt": "2026-12-10T14:15:00+00:00",
       "source": "Ministère britannique de la Défense",
       "sourceType": "Source officielle",
@@ -1626,7 +1929,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00"
+      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00"
     },
     {
       "date": "2026-12-08",
@@ -4692,7 +4995,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00"
+      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00"
     },
     {
       "date": "2026-12-02",
@@ -4705,7 +5008,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00"
+      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00"
     },
     {
       "date": "2026-12-01",
@@ -8171,7 +8474,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00"
+      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00"
     },
     {
       "date": "2026-11-23",
@@ -9539,7 +9842,7 @@ window.LDV_NEWS = {
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00"
+      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00"
     },
     {
       "date": "2026-11-20",
@@ -24663,7 +24966,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00"
+      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00"
     },
     {
       "date": "2026-10-23",
@@ -24676,7 +24979,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00"
+      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00"
     },
     {
       "date": "2026-10-22",
@@ -25300,7 +25603,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00"
+      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00"
     },
     {
       "date": "2026-10-21",
@@ -32403,7 +32706,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00"
+      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00"
     },
     {
       "date": "2026-10-07",
@@ -32617,10 +32920,10 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-11T23:58:37.663483+00:00"
+      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00"
     }
   ],
-  "checkedAt": "2026-12-12T22:47:19.167716+00:00",
+  "checkedAt": "2026-12-13T22:22:02.657608+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -32697,8 +33000,8 @@ window.LDV_NEWS = {
         "error": null
       }
     ],
-    "newItems": 11,
-    "articleImages": 790,
+    "newItems": 9,
+    "articleImages": 797,
     "duplicateHeadlinesSkipped": 0
   }
 };
