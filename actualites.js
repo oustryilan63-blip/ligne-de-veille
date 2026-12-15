@@ -1,7 +1,452 @@
 window.LDV_NEWS = {
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-15",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T02:09:38+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Podcast – Nigeria : l’enfer des attaques",
+      "url": "https://www.revueconflits.com/nigeria-attaques/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Podcasts",
+        "Podcasts Afrique",
+        "Nigéria"
+      ],
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2022/01/04-Carte-Nigeria2.png",
+        "kind": "article",
+        "alt": "Podcast – Nigeria : l’enfer des attaques",
+        "credit": "Les mafias nigérianes investissent l’Europe. (c) Conflits",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/nigeria-attaques/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/nigeria-attaques/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-15",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2022/01/04-Carte-Nigeria2.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T18:24:32+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Saab a livré aux forces suédoises un premier exemplaire de la nouvelle vedette rapide CB90 CX",
+      "url": "https://www.opex360.com/2026/12/14/saab-a-livre-aux-forces-suedoises-un-premier-exemplaire-de-la-nouvelle-vedette-rapide-cb90-cx/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Forces navales",
+        "Industrie",
+        "bataillon amphibie",
+        "CB90 CX",
+        "FMV",
+        "Fusiliers Marins",
+        "industrie",
+        "Saab CB90",
+        "Suède",
+        "vedette rapide"
+      ],
+      "sourceExcerpt": {
+        "text": "Selon des documents budgétaires récemment publiés par le gouvernement suédois, la France devrait acquérir jusqu’à vingt vedettes rapides CV90 dans…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/cb90cx-20261214.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Saab a livré aux forces suédoises un premier exemplaire de la nouvelle vedette rapide CB90 CX ».",
+        "credit": "FMV",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/14/saab-a-livre-aux-forces-suedoises-un-premier-exemplaire-de-la-nouvelle-vedette-rapide-cb90-cx/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/14/saab-a-livre-aux-forces-suedoises-un-premier-exemplaire-de-la-nouvelle-vedette-rapide-cb90-cx/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-15",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/cb90cx-20261214.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T17:42:11+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le ministère des Armées met huit industriels en concurrence pour développer un drone intercepteur",
+      "url": "https://www.opex360.com/2026/12/14/le-ministere-des-armees-met-huit-industriels-en-concurrence-pour-developper-un-drone-intercepteur/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "DGA",
+        "Direction générale de l'armement",
+        "drone intercepteur",
+        "ELISA",
+        "Epervier",
+        "lutte antidrone",
+        "partenariat d'innovation"
+      ],
+      "sourceExcerpt": {
+        "text": "Deux menaces se sont généralisées lors de la guerre en Ukraine : les drones FPV [FPV, à pilotage immersif], désormais…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/asterodyne-20261214.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le ministère des Armées met huit industriels en concurrence pour développer un drone intercepteur ».",
+        "credit": "AST78 – ASTERODYN",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/14/le-ministere-des-armees-met-huit-industriels-en-concurrence-pour-developper-un-drone-intercepteur/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/14/le-ministere-des-armees-met-huit-industriels-en-concurrence-pour-developper-un-drone-intercepteur/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-15",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/asterodyne-20261214.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T16:11:59+00:00",
+      "source": "Ministère britannique de la Défense",
+      "sourceType": "Source officielle",
+      "title": "New powers to detect, deter and defeat hostile drones",
+      "url": "https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Ministère britannique de la Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "sourceExcerpt": {
+        "text": "New powers to tackle hostile drones, strengthen security at defence sites, and improve support for Service personnel and their families",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00",
+      "image": {
+        "src": "https://assets.publishing.service.gov.uk/media/63495d468fa8f5346732690e/s300_ministry-of-defence-building.jpg",
+        "kind": "article",
+        "alt": "Image fournie avec cette publication par le ministère britannique de la Défense.",
+        "credit": "Ministry of Defence / Crown copyright",
+        "license": "OGL v3",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "sourceUrl": "https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones",
+        "provider": "gov-uk",
+        "rightsUrl": "https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones",
+        "evidence": "official-editorial-lead",
+        "checkedAt": "2026-12-15"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T16:11:13+00:00",
+      "source": "Ministère britannique de la Défense",
+      "sourceType": "Source officielle",
+      "title": "‘Made in Derby’ nuclear reactors get £600 million boost",
+      "url": "https://www.gov.uk/government/news/made-in-derby-nuclear-reactors-get-600-million-boost--2",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Ministère britannique de la Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "sourceExcerpt": {
+        "text": "MOD awards a £600 million contract to design new nuclear submarine reactor plans in Derby, creating over 1,000 new jobs…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00",
+      "image": {
+        "src": "https://assets.publishing.service.gov.uk/media/63495d468fa8f5346732690e/s300_ministry-of-defence-building.jpg",
+        "kind": "article",
+        "alt": "Image fournie avec cette publication par le ministère britannique de la Défense.",
+        "credit": "Ministry of Defence / Crown copyright",
+        "license": "OGL v3",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "sourceUrl": "https://www.gov.uk/government/news/made-in-derby-nuclear-reactors-get-600-million-boost--2",
+        "provider": "gov-uk",
+        "rightsUrl": "https://www.gov.uk/government/news/made-in-derby-nuclear-reactors-get-600-million-boost--2",
+        "evidence": "official-editorial-lead",
+        "checkedAt": "2026-12-15"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T14:12:47+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "La France promet sa première unité de robots de combat pour 2027, en Ukraine un robot ravitailleur a déjà roulé seul sur plus de 18…",
+      "url": "https://www.forum-militaire.fr/la-france-promet-sa-premiere-unite-de-robots-de-combat-pour-2027-en-ukraine-un-robot-ravitailleur-a-deja-roule-seul-sur-plus-de-18-kilometres-pres-du-front/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Armées de terre",
+        "France",
+        "high-tech"
+      ],
+      "sourceExcerpt": {
+        "text": "L’armée de Terre française prépare avec le projet Pendragon une unité robotique de combat attendue en 2027, au moment où…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T13:36:01+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Podcast – Formation sur le Moyen-Orient",
+      "url": "https://www.revueconflits.com/podcast-formation-sur-le-moyen-orient/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Podcasts",
+        "Podcasts Moyen-Orient"
+      ],
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/bandeau_formation-moyen-orient-scaled.png",
+        "kind": "article",
+        "alt": "Podcast – Formation sur le Moyen-Orient",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/podcast-formation-sur-le-moyen-orient/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/podcast-formation-sur-le-moyen-orient/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-15",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/bandeau_formation-moyen-orient-scaled.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T13:20:40+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Saab delivers first Combat Boat 90 CX to Sweden",
+      "url": "https://www.navalnews.com/naval-news/2026/12/saab-delivers-first-combat-boat-90-cx-to-sweden/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "CB90",
+        "Saab",
+        "Swedish Marines"
+      ],
+      "sourceExcerpt": {
+        "text": "Saab has delivered the first CB90 CX combat boat to Sweden’s FMV, initiating deliveries of 36 Combat Boat 90 HM…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/Saab-delivers-first-Combat-Boat-90-CX-to-Sweden-768x432.jpg",
+        "kind": "article",
+        "alt": "First Saab CB90 CX combat boat hull 966 designated Combat Boat 90 HM underway for Swedish FMV",
+        "credit": "The first Combat Boat 90 Capability X (CB90 CX)—designated Combat Boat 90 HM (Stridsbåt 90 HM) in Swedish service and bearing hull number 966—underway at high speed in its unarmed baseline configuration. Handed over by Saab to the Swedish Defence Materiel Administration (FMV) on 11 December 2026, the vessel is beginning sea trials and verification testing at Berga Naval Base. (FMV photo)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/saab-delivers-first-combat-boat-90-cx-to-sweden/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/saab-delivers-first-combat-boat-90-cx-to-sweden/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-15",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/Saab-delivers-first-Combat-Boat-90-CX-to-Sweden-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T10:13:03+00:00",
+      "source": "Forces Operations Blog",
+      "sourceType": "Presse spécialisée",
+      "title": "Le Tigre fait peau neuve",
+      "url": "https://forcesoperations.com/le-tigre-fait-peau-neuve/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forces Operations Blog. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualités",
+        "Airbus Helicopters",
+        "ALAT",
+        "Espagne",
+        "FAMET",
+        "Tigre"
+      ],
+      "sourceExcerpt": {
+        "text": "Le premier prototype de Tigre rénové a pris les airs vendredi dernier à Marignane, depuis le tarmac d'Airbus Helicopters. De…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00",
+      "image": {
+        "src": "https://forcesoperations.com/wp-content/uploads/2026/12/Le-Tigre-fait-peau-neuve_001-394x218.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le Tigre fait peau neuve ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://forcesoperations.com/le-tigre-fait-peau-neuve/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://forcesoperations.com/le-tigre-fait-peau-neuve/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-15",
+        "assetUrl": "https://forcesoperations.com/wp-content/uploads/2026/12/Le-Tigre-fait-peau-neuve_001-394x218.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T09:31:35+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "SCHOTTEL SPJ-S: Compact auxiliary thruster for precise manoeuvring in underwater operations",
+      "url": "https://www.navalnews.com/naval-news/2026/12/schottel-spj-s-submersible-auxiliary-thruster/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Propulsion System",
+        "Submarine",
+        "XLUUV"
+      ],
+      "sourceExcerpt": {
+        "text": "With the SCHOTTEL PumpJet Submersible SPJ-S, SCHOTTEL expands its portfolio with a submersible auxiliary thruster designed for manned and unmanned…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/SCHOTTEL_SPJ-S_1-768x432.jpg",
+        "kind": "article",
+        "alt": "Submarine hull wireframe showing flush-mounted SCHOTTEL SPJ-S auxiliary thrusters",
+        "credit": "The SPJ-S can be integrated into a wide range of platforms, from Extra Large Unmanned Underwater Vehicles (XLUUVs) to submarines. SCHOTTEL image.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/schottel-spj-s-submersible-auxiliary-thruster/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/schottel-spj-s-submersible-auxiliary-thruster/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-15",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/SCHOTTEL_SPJ-S_1-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T06:32:18+00:00",
+      "source": "Areion — Géopolitique",
+      "sourceType": "Presse spécialisée",
+      "title": "Militarisation des iles du Nord de l’océan Indien : perspectives indiennes",
+      "url": "https://www.areion24.news/2026/12/14/militarisation-des-iles-du-nord-de-locean-indien-perspectives-indiennes/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Areion — Géopolitique. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Magazine Diplomatie"
+      ],
+      "themes": [
+        "Géopolitique"
+      ],
+      "sourceExcerpt": {
+        "text": "Les iles du Nord de l’océan Indien, telles que les Maldives, le Sri Lanka, les iles Andaman et Nicobar, deviennent…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00",
+      "image": {
+        "src": "https://www.areion24.news/wp-content/uploads/2026/12/AndamanNicobargouvernor.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Militarisation des iles du Nord de l’océan Indien : perspectives indiennes ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.areion24.news/2026/12/14/militarisation-des-iles-du-nord-de-locean-indien-perspectives-indiennes/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.areion24.news/2026/12/14/militarisation-des-iles-du-nord-de-locean-indien-perspectives-indiennes/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-15",
+        "assetUrl": "https://www.areion24.news/wp-content/uploads/2026/12/AndamanNicobargouvernor.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T06:02:18+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Cette future corvette européenne de 110 mètres et 3 000 tonnes pourrait remplacer les six frégates de surveillance françaises de la classe…",
+      "url": "https://www.forum-militaire.fr/sept-ans-apres-son-lancement-le-projet-de-corvette-europeenne-porte-notamment-par-naval-group-fincantieri-et-navantia-vient-de-franchir-une-nouvelle-etape-vers-sa-concretisation/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Marines militaires",
+        "France",
+        "navire"
+      ],
+      "sourceExcerpt": {
+        "text": "Sept ans après son lancement, le projet de corvette européenne porté notamment par Naval Group, Fincantieri et Navantia vient de…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T03:29:16+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Taïwan, un poisson rouge en mer de Chine ?",
+      "url": "https://www.revueconflits.com/taiwan-un-poisson-rouge-en-mer-de-chine/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Asie",
+        "Abonné",
+        "Taïwan"
+      ],
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/Taiwan.png",
+        "kind": "article",
+        "alt": "Taïwan, un poisson rouge en mer de Chine ?",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/taiwan-un-poisson-rouge-en-mer-de-chine/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/taiwan-un-poisson-rouge-en-mer-de-chine/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-15",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/Taiwan.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-12-13",
       "publishedAt": "2026-12-13T13:56:53+00:00",
@@ -1449,7 +1894,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-12T22:47:25.732328+00:00"
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
     },
     {
       "date": "2026-12-10",
@@ -1462,7 +1907,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-12T22:47:25.732328+00:00"
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
     },
     {
       "date": "2026-12-09",
@@ -1929,7 +2374,20 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00"
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
+    },
+    {
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-08T23:00:00+00:00",
+      "source": "Sénat — Défense",
+      "sourceType": "Source officielle",
+      "title": "Accord France - Fidji - Rapport n° 255",
+      "url": "https://www.senat.fr/rap/l26-255/l26-255.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
     },
     {
       "date": "2026-12-08",
@@ -4995,7 +5453,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00"
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
     },
     {
       "date": "2026-12-02",
@@ -5008,7 +5466,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00"
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
     },
     {
       "date": "2026-12-01",
@@ -8474,7 +8932,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00"
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
     },
     {
       "date": "2026-11-23",
@@ -9842,7 +10300,7 @@ window.LDV_NEWS = {
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00"
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
     },
     {
       "date": "2026-11-20",
@@ -24966,7 +25424,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00"
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
     },
     {
       "date": "2026-10-23",
@@ -24979,7 +25437,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00"
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
     },
     {
       "date": "2026-10-22",
@@ -25603,7 +26061,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00"
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
     },
     {
       "date": "2026-10-21",
@@ -32706,7 +33164,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00"
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
     },
     {
       "date": "2026-10-07",
@@ -32920,10 +33378,10 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-13T22:22:07.201852+00:00"
+      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
     }
   ],
-  "checkedAt": "2026-12-13T22:22:02.657608+00:00",
+  "checkedAt": "2026-12-15T02:54:11.712963+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -32936,13 +33394,13 @@ window.LDV_NEWS = {
       {
         "source": "Sénat — Défense",
         "ok": true,
-        "recentItems": 3,
+        "recentItems": 4,
         "error": null
       },
       {
         "source": "Ministère britannique de la Défense",
         "ok": true,
-        "recentItems": 4,
+        "recentItems": 5,
         "error": null
       },
       {
@@ -32954,13 +33412,13 @@ window.LDV_NEWS = {
       {
         "source": "OpexNews",
         "ok": true,
-        "recentItems": 1,
+        "recentItems": 0,
         "error": null
       },
       {
         "source": "Forum Militaire",
         "ok": true,
-        "recentItems": 15,
+        "recentItems": 14,
         "error": null
       },
       {
@@ -32972,13 +33430,13 @@ window.LDV_NEWS = {
       {
         "source": "Blablachars",
         "ok": true,
-        "recentItems": 5,
+        "recentItems": 3,
         "error": null
       },
       {
         "source": "Forces Operations Blog",
         "ok": true,
-        "recentItems": 3,
+        "recentItems": 4,
         "error": null
       },
       {
@@ -32990,7 +33448,7 @@ window.LDV_NEWS = {
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 3,
+        "recentItems": 10,
         "error": null
       },
       {
@@ -33000,8 +33458,8 @@ window.LDV_NEWS = {
         "error": null
       }
     ],
-    "newItems": 9,
-    "articleImages": 797,
+    "newItems": 14,
+    "articleImages": 808,
     "duplicateHeadlinesSkipped": 0
   }
 };

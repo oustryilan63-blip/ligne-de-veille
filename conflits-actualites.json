@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-13T22:22:02.657608+00:00",
+  "checkedAt": "2026-12-15T02:54:11.712963+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -16,8 +16,16 @@
   },
   "topics": {
     "ukraine-guerre-enjeux": {
-      "changedAt": "2026-12-13T22:22:02.657608+00:00",
+      "changedAt": "2026-12-15T02:54:11.712963+00:00",
       "items": [
+        {
+          "title": "La France promet sa première unité de robots de combat pour 2027, en Ukraine un robot ravitailleur a déjà roulé seul sur plus de 18…",
+          "url": "https://www.forum-militaire.fr/la-france-promet-sa-premiere-unite-de-robots-de-combat-pour-2027-en-ukraine-un-robot-ravitailleur-a-deja-roule-seul-sur-plus-de-18-kilometres-pres-du-front/",
+          "source": "Forum Militaire",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-12-14T14:12:47+00:00",
+          "language": "fr"
+        },
         {
           "title": "Ukraine's air force gets stronger with specialist UK training as Defence Secretary welcomes President Zelenskyy to RAF Brize Norton",
           "url": "https://www.gov.uk/government/news/ukraines-air-force-gets-stronger-with-specialist-uk-training-as-defence-secretary-welcomes-president-zelenskyy-to-raf-brize-norton",
@@ -45,10 +53,18 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-13T22:22:16.323233+00:00",
-        "updatedAt": "2026-12-11T23:58:51.574817+00:00",
-        "status": "retained",
+        "checkedAt": "2026-12-15T02:54:30.358023+00:00",
+        "updatedAt": "2026-12-15T02:54:30.358023+00:00",
+        "status": "updated",
         "paragraphs": [
+          {
+            "title": "En Ukraine, la guerre s’intensifie malgré l'annonce d’une trêve de Noël",
+            "text": "Nicole, 12 ans, avait hâte de pouvoir se rendre en famille au pied du sapin de Noël de Zaporijjia, sa ville natale dans le sud-est de l’Ukraine. Quelques jours à peine après sa rencontre avec une équipe de l’Unicef, les résidents assemblés autour de l’arbre ont été pris pour cible par une attaque de drone. Plusieurs personnes, dont une mère et ses deux enfants en bas âge, ont été blessés durant l'attaque.",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160007",
+            "publishedAt": "2026-12-14T12:00:00+00:00"
+          },
           {
             "title": "Guerre en Ukraine : l’ONU tente de préserver les routes du blé en mer Noire",
             "text": "Face à la multiplication des attaques contre les navires et infrastructures portuaires en mer Noire, l'ONU explore la possibilité d’instaurer un mécanisme de sécurisation des échanges commerciaux des belligérants. Après avoir consulté les autorités ukrainiennes, l’organisation espère engager des discussions similaires avec Moscou. Les deux pays en guerre assurent à eux seuls près d’un tiers des exportations mondiales de blé.",
@@ -56,20 +72,12 @@
             "source": "ONU Info",
             "url": "https://news.un.org/feed/view/fr/story/2026/12/1159994",
             "publishedAt": "2026-12-10T12:00:00+00:00"
-          },
-          {
-            "title": "En Ukraine, les pertes civiles au plus haut depuis les premiers mois de l’invasion russe",
-            "text": "Le nombre de civils tués ou blessés dans les territoires contrôlés par Kiev a bondi de 76 % en un an, selon un nouveau rapport des Nations Unies publié mercredi. La multiplication des attaques de drones et des bombardements, conjuguée à l’intensification des frappes contre les infrastructures énergétiques, fait craindre un hiver particulièrement éprouvant pour la population.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159987",
-            "publishedAt": "2026-12-09T12:00:00+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",
@@ -79,8 +87,16 @@
       }
     },
     "taiwan-detroit-tensions": {
-      "changedAt": "2026-12-10T23:37:20.438257+00:00",
+      "changedAt": "2026-12-15T02:54:11.712963+00:00",
       "items": [
+        {
+          "title": "Taïwan, un poisson rouge en mer de Chine ?",
+          "url": "https://www.revueconflits.com/taiwan-un-poisson-rouge-en-mer-de-chine/",
+          "source": "Revue Conflits",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-12-14T03:29:16+00:00",
+          "language": "fr"
+        },
         {
           "title": "Taiwan Receives First Two MQ-9B SeaGuardian UAVs",
           "url": "https://www.navalnews.com/naval-news/2026/12/taiwan-receives-first-two-mq-9b-seaguardian-uavs/",
@@ -100,9 +116,9 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-13T22:22:16.323233+00:00",
-        "updatedAt": "2026-12-11T23:58:51.574817+00:00",
-        "status": "unchanged",
+        "checkedAt": "2026-12-15T02:54:30.358023+00:00",
+        "updatedAt": "2026-12-15T02:54:30.358023+00:00",
+        "status": "updated",
         "paragraphs": [
           {
             "title": "Puces Nvidia retrouvées en Chine : Taïwan demande des comptes au géant américain",
@@ -111,14 +127,6 @@
             "source": "RFI",
             "url": "https://www.rfi.fr/fr/asie-pacifique/20261211-puces-nvidia-retrouv%C3%A9es-en-chine-ta%C3%AFwan-demande-des-comptes-au-g%C3%A9ant-am%C3%A9ricain",
             "publishedAt": "2026-12-11T23:28:48+00:00"
-          },
-          {
-            "title": "La Chine juge la «réunification» irréversible après les élections locales à Taïwan",
-            "text": "C'est un message que la Chine s'est empressée de délivrer. Deux jours seulement après les élections locales à Taïwan, des garde-côtes chinois ont effectué une nouvelle patrouille ce 30 novembre au large des côtes est de l'île. Le DPP – le parti au pouvoir à Taïwan – a gagné du terrain samedi dernier, doublant le nombre de villes qu'il contrôle.",
-            "truncated": false,
-            "source": "RFI",
-            "url": "https://www.rfi.fr/fr/asie-pacifique/20261130-la-chine-juge-la-r%C3%A9unification-irr%C3%A9versible-apr%C3%A8s-les-%C3%A9lections-locales-%C3%A0-ta%C3%AFwan",
-            "publishedAt": "2026-11-30T18:23:40+00:00"
           }
         ],
         "sources": [
@@ -147,31 +155,39 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-13T22:22:16.323233+00:00",
-        "updatedAt": "2026-12-13T22:22:16.323233+00:00",
+        "checkedAt": "2026-12-15T02:54:30.358023+00:00",
+        "updatedAt": "2026-12-15T02:54:30.358023+00:00",
         "status": "updated",
         "paragraphs": [
           {
-            "title": "Israël : le nouveau chef de la diplomatie veut redorer l'image du pays à l'étranger",
-            "text": "Yaïr Lapid, le nouveau ministre israélien des Affaires étrangères, a accusé dimanche le précédent gouvernement d'avoir provoqué \"la plus grave crise diplomatique de l'histoire d'Israël\". Il entend restaurer l'image d'Israël à l'étranger, notamment en renouant les relations diplomatiques avec l'Espagne et l'Irlande, et s'est entretenu avec son homologue jordanien, premier appel de ce type depuis le début de la guerre à Gaza.",
+            "title": "Israël : Eisenkot approuve une comission d'enquête indépendante sur le 7 Octobre",
+            "text": "Le nouveau gouvernement israélien a approuvé lundi 14 décembre à l'unanimité la création d'une commission d'enquête indépendante sur les défaillances sécuritaires ayant précédé le 7 Octobre, une promesse de campagne de Gadi Eisenkot répondant au vœu de nombreux Israéliens. Il accuse Benjamin Netanyahu de porter une responsabilité personnelle dans l'attaque sans précédent du Hamas. Les précisions de Stéphane Amar, correspondant France 24 à Jérusalem.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261213-isra%C3%ABl-nouveau-chef-diplomatie-veut-redorer-image-pays-%C3%A9tranger-yair-lapid-palestine",
-            "publishedAt": "2026-12-13T13:16:04+00:00"
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-isra%C3%ABl-eisenkot-approuve-une-comission-d-enqu%C3%AAte-ind%C3%A9pendante-sur-le-7-octobre",
+            "publishedAt": "2026-12-14T15:33:09+00:00"
           },
           {
-            "title": "Nouvelles frappes des Houthis en Arabie saoudite, après une attaque meurtrière à Aden au Yémen",
-            "text": "Les Houthis du Yémen ont annoncé samedi plusieurs frappes en Arabie saoudite. Plus tôt, les autorités yéménites ont fait état de quatremorts dans une attaque des Houthis contre le quartier général des garde-côtes à Aden, dans le sud du pays, menée \"en représailles\" à l'interception d'une cargaison d'armes pour les combattants pro-iraniens.",
+            "title": "Israël : le nouveau gouvernement approuve une commission d'enquête sur le 7 Octobre",
+            "text": "Le nouveau gouvernement israélien a approuvé lundi 14 décembre à l'unanimité la création d'une commission d'enquête indépendante sur les défaillances sécuritaires ayant permis l'attaque du Hamas le 7 octobre 2023, la journée la plus meurtrière de l'histoire du pays. Les précisions de Stéphane Amar, correspondant France 24 à Jérusalem.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261212-nouvelles-frappes-des-houthis-en-arabie-saoudite-apr%C3%A8s-une-attaque-meurtri%C3%A8re-%C3%A0-aden-au-y%C3%A9men",
-            "publishedAt": "2026-12-12T21:45:39+00:00"
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-isra%C3%ABl-le-nouveau-gouvernement-approuve-une-commission-d-enqu%C3%AAte-sur-le-7-octobre",
+            "publishedAt": "2026-12-14T10:32:54+00:00"
+          },
+          {
+            "title": "Détroit d’Ormuz : un nageur d'endurance alerte sur les ravages environnementaux de la guerre",
+            "text": "Nageur d’endurance et défenseur des océans, Lewis Pugh a parcouru le mois dernier 15 kilomètres à la nage dans le détroit d’Ormuz, en trois jours, pour attirer l’attention sur les conséquences environnementales du conflit qui sévit au Moyen-Orient. Au-delà des victimes humaines, il entend dénoncer les dommages durables infligés aux écosystèmes marins par les attaques contre les navires pétroliers et gaziers.",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159986",
+            "publishedAt": "2026-12-12T12:00:00+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",
