@@ -1,7 +1,334 @@
 window.LDV_NEWS = {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T21:56:00+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "South Korea Approves Additional Haeryong Land Attack Missiles for FFX Frigates",
+      "url": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-additional-haeryong-land-attack-missiles-for-ffx-frigates/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "cruise missile",
+        "DAPA",
+        "LIG Defense & Aerospace",
+        "ROK Navy"
+      ],
+      "sourceExcerpt": {
+        "text": "South Korea's DAPA approved additional mass production of Haeryong tactical land-attack missiles for ROK Navy FFX Batch-I through Batch-IV frigates.…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-16T02:41:17.422325+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/800-768x432.jpg",
+        "kind": "article",
+        "alt": "South Korea Approves Additional Haeryong Land Attack Missiles for FFX Frigates",
+        "credit": "Haeryong missile launched from the KVLS of the DDH-II Yi Sun-sin-class destroyer. ROK Navy picture",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-additional-haeryong-land-attack-missiles-for-ffx-frigates/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-additional-haeryong-land-attack-missiles-for-ffx-frigates/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-16",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/800.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T18:43:33+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le soutien logistique du drone européen «EuroMale» fait l’objet d’un consensus entre les pays clients, dont la France",
+      "url": "https://www.opex360.com/2026/12/15/le-soutien-logistique-du-drone-europeen-euromale-fait-lobjet-dun-consensus-entre-les-pays-clients-dont-la-france/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces aériennes",
+        "Industrie",
+        "Allemagne",
+        "drone MALE européen",
+        "Espagne",
+        "Eurodrone",
+        "France",
+        "Italie",
+        "logistique",
+        "Occar",
+        "soutien"
+      ],
+      "sourceExcerpt": {
+        "text": "Dévoilée en avril, la Loi de programmation militaire [LPM] 2024-30 actualisée a confirmé la décision de la France de se…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-16T02:41:17.422325+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/euromale-20261215.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le soutien logistique du drone européen «EuroMale» fait l’objet d’un consensus entre les pays clients, dont la France ».",
+        "credit": "Airbus Defence & Space",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/15/le-soutien-logistique-du-drone-europeen-euromale-fait-lobjet-dun-consensus-entre-les-pays-clients-dont-la-france/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/15/le-soutien-logistique-du-drone-europeen-euromale-fait-lobjet-dun-consensus-entre-les-pays-clients-dont-la-france/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-16",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/euromale-20261215.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T17:40:51+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Quatre pays européens commandent des missiles intercepteurs Patriot GEM-T via une agence de l’Otan",
+      "url": "https://www.opex360.com/2026/12/15/quatre-pays-europeens-commandent-des-missiles-intercepteurs-patriot-gem-t-via-une-agence-de-lotan/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Défense antimissile",
+        "Industrie",
+        "Otan",
+        "Allemagne",
+        "COMLOG",
+        "défense aérienne",
+        "Espagne",
+        "GEM-T",
+        "MBDA Deutschland",
+        "NSPA",
+        "Patriot",
+        "Pays-Bas"
+      ],
+      "sourceExcerpt": {
+        "text": "Fin 2022, MBDA Deutschland et le groupe américain RTX finalisèrent une «feuille de route» pour localiser la production des missiles…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-16T02:41:17.422325+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/gem-t-20261215.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Quatre pays européens commandent des missiles intercepteurs Patriot GEM-T via une agence de l’Otan ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/15/quatre-pays-europeens-commandent-des-missiles-intercepteurs-patriot-gem-t-via-une-agence-de-lotan/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/15/quatre-pays-europeens-commandent-des-missiles-intercepteurs-patriot-gem-t-via-une-agence-de-lotan/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-16",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/gem-t-20261215.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T17:25:52+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Rolls-Royce Invests £600 Million in Submarine Reactor Facilities",
+      "url": "https://www.navalnews.com/naval-news/2026/12/rolls-royce-submarine-reactor-production-aukus/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "AUKUS",
+        "Rolls-Royce",
+        "SSN-AUKUS"
+      ],
+      "sourceExcerpt": {
+        "text": "Rolls-Royce Submarines has signed a £600 million contract with the UK Ministry of Defence to continue its site expansion work…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-16T02:41:17.422325+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2023/03/SSN-AUKUS-768x432.jpg",
+        "kind": "article",
+        "alt": "Nuclear reactors from Rolls-Royce to power Australian submarines",
+        "credit": "A Rendering of SSN-AUKUS (BAE Systems)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/rolls-royce-submarine-reactor-production-aukus/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/rolls-royce-submarine-reactor-production-aukus/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-16",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2023/03/SSN-AUKUS-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T14:24:47+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Espagne dessine une frégate à 64 silos de missiles, la France vient à peine de passer les siennes de 16 à 32 : la F-110 antiaérienne…",
+      "url": "https://www.forum-militaire.fr/lespagne-dessine-une-fregate-a-64-silos-de-missiles-la-france-vient-a-peine-de-passer-les-siennes-de-16-a-32-la-f-110-antiaerienne-reste-un-simple-projet/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Marines militaires",
+        "France",
+        "missile",
+        "navire"
+      ],
+      "sourceExcerpt": {
+        "text": "Le constructeur espagnol Navantia a détaillé le 14 décembre la F-110 IAMD, une frégate de défense aérienne à 64 cellules…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T11:21:59+00:00",
+      "source": "Forces Operations Blog",
+      "sourceType": "Presse spécialisée",
+      "title": "L’armée de Terre déjà à pied d’oeuvre sur le drone AR3 EVO",
+      "url": "https://forcesoperations.com/larmee-de-terre-deja-a-pied-doeuvre-sur-le-drone-ar3-evo/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forces Operations Blog. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualités",
+        "61e RA",
+        "armée de terre",
+        "drone",
+        "Renseignement",
+        "Tekever"
+      ],
+      "sourceExcerpt": {
+        "text": "À peine commandé, le drone tactique AR3 EVO a déjà rejoint les rangs de l'armée de Terre pour y servir…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-16T02:41:17.422325+00:00",
+      "image": {
+        "src": "https://forcesoperations.com/wp-content/uploads/2026/12/Larmee-de-Terre-deja-a-pied-doeuvre-sur-le-drone-AR3-EVO-394x218.png",
+        "kind": "article",
+        "alt": "Image principale de l’article « L’armée de Terre déjà à pied d’oeuvre sur le drone AR3 EVO ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://forcesoperations.com/larmee-de-terre-deja-a-pied-doeuvre-sur-le-drone-ar3-evo/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://forcesoperations.com/larmee-de-terre-deja-a-pied-doeuvre-sur-le-drone-ar3-evo/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-16",
+        "assetUrl": "https://forcesoperations.com/wp-content/uploads/2026/12/Larmee-de-Terre-deja-a-pied-doeuvre-sur-le-drone-AR3-EVO-394x218.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T10:06:15+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "L’armée belge valide son rapprochement avec la France avec cet exercice impliquant 700 hommes qui a permis de certifier sa compagnie en…",
+      "url": "https://www.forum-militaire.fr/larmee-belge-valide-son-rapprochement-avec-la-france-avec-cet-exercice-impliquant-700-hommes-qui-a-permis-de-certifier-sa-compagnie-en-partance-pour-la-roumanie/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées de terre",
+        "exercice",
+        "France"
+      ],
+      "sourceExcerpt": {
+        "text": "Du 23 au 26 novembre 2026, près de 700 militaires français, belges et luxembourgeois ont participé à un exercice de…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T03:00:27+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "La Russie intensifie la pression sur Kramatorsk et Sloviansk, pièces manquantes pour le contrôle du Donbass",
+      "url": "https://www.revueconflits.com/la-russie-intensifie-la-pression-sur-kramatorsk-et-sloviansk-pieces-manquantes-pour-le-controle-du-donbass/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Conflits armés",
+        "Guerre en Ukraine",
+        "Revue Conflits",
+        "Abonné",
+        "Reportage"
+      ],
+      "imageCheckedAt": "2026-12-16T02:41:17.422325+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/08/1082454.jpg",
+        "kind": "article",
+        "alt": "La Russie intensifie la pression sur Kramatorsk et Sloviansk, pièces manquantes pour le contrôle du Donbass",
+        "credit": "Bombardements russes à Sloviansk, août 2026. (C) Murray Wegeler.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/la-russie-intensifie-la-pression-sur-kramatorsk-et-sloviansk-pieces-manquantes-pour-le-controle-du-donbass/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/la-russie-intensifie-la-pression-sur-kramatorsk-et-sloviansk-pieces-manquantes-pour-le-controle-du-donbass/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-16",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/08/1082454.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T03:00:15+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Québec : l’indépendance est possible",
+      "url": "https://www.revueconflits.com/quebec-et-canadiens-francais-lindependance-est-possible/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Amérique du Nord",
+        "Géopolitique de la France",
+        "Revue Conflits",
+        "Abonné",
+        "France",
+        "Québec"
+      ],
+      "imageCheckedAt": "2026-12-16T02:41:17.422325+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2020/06/drapeau-quebec-francophonie.jpg",
+        "kind": "article",
+        "alt": "Québec : l’indépendance est possible",
+        "credit": "Drapeau québécois © Unsplash",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/quebec-et-canadiens-francais-lindependance-est-possible/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/quebec-et-canadiens-francais-lindependance-est-possible/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-16",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2020/06/drapeau-quebec-francophonie.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-12-15",
       "publishedAt": "2026-12-15T02:09:38+00:00",
@@ -444,6 +771,39 @@ window.LDV_NEWS = {
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-15",
         "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/Taiwan.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T03:00:43+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Pouvoir géopolitique et « dividende migratoire »",
+      "url": "https://www.revueconflits.com/pouvoir-geopolitique-et-dividende-migratoire/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Analyse et théorie",
+        "Revue Conflits",
+        "Abonné"
+      ],
+      "imageCheckedAt": "2026-12-16T02:41:17.422325+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/Portraits-sur-fond-geopolitique-bleu-et-or.png",
+        "kind": "article",
+        "alt": "Pouvoir géopolitique et « dividende migratoire »",
+        "credit": "Shantanu Narayen (Adobe), Satnya Nadella (Microsoft) et Sundar Pichai (Google) sont tous les trois PDG de grandes entreprises de la tech américaine. Ils sont originaires d'Inde. (C) Portraits Wikipédia",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/pouvoir-geopolitique-et-dividende-migratoire/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/pouvoir-geopolitique-et-dividende-migratoire/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-16",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/Portraits-sur-fond-geopolitique-bleu-et-or.png",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -33381,7 +33741,7 @@ window.LDV_NEWS = {
       "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
     }
   ],
-  "checkedAt": "2026-12-15T02:54:11.712963+00:00",
+  "checkedAt": "2026-12-16T02:41:12.192535+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -33394,13 +33754,13 @@ window.LDV_NEWS = {
       {
         "source": "Sénat — Défense",
         "ok": true,
-        "recentItems": 4,
+        "recentItems": 2,
         "error": null
       },
       {
         "source": "Ministère britannique de la Défense",
         "ok": true,
-        "recentItems": 5,
+        "recentItems": 3,
         "error": null
       },
       {
@@ -33430,7 +33790,7 @@ window.LDV_NEWS = {
       {
         "source": "Blablachars",
         "ok": true,
-        "recentItems": 3,
+        "recentItems": 2,
         "error": null
       },
       {
@@ -33448,7 +33808,7 @@ window.LDV_NEWS = {
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 10,
+        "recentItems": 15,
         "error": null
       },
       {
@@ -33458,8 +33818,8 @@ window.LDV_NEWS = {
         "error": null
       }
     ],
-    "newItems": 14,
-    "articleImages": 808,
+    "newItems": 10,
+    "articleImages": 816,
     "duplicateHeadlinesSkipped": 0
   }
 };
