@@ -3,6 +3,432 @@
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
     {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T17:28:31+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "General Atomics a relancé la production de drones MQ-9A Reaper Block 5",
+      "url": "https://www.opex360.com/2026/12/16/general-atomics-a-relance-la-production-de-drones-mq-9a-reaper-block-5/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Amériques",
+        "Forces aériennes",
+        "Industrie",
+        "drone",
+        "GA-ASI",
+        "General Atomics",
+        "MQ-9A",
+        "production",
+        "Reaper",
+        "relance",
+        "US Air Force"
+      ],
+      "sourceExcerpt": {
+        "text": "Pour tenir ses contrats opérationnels, l’US Air Force doit disposer d’au moins 189 drones MALE [Moyenne Altitude Longue Endurance], comme…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/reaper-20261216.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « General Atomics a relancé la production de drones MQ-9A Reaper Block 5 ».",
+        "credit": "GA-ASI",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/16/general-atomics-a-relance-la-production-de-drones-mq-9a-reaper-block-5/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/16/general-atomics-a-relance-la-production-de-drones-mq-9a-reaper-block-5/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-16",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/reaper-20261216.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T17:23:18+00:00",
+      "source": "Forces Operations Blog",
+      "sourceType": "Presse spécialisée",
+      "title": "Un char pour une dizaine de milliards, l’autre piste parlementaire pour succéder au Leclerc",
+      "url": "https://forcesoperations.com/un-char-pour-une-dizaine-de-milliards-lautre-piste-parlementaire-pour-succeder-au-leclerc/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forces Operations Blog. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualités",
+        "cavalerie",
+        "char de combat",
+        "Leclerc",
+        "MGCS"
+      ],
+      "sourceExcerpt": {
+        "text": "Au lieu d'une solution intermédiaire, pourquoi ne pas plancher dès maintenant sur un char lourd de nouvelle génération ? Recommandée…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00",
+      "image": {
+        "src": "https://forcesoperations.com/wp-content/uploads/2026/09/La-cavalerie-francaise-entre-reecriture-de-MGCS-et-ebauche-de-char-intermediaire-394x218.png",
+        "kind": "article",
+        "alt": "Image principale de l’article « Un char pour une dizaine de milliards, l’autre piste parlementaire pour succéder au Leclerc ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://forcesoperations.com/un-char-pour-une-dizaine-de-milliards-lautre-piste-parlementaire-pour-succeder-au-leclerc/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://forcesoperations.com/un-char-pour-une-dizaine-de-milliards-lautre-piste-parlementaire-pour-succeder-au-leclerc/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-16",
+        "assetUrl": "https://forcesoperations.com/wp-content/uploads/2026/09/La-cavalerie-francaise-entre-reecriture-de-MGCS-et-ebauche-de-char-intermediaire-394x218.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T16:03:23+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Brazilian Navy Commissions Former HMS Bulwark LPD as NDM Oiapoque",
+      "url": "https://www.navalnews.com/naval-news/2026/12/brazilian-navy-commissions-former-hms-bulwark-lpd-as-ndm-oiapoque/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Brazilian Navy",
+        "LPD",
+        "Royal Navy"
+      ],
+      "sourceExcerpt": {
+        "text": "On December 15, the Brazilian Navy commissioned the former Royal Navy Albion-class landing platform dock (LPD) HMS Bulwark as multipurpose…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/Multipurpose-Dock-Ship-NDM-Oiapoque-G350.webp",
+        "kind": "article",
+        "alt": "Image principale de l’article « Brazilian Navy Commissions Former HMS Bulwark LPD as NDM Oiapoque ».",
+        "credit": "Royal Navy.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/brazilian-navy-commissions-former-hms-bulwark-lpd-as-ndm-oiapoque/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/brazilian-navy-commissions-former-hms-bulwark-lpd-as-ndm-oiapoque/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-16",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/Multipurpose-Dock-Ship-NDM-Oiapoque-G350.webp",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T14:23:55+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Allemagne et trois pays européens commandent pour 2,42 milliards d’euros de missiles Patriot américains, le SAMP/T NG français attend…",
+      "url": "https://www.forum-militaire.fr/lallemagne-et-trois-pays-europeens-commandent-pour-242-milliards-deuros-de-missiles-patriot-americains-le-samp-t-ng-francais-attend-toujours-la-signature-du-luxembourg/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Industrie",
+        "contrat",
+        "France",
+        "missile"
+      ],
+      "sourceExcerpt": {
+        "text": "Allemagne, Pays-Bas, Espagne, Suède : quatre pays européens viennent de remettre 2,42 milliards d’euros sur la table pour des missiles…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T14:19:01+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Saronic’s Marauder Begins Autonomous Logistics Mission for U.S. Army",
+      "url": "https://www.navalnews.com/naval-news/2026/12/saronic-marauder-autonomous-logistics-mission/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Marauder",
+        "MUSV",
+        "Saronic Technologies",
+        "US Army"
+      ],
+      "sourceExcerpt": {
+        "text": "Marauder, Saronic’s MUSV-class autonomous ship, will carry cargo for U.S. Army Western Hemisphere Command, marking the command’s first operational use…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/saronic-and-u-s-army-begin-90-day-autonomous-logistics-mission-with-marauder-1-768x512.jpg",
+        "kind": "article",
+        "alt": "Saronic's Marauder Begins Autonomous Logistics Mission for U.S. Army",
+        "credit": "Saronic picture",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/saronic-marauder-autonomous-logistics-mission/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/saronic-marauder-autonomous-logistics-mission/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-16",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/saronic-and-u-s-army-begin-90-day-autonomous-logistics-mission-with-marauder-1.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T13:45:13+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Une délégation allemande a observé l’exercice nucléaire des forces stratégiques françaises Poker 26-4",
+      "url": "https://www.opex360.com/2026/12/16/une-delegation-allemande-a-observe-lexercice-nucleaire-des-forces-strategiques-francaises-poker-26-4/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Dissuasion",
+        "Forces aériennes",
+        "aAE",
+        "Bundeswehr",
+        "dissuasion avancée",
+        "FANu",
+        "Forces aériennes stratégiques",
+        "Luftwaffe",
+        "Poker",
+        "Poker 26-4"
+      ],
+      "sourceExcerpt": {
+        "text": "Quatre fois par an, l’armée de l’Air & de l’Espace [AAE] organise un exercice «Poker», lequel vise à vérifier les…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/fas-20261216.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Une délégation allemande a observé l’exercice nucléaire des forces stratégiques françaises Poker 26-4 ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/16/une-delegation-allemande-a-observe-lexercice-nucleaire-des-forces-strategiques-francaises-poker-26-4/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/16/une-delegation-allemande-a-observe-lexercice-nucleaire-des-forces-strategiques-francaises-poker-26-4/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-16",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/fas-20261216.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T12:21:16+00:00",
+      "source": "Ministère britannique de la Défense",
+      "sourceType": "Source officielle",
+      "title": "Virtual simulation training for UK Armed Forces extended to 2030",
+      "url": "https://www.gov.uk/government/news/virtual-simulation-training-for-uk-armed-forces-extended-to-2030",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Ministère britannique de la Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "sourceExcerpt": {
+        "text": "UK Armed Forces can train in realistic virtual environments thanks to National Armaments’ extended OneArc contract for Defence Virtual Simulation…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00",
+      "image": {
+        "src": "https://assets.publishing.service.gov.uk/media/6b228214151adcdc01d0c90d/s300_image__4_.png",
+        "kind": "article",
+        "alt": "A soldier using the DVS2 system.",
+        "credit": "Ministry of Defence / Crown copyright",
+        "license": "OGL v3",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "sourceUrl": "https://www.gov.uk/government/news/virtual-simulation-training-for-uk-armed-forces-extended-to-2030",
+        "provider": "gov-uk",
+        "rightsUrl": "https://www.gov.uk/government/news/virtual-simulation-training-for-uk-armed-forces-extended-to-2030",
+        "evidence": "official-editorial-lead",
+        "checkedAt": "2026-12-16"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T10:54:12+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Italie veut défier l’Allemagne en déclinant le canon le plus vendu de l’histoire de la marine pour attaquer le marché de la lutte…",
+      "url": "https://www.forum-militaire.fr/litalie-veut-defier-lallemagne-en-declinant-le-canon-le-plus-vendu-de-lhistoire-de-la-marine-pour-attaquer-le-marche-de-la-lutte-anti-drone-avec-le-falcon-shield/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées de terre",
+        "canon",
+        "drone"
+      ],
+      "sourceExcerpt": {
+        "text": "Pourquoi dépenser plusieurs centaines de milliers d’euros dans un missile pour abattre un drone qui n’en coûte parfois que quelques…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T06:44:41+00:00",
+      "source": "Areion — Géopolitique",
+      "sourceType": "Presse spécialisée",
+      "title": "Regard de Hirbod Dehghani-Azar sur la guerre en Iran et l’avenir de la République islamique",
+      "url": "https://www.areion24.news/2026/12/16/regard-de-hirbod-dehghani-azar-sur-la-guerre-en-iran-et-lavenir-de-la-republique-islamique/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Areion — Géopolitique. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Magazine Moyen-Orient"
+      ],
+      "themes": [
+        "Géopolitique"
+      ],
+      "sourceExcerpt": {
+        "text": "Le 28 février 2026, les États-Unis et Israël ont lancé une opération militaire d’ampleur contre l’Iran, causant la mort du…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00",
+      "image": {
+        "src": "https://www.areion24.news/wp-content/uploads/2026/12/IRAN-TEHRAN-AIRSTRIKES-AFTERMATHCmxztpE000059_20260313_PEPFN0A001.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Regard de Hirbod Dehghani-Azar sur la guerre en Iran et l’avenir de la République islamique ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.areion24.news/2026/12/16/regard-de-hirbod-dehghani-azar-sur-la-guerre-en-iran-et-lavenir-de-la-republique-islamique/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.areion24.news/2026/12/16/regard-de-hirbod-dehghani-azar-sur-la-guerre-en-iran-et-lavenir-de-la-republique-islamique/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-16",
+        "assetUrl": "https://www.areion24.news/wp-content/uploads/2026/12/IRAN-TEHRAN-AIRSTRIKES-AFTERMATHCmxztpE000059_20260313_PEPFN0A001.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T03:00:33+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Le nucléaire prend le large : la Russie et la Chine misent sur les réacteurs flottants",
+      "url": "https://www.revueconflits.com/le-nucleaire-prend-le-large-la-russie-et-la-chine-misent-sur-les-reacteurs-flottants/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Armes et armement",
+        "Revue Conflits",
+        "Abonné",
+        "Armement",
+        "Chine",
+        "Nucléaire",
+        "Russie"
+      ],
+      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2023/05/lukas-lehotsky-vMQFh9rAkeU-unsplash-scaled.jpg",
+        "kind": "article",
+        "alt": "Le nucléaire prend le large : la Russie et la Chine misent sur les réacteurs flottants",
+        "credit": "Tour de refroidissement d'une centrale nucléaire. unslpash",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/le-nucleaire-prend-le-large-la-russie-et-la-chine-misent-sur-les-reacteurs-flottants/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/le-nucleaire-prend-le-large-la-russie-et-la-chine-misent-sur-les-reacteurs-flottants/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-16",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2023/05/lukas-lehotsky-vMQFh9rAkeU-unsplash-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T03:00:01+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Outre-mer : l’urgence de dé-vallsiser les esprits",
+      "url": "https://www.revueconflits.com/outre-mer-lurgence-de-de-vallsiser-les-esprits/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Géopolitique de la France",
+        "Mers et océans",
+        "Abonné",
+        "Atlantique",
+        "France",
+        "Outre-mer"
+      ],
+      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/SIPA_01209293_000072-scaled.jpg",
+        "kind": "article",
+        "alt": "Outre-mer : l’urgence de dé-vallsiser les esprits",
+        "credit": "Mayotte, FRANCE - 21/04/2025 - Jeanne Accorsini (2504211602)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/outre-mer-lurgence-de-de-vallsiser-les-esprits/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/outre-mer-lurgence-de-de-vallsiser-les-esprits/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-16",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/SIPA_01209293_000072-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T02:48:36+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Podcast – Trois maîtres de la tactique. Pierre Santoni",
+      "url": "https://www.revueconflits.com/podcast-trois-maitres-de-la-tactique-pierre-santoni/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Podcasts",
+        "Podcasts Géostratégie"
+      ],
+      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/vignette-youtube_maitres-tactique.png",
+        "kind": "article",
+        "alt": "Podcast – Trois maîtres de la tactique. Pierre Santoni",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/podcast-trois-maitres-de-la-tactique-pierre-santoni/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/podcast-trois-maitres-de-la-tactique-pierre-santoni/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-16",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/vignette-youtube_maitres-tactique.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
       "date": "2026-12-15",
       "publishedAt": "2026-12-15T21:56:00+00:00",
       "source": "Naval News",
@@ -2254,7 +2680,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
+      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
     },
     {
       "date": "2026-12-10",
@@ -2267,7 +2693,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
+      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
     },
     {
       "date": "2026-12-09",
@@ -2734,7 +3160,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
+      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
     },
     {
       "date": "2026-12-09",
@@ -2747,7 +3173,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
+      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
     },
     {
       "date": "2026-12-08",
@@ -5813,7 +6239,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
+      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
     },
     {
       "date": "2026-12-02",
@@ -5826,7 +6252,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
+      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
     },
     {
       "date": "2026-12-01",
@@ -9292,7 +9718,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
+      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
     },
     {
       "date": "2026-11-23",
@@ -10660,7 +11086,7 @@
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
+      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
     },
     {
       "date": "2026-11-20",
@@ -25784,7 +26210,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
+      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
     },
     {
       "date": "2026-10-23",
@@ -25797,7 +26223,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
+      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
     },
     {
       "date": "2026-10-22",
@@ -26421,7 +26847,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
+      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
     },
     {
       "date": "2026-10-21",
@@ -33524,7 +33950,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
+      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
     },
     {
       "date": "2026-10-07",
@@ -33738,10 +34164,10 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-15T02:54:18.935701+00:00"
+      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
     }
   ],
-  "checkedAt": "2026-12-16T02:41:12.192535+00:00",
+  "checkedAt": "2026-12-16T17:38:57.147601+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -33760,7 +34186,7 @@
       {
         "source": "Ministère britannique de la Défense",
         "ok": true,
-        "recentItems": 3,
+        "recentItems": 1,
         "error": null
       },
       {
@@ -33778,7 +34204,7 @@
       {
         "source": "Forum Militaire",
         "ok": true,
-        "recentItems": 14,
+        "recentItems": 15,
         "error": null
       },
       {
@@ -33790,7 +34216,7 @@
       {
         "source": "Blablachars",
         "ok": true,
-        "recentItems": 2,
+        "recentItems": 1,
         "error": null
       },
       {
@@ -33808,7 +34234,7 @@
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 15,
+        "recentItems": 14,
         "error": null
       },
       {
@@ -33818,8 +34244,8 @@
         "error": null
       }
     ],
-    "newItems": 10,
-    "articleImages": 816,
+    "newItems": 12,
+    "articleImages": 826,
     "duplicateHeadlinesSkipped": 0
   }
 }

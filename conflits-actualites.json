@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-16T02:41:12.192535+00:00",
+  "checkedAt": "2026-12-16T17:38:57.147601+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -53,10 +53,18 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-16T02:41:20.117046+00:00",
-        "updatedAt": "2026-12-15T02:54:30.358023+00:00",
-        "status": "retained",
+        "checkedAt": "2026-12-16T17:39:12.448675+00:00",
+        "updatedAt": "2026-12-16T17:39:12.448675+00:00",
+        "status": "updated",
         "paragraphs": [
+          {
+            "title": "Ukraine occupée : des enquêteurs de l'ONU accusent Moscou de persécuter les enfants",
+            "text": "Les autorités russes ont commis un crime contre l’humanité de persécution en imposant leur système éducatif et un enseignement patriotique et militaire aux enfants ukrainiens dans les territoires occupés, afin d’effacer leur identité nationale et de les rallier à la Russie. C’est la conclusion d’un nouveau rapport de la Commission internationale indépendante d’enquête des Nations Unies sur l’Ukraine, publié mardi.",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160015",
+            "publishedAt": "2026-12-15T12:00:00+00:00"
+          },
           {
             "title": "En Ukraine, la guerre s’intensifie malgré l'annonce d’une trêve de Noël",
             "text": "Nicole, 12 ans, avait hâte de pouvoir se rendre en famille au pied du sapin de Noël de Zaporijjia, sa ville natale dans le sud-est de l’Ukraine. Quelques jours à peine après sa rencontre avec une équipe de l’Unicef, les résidents assemblés autour de l’arbre ont été pris pour cible par une attaque de drone. Plusieurs personnes, dont une mère et ses deux enfants en bas âge, ont été blessés durant l'attaque.",
@@ -64,20 +72,12 @@
             "source": "ONU Info",
             "url": "https://news.un.org/feed/view/fr/story/2026/12/1160007",
             "publishedAt": "2026-12-14T12:00:00+00:00"
-          },
-          {
-            "title": "Guerre en Ukraine : l’ONU tente de préserver les routes du blé en mer Noire",
-            "text": "Face à la multiplication des attaques contre les navires et infrastructures portuaires en mer Noire, l'ONU explore la possibilité d’instaurer un mécanisme de sécurisation des échanges commerciaux des belligérants. Après avoir consulté les autorités ukrainiennes, l’organisation espère engager des discussions similaires avec Moscou. Les deux pays en guerre assurent à eux seuls près d’un tiers des exportations mondiales de blé.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159994",
-            "publishedAt": "2026-12-10T12:00:00+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",
@@ -108,10 +108,18 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-16T02:41:20.117046+00:00",
-        "updatedAt": "2026-12-15T02:54:30.358023+00:00",
-        "status": "unchanged",
+        "checkedAt": "2026-12-16T17:39:12.448675+00:00",
+        "updatedAt": "2026-12-16T17:39:12.448675+00:00",
+        "status": "updated",
         "paragraphs": [
+          {
+            "title": "Une délégation chinoise effectue une rare visite à Taïwan «pour parvenir à un consensus»",
+            "text": "Un forum annuel a eu lieu ce mercredi 16 décembre entre les autorités des villes de Taipei et de Shanghai. Malgré une coopération superficielle, c'est l'un des derniers canaux de communication entre Taïwan et la Chine, qui a officiellement coupé le contact en 2016, avec l’arrivée au pouvoir du Parti démocrate. Cette année le forum s'est tenu à Taipei : une image forte pour le maire fraîchement réélu du Kuomintang, dont le parti d'opposition majoritaire au Parlement prône le dialogue avec Pékin.",
+            "truncated": false,
+            "source": "RFI",
+            "url": "https://www.rfi.fr/fr/asie-pacifique/20261216-une-d%C3%A9l%C3%A9gation-chinoise-effectue-une-rare-visite-%C3%A0-ta%C3%AFwan-pour-parvenir-%C3%A0-un-consensus",
+            "publishedAt": "2026-12-16T13:50:59+00:00"
+          },
           {
             "title": "Puces Nvidia retrouvées en Chine : Taïwan demande des comptes au géant américain",
             "text": "Après l'audition de Jensen Huang devant le Congrès américain, c'est au tour de Taïwan de demander des explications. Le ministère taïwanais de l'Économie veut savoir comment des puces Nvidia, assemblées sur l'île par la société Gigabyte Technology, ont pu se retrouver dans un centre de données à Shanghai malgré les restrictions américaines à l'exportation. Nvidia reconnaît s'exposer à des sanctions potentiellement « importantes ».",
@@ -134,8 +142,16 @@
       }
     },
     "moyen-orient-conflits": {
-      "changedAt": "2026-12-04T09:03:20.385447+00:00",
+      "changedAt": "2026-12-16T17:38:57.147601+00:00",
       "items": [
+        {
+          "title": "Regard de Hirbod Dehghani-Azar sur la guerre en Iran et l’avenir de la République islamique",
+          "url": "https://www.areion24.news/2026/12/16/regard-de-hirbod-dehghani-azar-sur-la-guerre-en-iran-et-lavenir-de-la-republique-islamique/",
+          "source": "Areion — Géopolitique",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-12-16T06:44:41+00:00",
+          "language": "fr"
+        },
         {
           "title": "PROJETS BLINDES ISRAELIENS",
           "url": "https://blablachars.blogspot.com/2026/12/projets-blindes-israeliens.html",
@@ -147,31 +163,39 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-16T02:41:20.117046+00:00",
-        "updatedAt": "2026-12-16T02:41:20.117046+00:00",
+        "checkedAt": "2026-12-16T17:39:12.448675+00:00",
+        "updatedAt": "2026-12-16T17:39:12.448675+00:00",
         "status": "updated",
         "paragraphs": [
           {
-            "title": "Kaja Kallas en Israël pour relancer les relations entre l'UE et le gouvernement post-Netanyahu",
-            "text": "Le nouveau gouvernement israélien a affirmé, mardi, vouloir améliorer ses relations avec l'Union européenne (UE), disant qu'il allait agir contre les violences de colons en Cisjordanie occupée, lors de la visite de sa cheffe de la diplomatie, Kaja Kallas.",
+            "title": "En Syrie, deux Casques bleus népalais tués dans une frappe \"accidentelle\" israélienne",
+            "text": "Israël a annoncé, mercredi, la mort de deux Casques bleus népalais de l'ONU dans un tir accidentel ayant touché une installation des Nations unies dans le sud de la Syrie. Le Premier ministre israélien, Gadi Eisenkot, a dit exprimer \"ses profonds regrets\" et l'armée israélienne a annoncé l'ouverture d'une enquête.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261215-kaja-kallas-en-isra%C3%ABl-pour-relancer-les-relations-entre-l-ue-et-le-gouvernement-post-netanyahu",
-            "publishedAt": "2026-12-15T09:15:38+00:00"
+            "url": "https://www.france24.com/fr/moyen-orient/20261216-en-syrie-deux-casques-bleus-n%C3%A9palais-tu%C3%A9s-dans-une-frappe-accidentelle-isra%C3%A9lienne",
+            "publishedAt": "2026-12-16T16:20:05+00:00"
           },
           {
-            "title": "Israël : Eisenkot approuve une comission d'enquête indépendante sur le 7 Octobre",
-            "text": "Le nouveau gouvernement israélien a approuvé lundi 14 décembre à l'unanimité la création d'une commission d'enquête indépendante sur les défaillances sécuritaires ayant précédé le 7 Octobre, une promesse de campagne de Gadi Eisenkot répondant au vœu de nombreux Israéliens. Il accuse Benjamin Netanyahu de porter une responsabilité personnelle dans l'attaque sans précédent du Hamas. Les précisions de Stéphane Amar, correspondant France 24 à Jérusalem.",
+            "title": "Israël : le nouveau gouvernement promet à l'UE d'agir contre les colons en Cisjordanie",
+            "text": "Le nouveau gouvernement israélien a affirmé, mardi 15 décembre, vouloir améliorer ses relations avec l'Union européenne (UE), disant qu'il allait agir contre les violences de colons en Cisjordanie occupée, lors de la visite de sa cheffe de la diplomatie, Kaja Kallas.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-isra%C3%ABl-eisenkot-approuve-une-comission-d-enqu%C3%AAte-ind%C3%A9pendante-sur-le-7-octobre",
-            "publishedAt": "2026-12-14T15:33:09+00:00"
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-isra%C3%ABl-le-gouvernement-promet-%C3%A0-l-ue-d-agir-contre-les-colons-en-cisjordanie-occup%C3%A9e",
+            "publishedAt": "2026-12-16T13:43:05+00:00"
+          },
+          {
+            "title": "Détroit d’Ormuz : un nageur d'endurance alerte sur les ravages environnementaux de la guerre",
+            "text": "Nageur d’endurance et défenseur des océans, Lewis Pugh a parcouru le mois dernier 15 kilomètres à la nage dans le détroit d’Ormuz, en trois jours, pour attirer l’attention sur les conséquences environnementales du conflit qui sévit au Moyen-Orient. Au-delà des victimes humaines, il entend dénoncer les dommages durables infligés aux écosystèmes marins par les attaques contre les navires pétroliers et gaziers.",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159986",
+            "publishedAt": "2026-12-12T12:00:00+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",
