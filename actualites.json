@@ -4,6 +4,268 @@
   "items": [
     {
       "date": "2026-12-17",
+      "publishedAt": "2026-12-17T18:41:19+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le futur système européen de défense aérienne s’appuiera sur le missile hypersonique AQUILA de MBDA",
+      "url": "https://www.opex360.com/2026/12/17/le-futur-systeme-europeen-de-defense-aerienne-sappuiera-sur-le-missile-hypersonique-aquila-de-mbda/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Défense antimissile",
+        "Industrie",
+        "Aquila",
+        "défense aérienne",
+        "EATMI 2",
+        "FEDef",
+        "Fonds européen de défense",
+        "HYDEF",
+        "HYDIS",
+        "MBDA",
+        "menace hypersonique"
+      ],
+      "sourceExcerpt": {
+        "text": "En juillet 2022, à la surprise générale, la Commission européenne désigna le groupe espagnol SENER Aeroespacial pour coordonner le projet…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/aquila-hydis-20230621.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le futur système européen de défense aérienne s’appuiera sur le missile hypersonique AQUILA de MBDA ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/17/le-futur-systeme-europeen-de-defense-aerienne-sappuiera-sur-le-missile-hypersonique-aquila-de-mbda/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/17/le-futur-systeme-europeen-de-defense-aerienne-sappuiera-sur-le-missile-hypersonique-aquila-de-mbda/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-17",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/aquila-hydis-20230621.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T17:42:01+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Allemagne passe une grosse commande de missiles israéliens Extra pour le système d’artillerie EuroPULS",
+      "url": "https://www.opex360.com/2026/12/17/lallemagne-passe-une-grosse-commande-de-missiles-israeliens-extra-pour-le-systeme-dartillerie-europuls/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Forces terrestres",
+        "Industrie",
+        "Allemagne",
+        "artillerie",
+        "Dieh Defence",
+        "Elbit Systems",
+        "EuroPULS",
+        "Extra",
+        "Israël",
+        "KNDS Deutschland",
+        "lance-roqettes multiples"
+      ],
+      "sourceExcerpt": {
+        "text": "En décembre 2022, l’israélien Elbit Systems fit part de son intention de nouer un partenariat avec KNDS Deutschland afin de…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/extra-20261217.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « L’Allemagne passe une grosse commande de missiles israéliens Extra pour le système d’artillerie EuroPULS ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/17/lallemagne-passe-une-grosse-commande-de-missiles-israeliens-extra-pour-le-systeme-dartillerie-europuls/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/17/lallemagne-passe-une-grosse-commande-de-missiles-israeliens-extra-pour-le-systeme-dartillerie-europuls/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-17",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/extra-20261217.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T16:45:08+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Greece Receives Third FDI Frigate as Naval Group Delivers Three Ships in One Year",
+      "url": "https://www.navalnews.com/naval-news/2026/12/greece-receives-third-fdi-frigate-hs-formion/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "FDI HN",
+        "Hellenic Navy",
+        "Naval Group"
+      ],
+      "sourceExcerpt": {
+        "text": "Naval Group has delivered the third of four Defense and Intervention Frigates (FDI HN) to the Hellenic Navy, with all…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/hs-formion-f603-third-greek-fdi-frigate-ink-1-768x578.jpeg",
+        "kind": "article",
+        "alt": "Greece Receives Third FDI Frigate as Naval Group Delivers Three Ships in One Year",
+        "credit": "Naval Group delivered Formion (F603), the third of four Defense and Intervention Frigates (FDI HN) to the Hellenic Navy, marking the delivery of three ships in just one year.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/greece-receives-third-fdi-frigate-hs-formion/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/greece-receives-third-fdi-frigate-hs-formion/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-17",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/hs-formion-f603-third-greek-fdi-frigate-ink-1-scaled.jpeg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T15:26:27+00:00",
+      "source": "Blablachars",
+      "sourceType": "Presse spécialisée",
+      "title": "ET HOP, 75 LEO 2A8 DE PLUS POUR LA BUNDESWEHR",
+      "url": "https://blablachars.blogspot.com/2026/12/et-hop-75-leo-2a8-de-plus-pour-la.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Blablachars. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Allemagne",
+        "KNDS Deutschland",
+        "Leopard 2A8",
+        "Ukraine"
+      ],
+      "sourceExcerpt": {
+        "text": "Pendant que du côté français, les rapports sur la succession du Leclerc soulignent ce que l'on savait depuis longtemps, à…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00",
+      "image": {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2KSbIDYcQiZ3W7mk3FTG-bIUQsPCoXr8nD2z6dSmlpudRTVvvrQEq6sryDFTRl7uSd3gfpaacRssI7I3EkGgSFTa_mKShJ_AsFWWWmGKPaavfR72jFHq3KD5hRz1jAw2dNjqe2x4IFvIYcre-oCjG_YS4pW1NtE8yQO_-XccgIeRtpkKQtA-3eil22m4/w1200-h630-p-k-no-nu/Leo%202A8%20Norv%C3%A9ge.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « ET HOP, 75 LEO 2A8 DE PLUS POUR LA BUNDESWEHR ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://blablachars.blogspot.com/2026/12/et-hop-75-leo-2a8-de-plus-pour-la.html",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://blablachars.blogspot.com/2026/12/et-hop-75-leo-2a8-de-plus-pour-la.html",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-17",
+        "assetUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2KSbIDYcQiZ3W7mk3FTG-bIUQsPCoXr8nD2z6dSmlpudRTVvvrQEq6sryDFTRl7uSd3gfpaacRssI7I3EkGgSFTa_mKShJ_AsFWWWmGKPaavfR72jFHq3KD5hRz1jAw2dNjqe2x4IFvIYcre-oCjG_YS4pW1NtE8yQO_-XccgIeRtpkKQtA-3eil22m4/w1200-h630-p-k-no-nu/Leo%202A8%20Norv%C3%A9ge.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T15:25:14+00:00",
+      "source": "Ministère britannique de la Défense",
+      "sourceType": "Source officielle",
+      "title": "How we protected the UK and space in November 2026",
+      "url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-november-2026",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Ministère britannique de la Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "sourceExcerpt": {
+        "text": "This report was issued in December 2026 and covers the time period 1 November 2026 to 30 November 2026 inclusive.",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00",
+      "image": {
+        "src": "https://assets.publishing.service.gov.uk/media/6b23eeb91be320b21c291045/s300_NSpOC_GDS_Image_White_Large.png",
+        "kind": "article",
+        "alt": "The National Space Operations Centre is led by the UK Space Agency and UK Space Command in partnership with the Met Office.",
+        "credit": "Ministry of Defence / Crown copyright",
+        "license": "OGL v3",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "sourceUrl": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-november-2026",
+        "provider": "gov-uk",
+        "rightsUrl": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-november-2026",
+        "evidence": "official-editorial-lead",
+        "checkedAt": "2026-12-17"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T14:50:16+00:00",
+      "source": "Forces Operations Blog",
+      "sourceType": "Presse spécialisée",
+      "title": "La mobilité légère sous le sapin de l’armée de Terre",
+      "url": "https://forcesoperations.com/la-mobilite-legere-sous-le-sapin-de-larmee-de-terre/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forces Operations Blog. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualités",
+        "armée de terre",
+        "mobilité",
+        "Quad",
+        "SIMMT"
+      ],
+      "sourceExcerpt": {
+        "text": "Un nouveau marché est sur les rails dans les rangs de l'armée de Terre pour doter ses unités d'un éventail…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00",
+      "image": {
+        "src": "https://forcesoperations.com/wp-content/uploads/2026/12/La-mobilite-legere-sous-le-sapin-de-larmee-de-Terre_001-394x218.png",
+        "kind": "article",
+        "alt": "Image principale de l’article « La mobilité légère sous le sapin de l’armée de Terre ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://forcesoperations.com/la-mobilite-legere-sous-le-sapin-de-larmee-de-terre/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://forcesoperations.com/la-mobilite-legere-sous-le-sapin-de-larmee-de-terre/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-17",
+        "assetUrl": "https://forcesoperations.com/wp-content/uploads/2026/12/La-mobilite-legere-sous-le-sapin-de-larmee-de-Terre_001-394x218.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T14:28:23+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Inde obtient de la France que le Rafale tire ses propres missiles, la condition posée par New Delhi pour une commande de 114 avions…",
+      "url": "https://www.forum-militaire.fr/linde-obtient-de-la-france-que-le-rafale-tire-ses-propres-missiles-la-condition-posee-par-new-delhi-pour-une-commande-de-114-avions-estimee-a-32-milliards-deuros/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Armées de l'air",
+        "avion",
+        "contrat",
+        "France",
+        "missile"
+      ],
+      "sourceExcerpt": {
+        "text": "Selon des sources de défense indiennes, la France a accepté d’intégrer les missiles indiens Astra et Rudram sur le Rafale,…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-17",
       "publishedAt": "2026-12-17T12:47:14+00:00",
       "source": "Naval News",
       "sourceType": "Presse spécialisée",
@@ -191,6 +453,44 @@
     },
     {
       "date": "2026-12-17",
+      "publishedAt": "2026-12-17T06:36:52+00:00",
+      "source": "Areion — Géopolitique",
+      "sourceType": "Presse spécialisée",
+      "title": "La puissance russe en Asie du Sud : une présence pertinente mais parcellaire",
+      "url": "https://www.areion24.news/2026/12/17/la-puissance-russe-en-asie-du-sud-une-presence-pertinente-mais-parcellaire/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Areion — Géopolitique. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Magazine Les Grands Dossiers de Diplomatie"
+      ],
+      "themes": [
+        "Géopolitique"
+      ],
+      "sourceExcerpt": {
+        "text": "Sans y disposer — à l’exception de l’Inde, depuis 2022 — de partenaire d’affaires majeur, la Russie bénéficie en Asie…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00",
+      "image": {
+        "src": "https://www.areion24.news/wp-content/uploads/2026/12/ve5wQCf3sGRTaW0WbhxRcWzanBP6lA1l.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « La puissance russe en Asie du Sud : une présence pertinente mais parcellaire ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.areion24.news/2026/12/17/la-puissance-russe-en-asie-du-sud-une-presence-pertinente-mais-parcellaire/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.areion24.news/2026/12/17/la-puissance-russe-en-asie-du-sud-une-presence-pertinente-mais-parcellaire/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-17",
+        "assetUrl": "https://www.areion24.news/wp-content/uploads/2026/12/ve5wQCf3sGRTaW0WbhxRcWzanBP6lA1l.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-17",
       "publishedAt": "2026-12-17T06:21:55+00:00",
       "source": "Forum Militaire",
       "sourceType": "Presse spécialisée",
@@ -209,6 +509,45 @@
       "sourceExcerpt": {
         "text": "L’Allemagne franchit une nouvelle étape dans l’équipement de sa première brigade de combat stationnée en permanence à l’étranger. Le constructeur…",
         "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T06:13:19+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Australia Taps Austal to Plan Local Build of Eight Mogami-Class Frigates",
+      "url": "https://www.navalnews.com/naval-news/2026/12/australia-austal-mogami-frigate-local-build-planning/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Austal",
+        "Australia",
+        "Mogami",
+        "Shipbuilding"
+      ],
+      "sourceExcerpt": {
+        "text": "Australia engaged Austal for 12-month SEA3000 planning on eight Mogami-class frigates in Henderson, WA. Onshore build is targeted for the…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2025/11/Mogami-Red-Roo-Australia-768x459.jpg",
+        "kind": "article",
+        "alt": "Surface combatants figure highly among Australian naval priorities",
+        "credit": "Xavier Vavasseur)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/australia-austal-mogami-frigate-local-build-planning/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/australia-austal-mogami-frigate-local-build-planning/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-17",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2025/11/Mogami-Red-Roo-Australia.jpg",
+        "permissionConfirmedAt": "2026-10-11"
       }
     },
     {
@@ -3021,7 +3360,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
+      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
     },
     {
       "date": "2026-12-10",
@@ -3034,7 +3373,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
+      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
     },
     {
       "date": "2026-12-09",
@@ -3501,7 +3840,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
+      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
     },
     {
       "date": "2026-12-09",
@@ -3514,7 +3853,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
+      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
     },
     {
       "date": "2026-12-08",
@@ -6580,7 +6919,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
+      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
     },
     {
       "date": "2026-12-02",
@@ -6593,7 +6932,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
+      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
     },
     {
       "date": "2026-12-01",
@@ -10059,7 +10398,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
+      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
     },
     {
       "date": "2026-11-23",
@@ -11427,7 +11766,7 @@
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
+      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
     },
     {
       "date": "2026-11-20",
@@ -26551,7 +26890,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
+      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
     },
     {
       "date": "2026-10-23",
@@ -26564,7 +26903,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
+      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
     },
     {
       "date": "2026-10-22",
@@ -27188,7 +27527,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
+      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
     },
     {
       "date": "2026-10-21",
@@ -34291,7 +34630,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
+      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
     },
     {
       "date": "2026-10-07",
@@ -34505,10 +34844,10 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
+      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
     }
   ],
-  "checkedAt": "2026-12-17T13:51:35.022837+00:00",
+  "checkedAt": "2026-12-17T20:51:07.280598+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -34527,7 +34866,7 @@
       {
         "source": "Ministère britannique de la Défense",
         "ok": true,
-        "recentItems": 1,
+        "recentItems": 2,
         "error": null
       },
       {
@@ -34538,9 +34877,9 @@
       },
       {
         "source": "OpexNews",
-        "ok": false,
+        "ok": true,
         "recentItems": 0,
-        "error": "The read operation timed out"
+        "error": null
       },
       {
         "source": "Forum Militaire",
@@ -34557,7 +34896,7 @@
       {
         "source": "Blablachars",
         "ok": true,
-        "recentItems": 1,
+        "recentItems": 2,
         "error": null
       },
       {
@@ -34575,18 +34914,18 @@
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 13,
+        "recentItems": 11,
         "error": null
       },
       {
         "source": "Areion — Géopolitique",
         "ok": true,
-        "recentItems": 2,
+        "recentItems": 3,
         "error": null
       }
     ],
-    "newItems": 11,
-    "articleImages": 833,
+    "newItems": 9,
+    "articleImages": 841,
     "duplicateHeadlinesSkipped": 0
   }
 }

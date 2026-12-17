@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-17T13:51:35.022837+00:00",
+  "checkedAt": "2026-12-17T20:51:07.280598+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -10,11 +10,9 @@
     "timezone": "Europe/Paris"
   },
   "coverage": {
-    "ok": 10,
+    "ok": 11,
     "total": 11,
-    "unavailable": [
-      "OpexNews"
-    ]
+    "unavailable": []
   },
   "topics": {
     "ukraine-guerre-enjeux": {
@@ -55,9 +53,9 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-17T13:52:05.067673+00:00",
+        "checkedAt": "2026-12-17T20:51:20.418921+00:00",
         "updatedAt": "2026-12-16T17:39:12.448675+00:00",
-        "status": "retained",
+        "status": "unchanged",
         "paragraphs": [
           {
             "title": "Ukraine occupée : des enquêteurs de l'ONU accusent Moscou de persécuter les enfants",
@@ -79,11 +77,11 @@
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",
-            "ok": false
+            "ok": true
           }
         ]
       }
@@ -110,7 +108,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-17T13:52:05.067673+00:00",
+        "checkedAt": "2026-12-17T20:51:20.418921+00:00",
         "updatedAt": "2026-12-16T17:39:12.448675+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -134,7 +132,7 @@
         "sources": [
           {
             "source": "France 24",
-            "ok": false
+            "ok": true
           },
           {
             "source": "RFI",
@@ -144,8 +142,16 @@
       }
     },
     "moyen-orient-conflits": {
-      "changedAt": "2026-12-17T13:51:35.022837+00:00",
+      "changedAt": "2026-12-17T20:51:07.280598+00:00",
       "items": [
+        {
+          "title": "L’Allemagne passe une grosse commande de missiles israéliens Extra pour le système d’artillerie EuroPULS",
+          "url": "https://www.opex360.com/2026/12/17/lallemagne-passe-une-grosse-commande-de-missiles-israeliens-extra-pour-le-systeme-dartillerie-europuls/",
+          "source": "Zone Militaire — Opex360",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-12-17T17:42:01+00:00",
+          "language": "fr"
+        },
         {
           "title": "Ormuz : un détroit sans véritable échappatoire",
           "url": "https://www.revueconflits.com/ormuz-un-detroit-sans-veritable-echappatoire/",
@@ -165,43 +171,43 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-17T13:52:05.067673+00:00",
-        "updatedAt": "2026-12-16T17:39:12.448675+00:00",
-        "status": "retained",
+        "checkedAt": "2026-12-17T20:51:20.418921+00:00",
+        "updatedAt": "2026-12-17T20:51:20.418921+00:00",
+        "status": "updated",
         "paragraphs": [
           {
-            "title": "En Syrie, deux Casques bleus népalais tués dans une frappe \"accidentelle\" israélienne",
-            "text": "Israël a annoncé, mercredi, la mort de deux Casques bleus népalais de l'ONU dans un tir accidentel ayant touché une installation des Nations unies dans le sud de la Syrie. Le Premier ministre israélien, Gadi Eisenkot, a dit exprimer \"ses profonds regrets\" et l'armée israélienne a annoncé l'ouverture d'une enquête.",
+            "title": "Israël : les premiers jours agités du gouvernement Eisenkot",
+            "text": "Une semaine après le vote de confiance qui a mis fin au règne de Benjamin Netanyahu, Gadi Eisenkot et son équipe sont désormais aux manettes en Israël. Guerre à Gaza, colonisation, diplomatie : France 24 fait le point sur les débuts du nouveau gouvernement israélien, qui fait face aux attaques d’une extrême droite revancharde.",
+            "truncated": false,
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/moyen-orient/20261217-isra%C3%ABl-les-premiers-jours-agit%C3%A9s-du-gouvernement-eisenkot",
+            "publishedAt": "2026-12-17T16:43:29+00:00"
+          },
+          {
+            "title": "Yémen : un million de civils pris au piège dans Taëz assiégée",
+            "text": "Le chef des droits de l'homme de l'ONU a averti jeudi que la situation des civils pris au piège à Taëz, ville assiégée du Yémen, atteignait un point critique. Coupeés des approvisionnements essentiels et exposées aux hostilités, un million de personnes voient leur survie de plus en plus menacée.",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160030",
+            "publishedAt": "2026-12-17T12:00:00+00:00"
+          },
+          {
+            "title": "En Syrie, quatre Casques bleus népalais tués dans une frappe \"accidentelle\" israélienne",
+            "text": "Israël a annoncé, mercredi, la mort de quatre Casques bleus népalais de l'ONU dans un tir accidentel ayant touché une installation des Nations unies dans le sud de la Syrie. Le Premier ministre israélien, Gadi Eisenkot, a dit exprimer \"ses profonds regrets\" et l'armée israélienne a annoncé l'ouverture d'une enquête.",
             "truncated": false,
             "source": "France 24",
             "url": "https://www.france24.com/fr/moyen-orient/20261216-en-syrie-deux-casques-bleus-n%C3%A9palais-tu%C3%A9s-dans-une-frappe-accidentelle-isra%C3%A9lienne",
             "publishedAt": "2026-12-16T16:20:05+00:00"
-          },
-          {
-            "title": "Israël : le nouveau gouvernement promet à l'UE d'agir contre les colons en Cisjordanie",
-            "text": "Le nouveau gouvernement israélien a affirmé, mardi 15 décembre, vouloir améliorer ses relations avec l'Union européenne (UE), disant qu'il allait agir contre les violences de colons en Cisjordanie occupée, lors de la visite de sa cheffe de la diplomatie, Kaja Kallas.",
-            "truncated": false,
-            "source": "France 24",
-            "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-isra%C3%ABl-le-gouvernement-promet-%C3%A0-l-ue-d-agir-contre-les-colons-en-cisjordanie-occup%C3%A9e",
-            "publishedAt": "2026-12-16T13:43:05+00:00"
-          },
-          {
-            "title": "Détroit d’Ormuz : un nageur d'endurance alerte sur les ravages environnementaux de la guerre",
-            "text": "Nageur d’endurance et défenseur des océans, Lewis Pugh a parcouru le mois dernier 15 kilomètres à la nage dans le détroit d’Ormuz, en trois jours, pour attirer l’attention sur les conséquences environnementales du conflit qui sévit au Moyen-Orient. Au-delà des victimes humaines, il entend dénoncer les dommages durables infligés aux écosystèmes marins par les attaques contre les navires pétroliers et gaziers.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1159986",
-            "publishedAt": "2026-12-12T12:00:00+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",
-            "ok": false
+            "ok": true
           }
         ]
       }
