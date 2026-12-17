@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-16T17:38:57.147601+00:00",
+  "checkedAt": "2026-12-17T13:51:35.022837+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -10,9 +10,11 @@
     "timezone": "Europe/Paris"
   },
   "coverage": {
-    "ok": 11,
+    "ok": 10,
     "total": 11,
-    "unavailable": []
+    "unavailable": [
+      "OpexNews"
+    ]
   },
   "topics": {
     "ukraine-guerre-enjeux": {
@@ -53,9 +55,9 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-16T17:39:12.448675+00:00",
+        "checkedAt": "2026-12-17T13:52:05.067673+00:00",
         "updatedAt": "2026-12-16T17:39:12.448675+00:00",
-        "status": "updated",
+        "status": "retained",
         "paragraphs": [
           {
             "title": "Ukraine occupée : des enquêteurs de l'ONU accusent Moscou de persécuter les enfants",
@@ -77,11 +79,11 @@
         "sources": [
           {
             "source": "ONU Info",
-            "ok": true
+            "ok": false
           },
           {
             "source": "France 24",
-            "ok": true
+            "ok": false
           }
         ]
       }
@@ -108,9 +110,9 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-16T17:39:12.448675+00:00",
+        "checkedAt": "2026-12-17T13:52:05.067673+00:00",
         "updatedAt": "2026-12-16T17:39:12.448675+00:00",
-        "status": "updated",
+        "status": "unchanged",
         "paragraphs": [
           {
             "title": "Une délégation chinoise effectue une rare visite à Taïwan «pour parvenir à un consensus»",
@@ -132,7 +134,7 @@
         "sources": [
           {
             "source": "France 24",
-            "ok": true
+            "ok": false
           },
           {
             "source": "RFI",
@@ -142,8 +144,16 @@
       }
     },
     "moyen-orient-conflits": {
-      "changedAt": "2026-12-16T17:38:57.147601+00:00",
+      "changedAt": "2026-12-17T13:51:35.022837+00:00",
       "items": [
+        {
+          "title": "Ormuz : un détroit sans véritable échappatoire",
+          "url": "https://www.revueconflits.com/ormuz-un-detroit-sans-veritable-echappatoire/",
+          "source": "Revue Conflits",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-12-17T08:01:01+00:00",
+          "language": "fr"
+        },
         {
           "title": "Regard de Hirbod Dehghani-Azar sur la guerre en Iran et l’avenir de la République islamique",
           "url": "https://www.areion24.news/2026/12/16/regard-de-hirbod-dehghani-azar-sur-la-guerre-en-iran-et-lavenir-de-la-republique-islamique/",
@@ -151,21 +161,13 @@
           "sourceType": "Presse spécialisée",
           "publishedAt": "2026-12-16T06:44:41+00:00",
           "language": "fr"
-        },
-        {
-          "title": "PROJETS BLINDES ISRAELIENS",
-          "url": "https://blablachars.blogspot.com/2026/12/projets-blindes-israeliens.html",
-          "source": "Blablachars",
-          "sourceType": "Presse spécialisée",
-          "publishedAt": "2026-12-02T20:50:57+00:00",
-          "language": "fr"
         }
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-16T17:39:12.448675+00:00",
+        "checkedAt": "2026-12-17T13:52:05.067673+00:00",
         "updatedAt": "2026-12-16T17:39:12.448675+00:00",
-        "status": "updated",
+        "status": "retained",
         "paragraphs": [
           {
             "title": "En Syrie, deux Casques bleus népalais tués dans une frappe \"accidentelle\" israélienne",
@@ -195,11 +197,11 @@
         "sources": [
           {
             "source": "ONU Info",
-            "ok": true
+            "ok": false
           },
           {
             "source": "France 24",
-            "ok": true
+            "ok": false
           }
         ]
       }

@@ -1,7 +1,299 @@
 {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T12:47:14+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "BAE Systems secures naval gun systems contract for Sweden’s new Luleå-class frigates",
+      "url": "https://www.navalnews.com/naval-news/2026/12/bae-systems-naval-guns-sweden-lulea-class-frigates/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "BAE Systems",
+        "Bofors 40 mm",
+        "FDI",
+        "Luleå-class"
+      ],
+      "sourceExcerpt": {
+        "text": "On December 17, 2026, BAE Systems was awarded a contract for eight naval gun systems for Sweden’s new Luleå-class frigates.…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-17T13:52:03.065359+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/08/FDI_SWN_Visuel-768x432.jpeg",
+        "kind": "article",
+        "alt": "Sweden Inks Contract with France for Four French FDI Frigates",
+        "credit": "Artist impression of the future Lulea-class frigate of the Royal Swedish Navy. Naval Group picture.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/bae-systems-naval-guns-sweden-lulea-class-frigates/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/bae-systems-naval-guns-sweden-lulea-class-frigates/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-17",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/08/FDI_SWN_Visuel-scaled.jpeg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T11:55:03+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Un plongeur de la Marine nationale a accidentellement perdu la vie lors d’un entraînement au large de la Corse",
+      "url": "https://www.opex360.com/2026/12/17/un-plongeur-de-la-marine-nationale-a-accidentellement-perdu-la-vie-lors-dun-entrainement-au-large-de-la-corse/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces navales",
+        "acccident de plongée",
+        "Bonifacio",
+        "BSAM Loire",
+        "Corse",
+        "Marine Nationale",
+        "Maxime Zenou",
+        "plongeur",
+        "plongeur de bord"
+      ],
+      "sourceExcerpt": {
+        "text": "Le 16 décembre au matin, deux plongeurs du Bâtiment de soutien et d’assistance métropolitain [BSAM] Loire ont été victimes d’un…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-17T13:52:03.065359+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/zenou-20261217.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Un plongeur de la Marine nationale a accidentellement perdu la vie lors d’un entraînement au large de la Corse ».",
+        "credit": "Maître Maxime Zenou – Marine nationale",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/17/un-plongeur-de-la-marine-nationale-a-accidentellement-perdu-la-vie-lors-dun-entrainement-au-large-de-la-corse/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/17/un-plongeur-de-la-marine-nationale-a-accidentellement-perdu-la-vie-lors-dun-entrainement-au-large-de-la-corse/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-17",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/zenou-20261217.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T09:00:49+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Dissuader Poutine : ce que Washington savait en 2021, selon Jake Sullivan",
+      "url": "https://www.revueconflits.com/dissuader-poutine-ce-que-washington-savait-en-2021-selon-jake-sullivan/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Guerre en Ukraine",
+        "Abonné"
+      ],
+      "imageCheckedAt": "2026-12-17T13:52:03.065359+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/kramatorsk-ukraine_web.png",
+        "kind": "article",
+        "alt": "Dissuader Poutine : ce que Washington savait en 2021, selon Jake Sullivan",
+        "credit": "Carte de l'Ukraine et de la position de Kramatorsk. (C) Conflits.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/dissuader-poutine-ce-que-washington-savait-en-2021-selon-jake-sullivan/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/dissuader-poutine-ce-que-washington-savait-en-2021-selon-jake-sullivan/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-17",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/kramatorsk-ukraine_web.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T08:01:01+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Ormuz : un détroit sans véritable échappatoire",
+      "url": "https://www.revueconflits.com/ormuz-un-detroit-sans-veritable-echappatoire/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Économie, énergies et entreprises",
+        "Moyen-Orient",
+        "Abonné",
+        "Energie",
+        "géoéconomie"
+      ],
+      "imageCheckedAt": "2026-12-17T13:52:03.065359+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/conflits-carte_2026-12-13_ormuz-contournements.png",
+        "kind": "article",
+        "alt": "Ormuz : un détroit sans véritable échappatoire",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/ormuz-un-detroit-sans-veritable-echappatoire/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/ormuz-un-detroit-sans-veritable-echappatoire/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-17",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/conflits-carte_2026-12-13_ormuz-contournements.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T07:26:54+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "French Navy Stands Up Flottille 41F, Its First Dedicated Aerial Drone Squadron",
+      "url": "https://www.navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Features",
+        "News",
+        "French Navy",
+        "UAV"
+      ],
+      "sourceExcerpt": {
+        "text": "The French Navy inaugurated Flottille 41F, its first aerial drone squadron, at BAN Hyères on Dec. 15, 2026, to operate…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-17T13:52:03.065359+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/DSC1157NN-767x511.jpg",
+        "kind": "article",
+        "alt": "French Navy Stands Up Flottille 41F",
+        "credit": "Hervé Dermoune / Naval News.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-17",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/DSC1157NN.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T06:21:55+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Allemagne va renforcer ce voisin de la Russie avec sa première brigade étrangère permanente depuis 1945 et celle-ci sera équipée de son…",
+      "url": "https://www.forum-militaire.fr/lallemagne-va-renforcer-ce-voisin-de-la-russie-avec-sa-premiere-brigade-etrangere-permanente-depuis-1945-et-celle-ci-sera-equipee-de-son-nouveau-drone-le-hx-2/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armes / chasse",
+        "drone"
+      ],
+      "sourceExcerpt": {
+        "text": "L’Allemagne franchit une nouvelle étape dans l’équipement de sa première brigade de combat stationnée en permanence à l’étranger. Le constructeur…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T03:00:15+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Industrie : une France puissante ? C’est possible !",
+      "url": "https://www.revueconflits.com/industrie-une-france-puissante-cest-possible/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Économie, énergies et entreprises",
+        "Géopolitique de la France",
+        "Revue Conflits",
+        "Abonné",
+        "Économie",
+        "France",
+        "Industrie"
+      ],
+      "imageCheckedAt": "2026-12-17T13:52:03.065359+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/11/39-SIPA_00607667_000003-scaled-e1796030738852.jpg",
+        "kind": "article",
+        "alt": "Industrie : une France puissante ? C’est possible !",
+        "credit": "Fos-sur-Mer. (C) Pascal Pochar pour Sipa (1010141632)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/industrie-une-france-puissante-cest-possible/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/industrie-une-france-puissante-cest-possible/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-17",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/11/39-SIPA_00607667_000003-scaled-e1796030738852.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T18:32:21+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le Danemark suspend son projet d’acquérir trois nouvelles frégates pour des raisons budgétaires",
+      "url": "https://www.opex360.com/2026/12/16/le-danemark-suspend-son-projet-dacquerir-trois-nouvelles-fregates-pour-des-raisons-budgetaires/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Forces navales",
+        "achat",
+        "Arrowhead 140",
+        "Babcock",
+        "classe Iver Huitfeldt",
+        "Danemark",
+        "FDI",
+        "frégate",
+        "marine royale danoise",
+        "Naval Group",
+        "patrouilleurs arctiques"
+      ],
+      "sourceExcerpt": {
+        "text": "Ces derniers mois, fort du succès obtenu en Suède, le ministère des Armées n’a pas ménagé ses efforts pour convaincre…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-17T13:52:03.065359+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/fregate-iver-huitfeldt-20240403.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le Danemark suspend son projet d’acquérir trois nouvelles frégates pour des raisons budgétaires ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/16/le-danemark-suspend-son-projet-dacquerir-trois-nouvelles-fregates-pour-des-raisons-budgetaires/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/16/le-danemark-suspend-son-projet-dacquerir-trois-nouvelles-fregates-pour-des-raisons-budgetaires/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-17",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/fregate-iver-huitfeldt-20240403.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-12-16",
       "publishedAt": "2026-12-16T17:28:31+00:00",
@@ -325,6 +617,29 @@
     },
     {
       "date": "2026-12-16",
+      "publishedAt": "2026-12-16T06:15:37+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Quatre ans après le départ des soldats français du Mali, la Chine multiplie les livraisons d’armes à Bamako mais c’est surtout la Russie…",
+      "url": "https://www.forum-militaire.fr/quatre-ans-apres-le-depart-des-soldats-francais-du-mali-la-chine-multiplie-les-livraisons-darmes-a-bamako-mais-cest-surtout-la-russie-quelle-devance/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées de terre",
+        "Industrie",
+        "contrat"
+      ],
+      "sourceExcerpt": {
+        "text": "Quatre ans après le retrait des derniers soldats français du Mali, la Chine renforce sa place parmi les principaux fournisseurs…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-16",
       "publishedAt": "2026-12-16T03:00:33+00:00",
       "source": "Revue Conflits",
       "sourceType": "Presse spécialisée",
@@ -427,6 +742,32 @@
         "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/vignette-youtube_maitres-tactique.png",
         "permissionConfirmedAt": "2026-10-11"
       }
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-15T23:00:00+00:00",
+      "source": "Sénat — Défense",
+      "sourceType": "Source officielle",
+      "title": "Accord France - Fidji - Texte n° 52",
+      "url": "https://www.senat.fr/leg/tas26-052.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "imageCheckedAt": "2026-12-17T13:52:03.065359+00:00"
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-15T23:00:00+00:00",
+      "source": "Sénat — Défense",
+      "sourceType": "Source officielle",
+      "title": "Accord France - Moldova (défense) - Texte n° 51",
+      "url": "https://www.senat.fr/leg/tas26-051.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "imageCheckedAt": "2026-12-17T13:52:03.065359+00:00"
     },
     {
       "date": "2026-12-15",
@@ -34167,7 +34508,7 @@
       "imageCheckedAt": "2026-12-16T17:39:02.181855+00:00"
     }
   ],
-  "checkedAt": "2026-12-16T17:38:57.147601+00:00",
+  "checkedAt": "2026-12-17T13:51:35.022837+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -34197,9 +34538,9 @@
       },
       {
         "source": "OpexNews",
-        "ok": true,
+        "ok": false,
         "recentItems": 0,
-        "error": null
+        "error": "The read operation timed out"
       },
       {
         "source": "Forum Militaire",
@@ -34234,18 +34575,18 @@
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 14,
+        "recentItems": 13,
         "error": null
       },
       {
         "source": "Areion — Géopolitique",
         "ok": true,
-        "recentItems": 3,
+        "recentItems": 2,
         "error": null
       }
     ],
-    "newItems": 12,
-    "articleImages": 826,
+    "newItems": 11,
+    "articleImages": 833,
     "duplicateHeadlinesSkipped": 0
   }
 }
