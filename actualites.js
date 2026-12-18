@@ -1,7 +1,327 @@
 window.LDV_NEWS = {
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T11:46:52+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "La Finlande choisit l’obusier israélien ATMOS aux dépens du CAESAr pour moderniser sa défense côtière",
+      "url": "https://www.opex360.com/2026/12/18/la-finlande-choisit-lobusier-israelien-atmos-aux-depens-du-caesar-pour-moderniser-sa-defense-cotiere/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Forces navales",
+        "130 53 TK",
+        "artillerie côtière",
+        "ATMOS",
+        "Caesar",
+        "défense côtière",
+        "Elbit Systems",
+        "Finlande",
+        "marine finlandaise"
+      ],
+      "sourceExcerpt": {
+        "text": "Depuis les années 1980, la marine finlandaise arme des batteries côtières 130 53 TK, dotées chacune d’un canon de 130…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-18T13:28:20.504192+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/atmos-20231205.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « La Finlande choisit l’obusier israélien ATMOS aux dépens du CAESAr pour moderniser sa défense côtière ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/18/la-finlande-choisit-lobusier-israelien-atmos-aux-depens-du-caesar-pour-moderniser-sa-defense-cotiere/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/18/la-finlande-choisit-lobusier-israelien-atmos-aux-depens-du-caesar-pour-moderniser-sa-defense-cotiere/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-18",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/atmos-20231205.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T11:04:23+00:00",
+      "source": "Forces Operations Blog",
+      "sourceType": "Presse spécialisée",
+      "title": "SAMP/T NG supplémentaires et projet de localisation pour le Danemark",
+      "url": "https://forcesoperations.com/samp-t-ng-supplementaires-et-projet-de-localisation-pour-le-danemark/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forces Operations Blog. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualités",
+        "Danemark",
+        "défense sol-air",
+        "Eurosam",
+        "SAMP/T NG"
+      ],
+      "sourceExcerpt": {
+        "text": "Le Danemark va s'offrir des systèmes SAMP/T NG supplémentaires, a annoncé son ministère de la Défense en marge d'une visite…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-18T13:28:20.504192+00:00",
+      "image": {
+        "src": "https://forcesoperations.com/wp-content/uploads/2026/03/Un-contrat-SAMPT-NG-imminent-au-Danemark_001-394x218.png",
+        "kind": "article",
+        "alt": "Image principale de l’article « SAMP/T NG supplémentaires et projet de localisation pour le Danemark ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://forcesoperations.com/samp-t-ng-supplementaires-et-projet-de-localisation-pour-le-danemark/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://forcesoperations.com/samp-t-ng-supplementaires-et-projet-de-localisation-pour-le-danemark/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-18",
+        "assetUrl": "https://forcesoperations.com/wp-content/uploads/2026/03/Un-contrat-SAMPT-NG-imminent-au-Danemark_001-394x218.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T09:40:39+00:00",
+      "source": "Areion — Géopolitique",
+      "sourceType": "Presse spécialisée",
+      "title": "Face à une Corée du Nord qui s’aguerrit, le désarroi des puissances régionales ?",
+      "url": "https://www.areion24.news/2026/12/18/face-a-une-coree-du-nord-qui-saguerrit-le-desarroi-des-puissances-regionales/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Areion — Géopolitique. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Magazine Diplomatie"
+      ],
+      "themes": [
+        "Géopolitique"
+      ],
+      "sourceExcerpt": {
+        "text": "Des milliers de soldats nord-coréens et de nombreuses munitions ont été déployés par Pyongyang sur le front ukrainien aux côtés…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-18T13:28:20.504192+00:00",
+      "image": {
+        "src": "https://www.areion24.news/wp-content/uploads/2026/12/shutterstock_1385497739-scaled.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Face à une Corée du Nord qui s’aguerrit, le désarroi des puissances régionales ? ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.areion24.news/2026/12/18/face-a-une-coree-du-nord-qui-saguerrit-le-desarroi-des-puissances-regionales/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.areion24.news/2026/12/18/face-a-une-coree-du-nord-qui-saguerrit-le-desarroi-des-puissances-regionales/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-18",
+        "assetUrl": "https://www.areion24.news/wp-content/uploads/2026/12/shutterstock_1385497739-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T09:16:56+00:00",
+      "source": "Areion — Géopolitique",
+      "sourceType": "Presse spécialisée",
+      "title": "Vers l’Homo sapiens 2.0 : à quel prix, pour quels risques ?",
+      "url": "https://www.areion24.news/2026/12/18/vers-lhomo-sapiens-2-0-a-quel-prix-pour-quels-risques/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Areion — Géopolitique. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Magazine Diplomatie"
+      ],
+      "themes": [
+        "Géopolitique"
+      ],
+      "sourceExcerpt": {
+        "text": "Nous avons pu observer ces derniers temps qu’il y avait un certain nombre de spécialistes de l’intelligence artificielle (IA) qui…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-18T13:28:20.504192+00:00",
+      "image": {
+        "src": "https://www.areion24.news/wp-content/uploads/2026/12/shutterstock_2749321107.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Vers l’Homo sapiens 2.0 : à quel prix, pour quels risques ? ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.areion24.news/2026/12/18/vers-lhomo-sapiens-2-0-a-quel-prix-pour-quels-risques/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.areion24.news/2026/12/18/vers-lhomo-sapiens-2-0-a-quel-prix-pour-quels-risques/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-18",
+        "assetUrl": "https://www.areion24.news/wp-content/uploads/2026/12/shutterstock_2749321107.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T08:57:45+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target",
+      "url": "https://www.navalnews.com/naval-news/2026/12/japan-vls-nuclear-powered-submarines-jmsdf-fleet-cut/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Japan",
+        "JMSDF",
+        "Submarine"
+      ],
+      "sourceExcerpt": {
+        "text": "Japan’s 2026 Defense Buildup Program cuts the JMSDF surface fleet target to 46 and weighs nuclear-powered submarines. Three VLS boats…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-18T13:28:20.504192+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/09/JMSDF-Next-Gen-Submarine-VLS-767x613.jpg",
+        "kind": "article",
+        "alt": "Japan to Build VLS Submarines",
+        "credit": "Japan to Build VLS Submarines",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/japan-vls-nuclear-powered-submarines-jmsdf-fleet-cut/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/japan-vls-nuclear-powered-submarines-jmsdf-fleet-cut/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-18",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/09/JMSDF-Next-Gen-Submarine-VLS.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T06:32:01+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Après l’abandon de l’Allemagne, la « guerre des intercepteurs » s’intensifie en Europe entre 2 projets concurrents : HYDIS contre HYDEF",
+      "url": "https://www.forum-militaire.fr/apres-labandon-de-lallemagne-la-guerre-des-intercepteurs-sintensifie-en-europe-entre-2-projets-europeens-hydis-contre-hydef/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armes / chasse",
+        "missile"
+      ],
+      "sourceExcerpt": {
+        "text": "Le missilier MBDA a annoncé le 16 décembre 2026 la sélection de son consortium HYDIS2dp par la Commission européenne, dans…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T03:00:36+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Bac à part, crises en commun : la France et l’Espagne à l’épreuve de l’école",
+      "url": "https://www.revueconflits.com/bac-a-part-crises-en-commun-la-france-et-lespagne-a-lepreuve-de-lecole/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Abonné",
+        "Éducation",
+        "Espagne"
+      ],
+      "imageCheckedAt": "2026-12-18T13:28:20.504192+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/Manifestations-pour-lavenir-et-les-droits.png",
+        "kind": "article",
+        "alt": "Bac à part, crises en commun : la France et l’Espagne à l’épreuve de l’école",
+        "credit": "À gauche : Nael Chahine - SIPA (2610250509). À droite : Aaron Heredia - ZUMA (60250832000018).",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/bac-a-part-crises-en-commun-la-france-et-lespagne-a-lepreuve-de-lecole/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/bac-a-part-crises-en-commun-la-france-et-lespagne-a-lepreuve-de-lecole/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-18",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/Manifestations-pour-lavenir-et-les-droits.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T03:00:23+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Livres – 18 décembre",
+      "url": "https://www.revueconflits.com/livres-18-decembre/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Livres",
+        "Abonné",
+        "Livre"
+      ],
+      "imageCheckedAt": "2026-12-18T13:28:20.504192+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2024/10/conflits-lecteur-scaled-e1737970920644.jpg",
+        "kind": "article",
+        "alt": "Livres – 18 décembre",
+        "credit": "(C) Conflits.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/livres-18-decembre/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/livres-18-decembre/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-18",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2024/10/conflits-lecteur-scaled-e1737970920644.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T02:36:14+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Podcast – Cameroun : les défis d’un pays africain",
+      "url": "https://www.revueconflits.com/podcast-cameroun-les-defis-dun-pays-africain/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Podcasts",
+        "Podcasts Afrique",
+        "Revue Conflits",
+        "Cameroun"
+      ],
+      "imageCheckedAt": "2026-12-18T13:28:20.504192+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2020/07/SIPA_00890187_000016-scaled.jpg",
+        "kind": "article",
+        "alt": "Podcast – Cameroun : les défis d’un pays africain",
+        "credit": "© Mario FOURMY/SIPA Numéro de reportage : 00890187_000016",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/podcast-cameroun-les-defis-dun-pays-africain/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/podcast-cameroun-les-defis-dun-pays-africain/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-18",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2020/07/SIPA_00890187_000016-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-12-17",
       "publishedAt": "2026-12-17T18:41:19+00:00",
@@ -197,6 +517,52 @@ window.LDV_NEWS = {
         "rightsUrl": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-november-2026",
         "evidence": "official-editorial-lead",
         "checkedAt": "2026-12-17"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T15:16:14+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le ministère des Armées a commandé le développement et la production d’une nouvelle version du missile de croisière SCALP",
+      "url": "https://www.opex360.com/2026/12/17/le-ministere-des-armees-a-commande-le-developpement-et-la-production-dune-nouvelle-version-du-missile-de-croisiere-scalp/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "DGA",
+        "Forces aériennes",
+        "Industrie",
+        "aAE",
+        "contrat",
+        "Marine Nationale",
+        "MBDA",
+        "missile de croisière",
+        "Occar",
+        "Rafale F4",
+        "Scalp",
+        "SCALP MK II"
+      ],
+      "sourceExcerpt": {
+        "text": "Confiée à MBDA en 2017, la rénovation à mi-vie des missiles de croisière air-sol SCALP [Système de croisière autonome à…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-18T13:28:20.504192+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/topaze-scalp-20260129.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le ministère des Armées a commandé le développement et la production d’une nouvelle version du missile de croisière SCALP ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/17/le-ministere-des-armees-a-commande-le-developpement-et-la-production-dune-nouvelle-version-du-missile-de-croisiere-scalp/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/17/le-ministere-des-armees-a-commande-le-developpement-et-la-production-dune-nouvelle-version-du-missile-de-croisiere-scalp/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-18",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/topaze-scalp-20260129.jpg",
+        "permissionConfirmedAt": "2026-10-11"
       }
     },
     {
@@ -860,6 +1226,44 @@ window.LDV_NEWS = {
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-16",
         "assetUrl": "https://www.opex360.com/wp-content/uploads/fas-20261216.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T13:09:54+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Peruvian Navy Commissions Two New BALOG Landing Support Ships",
+      "url": "https://www.navalnews.com/naval-news/2026/12/peruvian-navy-commissions-balog-landing-support-ships/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "HD HHI",
+        "Peruvian Navy",
+        "SIMA Peru"
+      ],
+      "sourceExcerpt": {
+        "text": "The Peruvian Navy has commissioned two new BALOG landing support ships, BAP Chimbote (AAL-159) and BAP Talara (AAL-160), built by…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-18T13:28:20.504192+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/BALOG-commission-768x511.jpg",
+        "kind": "article",
+        "alt": "Peruvian Navy Commissions Two New BALOG Landing Support Ships",
+        "credit": "The Peruvian Navy commissioned two 1,650-ton landing support ships on December 14, 2026. Peruvian Navy photo.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/peruvian-navy-commissions-balog-landing-support-ships/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/peruvian-navy-commissions-balog-landing-support-ships/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-18",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/BALOG-commission.jpg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -34847,7 +35251,7 @@ window.LDV_NEWS = {
       "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
     }
   ],
-  "checkedAt": "2026-12-17T20:51:07.280598+00:00",
+  "checkedAt": "2026-12-18T13:28:15.206056+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -34866,7 +35270,7 @@ window.LDV_NEWS = {
       {
         "source": "Ministère britannique de la Défense",
         "ok": true,
-        "recentItems": 2,
+        "recentItems": 1,
         "error": null
       },
       {
@@ -34896,13 +35300,13 @@ window.LDV_NEWS = {
       {
         "source": "Blablachars",
         "ok": true,
-        "recentItems": 2,
+        "recentItems": 1,
         "error": null
       },
       {
         "source": "Forces Operations Blog",
         "ok": true,
-        "recentItems": 4,
+        "recentItems": 5,
         "error": null
       },
       {
@@ -34920,12 +35324,12 @@ window.LDV_NEWS = {
       {
         "source": "Areion — Géopolitique",
         "ok": true,
-        "recentItems": 3,
+        "recentItems": 5,
         "error": null
       }
     ],
-    "newItems": 9,
-    "articleImages": 841,
+    "newItems": 11,
+    "articleImages": 851,
     "duplicateHeadlinesSkipped": 0
   }
 };

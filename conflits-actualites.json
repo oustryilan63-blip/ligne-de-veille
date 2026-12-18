@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-17T20:51:07.280598+00:00",
+  "checkedAt": "2026-12-18T13:28:15.206056+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -16,7 +16,7 @@
   },
   "topics": {
     "ukraine-guerre-enjeux": {
-      "changedAt": "2026-12-15T02:54:11.712963+00:00",
+      "changedAt": "2026-12-18T13:28:15.206056+00:00",
       "items": [
         {
           "title": "La France promet sa première unité de robots de combat pour 2027, en Ukraine un robot ravitailleur a déjà roulé seul sur plus de 18…",
@@ -33,27 +33,11 @@
           "sourceType": "Source officielle",
           "publishedAt": "2026-12-06T17:13:50+00:00",
           "language": "en"
-        },
-        {
-          "title": "Géopolitique de l’Ukraine : entretien avec Mickaël Levystone",
-          "url": "https://www.revueconflits.com/geopolitique-de-lukraine-entretien-avec-mickael-levystone/",
-          "source": "Revue Conflits",
-          "sourceType": "Presse spécialisée",
-          "publishedAt": "2026-12-04T03:00:07+00:00",
-          "language": "fr"
-        },
-        {
-          "title": "Géopolitique de l’Ukraine : entretien avec Michaël Levystone",
-          "url": "https://www.revueconflits.com/geopolitique-de-lukraine-entretien-avec-michael-levystone/",
-          "source": "Revue Conflits",
-          "sourceType": "Presse spécialisée",
-          "publishedAt": "2026-12-04T03:00:07+00:00",
-          "language": "fr"
         }
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-17T20:51:20.418921+00:00",
+        "checkedAt": "2026-12-18T13:28:23.070842+00:00",
         "updatedAt": "2026-12-16T17:39:12.448675+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -108,7 +92,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-17T20:51:20.418921+00:00",
+        "checkedAt": "2026-12-18T13:28:23.070842+00:00",
         "updatedAt": "2026-12-16T17:39:12.448675+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -142,8 +126,16 @@
       }
     },
     "moyen-orient-conflits": {
-      "changedAt": "2026-12-17T20:51:07.280598+00:00",
+      "changedAt": "2026-12-18T13:28:15.206056+00:00",
       "items": [
+        {
+          "title": "La Finlande choisit l’obusier israélien ATMOS aux dépens du CAESAr pour moderniser sa défense côtière",
+          "url": "https://www.opex360.com/2026/12/18/la-finlande-choisit-lobusier-israelien-atmos-aux-depens-du-caesar-pour-moderniser-sa-defense-cotiere/",
+          "source": "Zone Militaire — Opex360",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-12-18T11:46:52+00:00",
+          "language": "fr"
+        },
         {
           "title": "L’Allemagne passe une grosse commande de missiles israéliens Extra pour le système d’artillerie EuroPULS",
           "url": "https://www.opex360.com/2026/12/17/lallemagne-passe-une-grosse-commande-de-missiles-israeliens-extra-pour-le-systeme-dartillerie-europuls/",
@@ -171,33 +163,33 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-17T20:51:20.418921+00:00",
-        "updatedAt": "2026-12-17T20:51:20.418921+00:00",
+        "checkedAt": "2026-12-18T13:28:23.070842+00:00",
+        "updatedAt": "2026-12-18T13:28:23.070842+00:00",
         "status": "updated",
         "paragraphs": [
           {
-            "title": "Israël : les premiers jours agités du gouvernement Eisenkot",
-            "text": "Une semaine après le vote de confiance qui a mis fin au règne de Benjamin Netanyahu, Gadi Eisenkot et son équipe sont désormais aux manettes en Israël. Guerre à Gaza, colonisation, diplomatie : France 24 fait le point sur les débuts du nouveau gouvernement israélien, qui fait face aux attaques d’une extrême droite revancharde.",
+            "title": "Expulsion par Israël de Salah Hamouri : un juge français enquête pour \"déportation\"",
+            "text": "Une enquête a été ouverte par un juge d'instruction français sur l'expulsion de l'avocat et militant Salah Hamouri, renvoyé d'Israël vers la France en 2022. Il enquête pour \"déportation\", un \"crime de guerre\" selon le code pénal.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261217-isra%C3%ABl-les-premiers-jours-agit%C3%A9s-du-gouvernement-eisenkot",
-            "publishedAt": "2026-12-17T16:43:29+00:00"
+            "url": "https://www.france24.com/fr/moyen-orient/20261218-expulsion-militant-avocat-salah-hamouri-juge-fran%C3%A7ais-enqu%C3%AAte-isra%C3%ABl-pour-crime-guerre",
+            "publishedAt": "2026-12-18T13:01:56+00:00"
           },
           {
-            "title": "Yémen : un million de civils pris au piège dans Taëz assiégée",
-            "text": "Le chef des droits de l'homme de l'ONU a averti jeudi que la situation des civils pris au piège à Taëz, ville assiégée du Yémen, atteignait un point critique. Coupeés des approvisionnements essentiels et exposées aux hostilités, un million de personnes voient leur survie de plus en plus menacée.",
+            "title": "Israël : Jean-Noël Barrot va rencontrer le nouveau chef de la diplomatie israélienne",
+            "text": "Le ministre français des Affaires étrangères, Jean-Noël Barrot, rencontrera dimanche en Israël son homologue Yaïr Lapid, a annoncé vendredi le ministère israélien. Une première visite diplomatique entre les deux pays depuis l'investiture du gouvernement de Gadi Eisenkot.",
+            "truncated": false,
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/moyen-orient/20261218-isra%C3%ABl-jean-no%C3%ABl-barrot-france-va-rencontrer-nouveau-chef-diplomatie-ya%C3%AFr-lapid-gadi-eisenkot",
+            "publishedAt": "2026-12-18T10:10:21+00:00"
+          },
+          {
+            "title": "Golan syrien : la mort de quatre Casques bleus ravive les tensions autour de la présence militaire israélienne",
+            "text": "Au lendemain de la mort de quatre soldats de la paix népalais sous les tirs de l’armée israélienne, le Conseil de sécurité de l’ONU a reconduit à l’unanimité, jeudi, le mandat de sa mission sur le plateau du Golan syrien. Depuis la chute du régime de Bachar Al-Assad, il y a deux ans, la présence militaire israélienne dans la zone tampon entrave le travail des Casques bleus et suscite les protestations de Damas.",
             "truncated": false,
             "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160030",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160035",
             "publishedAt": "2026-12-17T12:00:00+00:00"
-          },
-          {
-            "title": "En Syrie, quatre Casques bleus népalais tués dans une frappe \"accidentelle\" israélienne",
-            "text": "Israël a annoncé, mercredi, la mort de quatre Casques bleus népalais de l'ONU dans un tir accidentel ayant touché une installation des Nations unies dans le sud de la Syrie. Le Premier ministre israélien, Gadi Eisenkot, a dit exprimer \"ses profonds regrets\" et l'armée israélienne a annoncé l'ouverture d'une enquête.",
-            "truncated": false,
-            "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261216-en-syrie-deux-casques-bleus-n%C3%A9palais-tu%C3%A9s-dans-une-frappe-accidentelle-isra%C3%A9lienne",
-            "publishedAt": "2026-12-16T16:20:05+00:00"
           }
         ],
         "sources": [
