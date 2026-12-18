@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-18T13:28:15.206056+00:00",
+  "checkedAt": "2026-12-18T20:51:43.194771+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -37,9 +37,9 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-18T13:28:23.070842+00:00",
+        "checkedAt": "2026-12-18T20:52:01.250951+00:00",
         "updatedAt": "2026-12-16T17:39:12.448675+00:00",
-        "status": "unchanged",
+        "status": "retained",
         "paragraphs": [
           {
             "title": "Ukraine occupée : des enquêteurs de l'ONU accusent Moscou de persécuter les enfants",
@@ -61,7 +61,7 @@
         "sources": [
           {
             "source": "ONU Info",
-            "ok": true
+            "ok": false
           },
           {
             "source": "France 24",
@@ -71,8 +71,16 @@
       }
     },
     "taiwan-detroit-tensions": {
-      "changedAt": "2026-12-16T02:41:12.192535+00:00",
+      "changedAt": "2026-12-18T20:51:43.194771+00:00",
       "items": [
+        {
+          "title": "Taiwan: China’s options, and the reasons that might hold Beijing back",
+          "url": "https://www.revueconflits.com/taiwan-chinas-options-and-the-reasons-that-might-hold-beijing-back/",
+          "source": "Revue Conflits",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-12-18T14:30:09+00:00",
+          "language": "en"
+        },
         {
           "title": "Taïwan, un poisson rouge en mer de Chine ?",
           "url": "https://www.revueconflits.com/taiwan-un-poisson-rouge-en-mer-de-chine/",
@@ -92,7 +100,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-18T13:28:23.070842+00:00",
+        "checkedAt": "2026-12-18T20:52:01.250951+00:00",
         "updatedAt": "2026-12-16T17:39:12.448675+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -163,39 +171,31 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-18T13:28:23.070842+00:00",
-        "updatedAt": "2026-12-18T13:28:23.070842+00:00",
+        "checkedAt": "2026-12-18T20:52:01.250951+00:00",
+        "updatedAt": "2026-12-18T20:52:01.250951+00:00",
         "status": "updated",
         "paragraphs": [
           {
-            "title": "Expulsion par Israël de Salah Hamouri : un juge français enquête pour \"déportation\"",
-            "text": "Une enquête a été ouverte par un juge d'instruction français sur l'expulsion de l'avocat et militant Salah Hamouri, renvoyé d'Israël vers la France en 2022. Il enquête pour \"déportation\", un \"crime de guerre\" selon le code pénal.",
+            "title": "Liban : la Finul autorisée à poursuivre certaines de ses missions en 2027",
+            "text": "Le Conseil de sécurité de l'ONU a voté vendredi en faveur de l'adoption d'une résolution rédigée par la France concernant le retrait des forces de maintien de la paix de la Finul du Liban. Le mandat de ces Casques bleus postés dans le sud du pays, où Israël occupe une bande frontalière, devait prendre fin le 31 décembre.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261218-expulsion-militant-avocat-salah-hamouri-juge-fran%C3%A7ais-enqu%C3%AAte-isra%C3%ABl-pour-crime-guerre",
-            "publishedAt": "2026-12-18T13:01:56+00:00"
+            "url": "https://www.france24.com/fr/moyen-orient/20261218-liban-finul-autoris%C3%A9e-poursuivre-certaines-missions-2027-onu-r%C3%A9solution-france",
+            "publishedAt": "2026-12-18T18:08:15+00:00"
           },
           {
-            "title": "Israël : Jean-Noël Barrot va rencontrer le nouveau chef de la diplomatie israélienne",
-            "text": "Le ministre français des Affaires étrangères, Jean-Noël Barrot, rencontrera dimanche en Israël son homologue Yaïr Lapid, a annoncé vendredi le ministère israélien. Une première visite diplomatique entre les deux pays depuis l'investiture du gouvernement de Gadi Eisenkot.",
+            "title": "Yémen : les Houthis asphyxient Taëz… et utilisent des influenceurs pour le nier",
+            "text": "Dans la ville de Taëz assiégée depuis 2015 par les rebelles houthis, la situation s’est aggravée ces dernières semaines. Depuis septembre 2026, le mouvement pro-iranien a renforcé l’encerclement de la troisième ville de pays et pris le contrôle complet des voies qui lui permettaient de s’approvisionner, la plongeant dans une crise humanitaire que décrit notre Observateur.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261218-isra%C3%ABl-jean-no%C3%ABl-barrot-france-va-rencontrer-nouveau-chef-diplomatie-ya%C3%AFr-lapid-gadi-eisenkot",
-            "publishedAt": "2026-12-18T10:10:21+00:00"
-          },
-          {
-            "title": "Golan syrien : la mort de quatre Casques bleus ravive les tensions autour de la présence militaire israélienne",
-            "text": "Au lendemain de la mort de quatre soldats de la paix népalais sous les tirs de l’armée israélienne, le Conseil de sécurité de l’ONU a reconduit à l’unanimité, jeudi, le mandat de sa mission sur le plateau du Golan syrien. Depuis la chute du régime de Bachar Al-Assad, il y a deux ans, la présence militaire israélienne dans la zone tampon entrave le travail des Casques bleus et suscite les protestations de Damas.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160035",
-            "publishedAt": "2026-12-17T12:00:00+00:00"
+            "url": "https://www.france24.com/fr/%C3%A9missions/les-observateurs/20261218-yemen-houthis-asphyxient-ta%C3%ABz-blocus-humanitaire-influenceurs",
+            "publishedAt": "2026-12-18T15:59:17+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": true
+            "ok": false
           },
           {
             "source": "France 24",

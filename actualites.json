@@ -4,6 +4,315 @@
   "items": [
     {
       "date": "2026-12-18",
+      "publishedAt": "2026-12-18T19:47:39+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Allemagne valide l’achat de 75 chars Leopard 2 neufs de plus et en attend désormais 198, la France n’a reçu aucun char neuf depuis 2007…",
+      "url": "https://www.forum-militaire.fr/lallemagne-valide-lachat-de-75-chars-leopard-2-neufs-de-plus-et-en-attend-desormais-198-la-france-na-recu-aucun-char-neuf-depuis-2007-et-renove-ses-leclerc/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Armées de terre",
+        "Industrie",
+        "char",
+        "contrat",
+        "France"
+      ],
+      "sourceExcerpt": {
+        "text": "La commission du budget du Bundestag a approuvé le 16 décembre l’achat de 75 chars Leopard 2 A8 supplémentaires, ce…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T19:42:19+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "U.S. Navy Receives Virginia-Class Submarine Arkansas (SSN 800)",
+      "url": "https://www.navalnews.com/naval-news/2026/12/hii-delivers-uss-arkansas-ssn-800-us-navy/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "HII",
+        "SSN",
+        "Virginia-class"
+      ],
+      "sourceExcerpt": {
+        "text": "HII’s Newport News Shipbuilding (NNS) delivered the Virginia-class fast-attack submarine Arkansas (SSN 800) to the U.S. Navy on Dec. 18,…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/uss-arkansas-ssn-800-virginia-class-submarine-delivered-768x512.jpg",
+        "kind": "article",
+        "alt": "U.S. Navy Receives Virginia-Class Submarine Arkansas (SSN 800)",
+        "credit": "Ashley Cowan/HII).",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/hii-delivers-uss-arkansas-ssn-800-us-navy/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/hii-delivers-uss-arkansas-ssn-800-us-navy/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-18",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/uss-arkansas-ssn-800-virginia-class-submarine-delivered-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T18:42:50+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "L’armée de l’Air & de l’Espace a enfin reçu son troisième avion léger de renseignement VADOR",
+      "url": "https://www.opex360.com/2026/12/18/larmee-de-lair-de-lespace-a-enfin-recu-son-troisieme-avion-leger-de-renseignement-vador/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces aériennes",
+        "Renseignement",
+        "33e ESRA",
+        "4/33 Périgord",
+        "aAE",
+        "ALSR",
+        "armée de l'Air & de l'Espace",
+        "Cognac",
+        "livraison",
+        "VADOR"
+      ],
+      "sourceExcerpt": {
+        "text": "En 2016, conformément à la Loi de programmation militaire [LPM] 2014-19, la Direction générale de l’armement [DGA] commanda trois Avions…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/vador-20261218.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « L’armée de l’Air & de l’Espace a enfin reçu son troisième avion léger de renseignement VADOR ».",
+        "credit": "AAE",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/18/larmee-de-lair-de-lespace-a-enfin-recu-son-troisieme-avion-leger-de-renseignement-vador/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/18/larmee-de-lair-de-lespace-a-enfin-recu-son-troisieme-avion-leger-de-renseignement-vador/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-18",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/vador-20261218.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T17:23:01+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "La France et la Belgique ont établi un «cadre de coopération bilatérale» pour la dissuasion nucléaire avancée",
+      "url": "https://www.opex360.com/2026/12/18/la-france-et-la-belgique-ont-etabli-un-cadre-de-cooperation-bilaterale-pour-la-dissuasion-nucleaire-avancee/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Dissuasion",
+        "Belgique",
+        "coopération",
+        "dialogue stratégique",
+        "dissuasion avancée",
+        "France",
+        "mission nucléaire",
+        "Otan"
+      ],
+      "sourceExcerpt": {
+        "text": "Récemment validé par la commission des achats militaires de la Chambre des représentants, le projet visant à commander onze chasseurs-bombardiers…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/f35-belgique-20250414.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « La France et la Belgique ont établi un «cadre de coopération bilatérale» pour la dissuasion nucléaire avancée ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/18/la-france-et-la-belgique-ont-etabli-un-cadre-de-cooperation-bilaterale-pour-la-dissuasion-nucleaire-avancee/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/18/la-france-et-la-belgique-ont-etabli-un-cadre-de-cooperation-bilaterale-pour-la-dissuasion-nucleaire-avancee/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-18",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/f35-belgique-20250414.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T17:12:16+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Fincantieri Wins $1.2 Billion Contract for U.S. Navy Landing Ships",
+      "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-us-navy-mcclung-class-landing-ships/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Fincantieri",
+        "Fincantieri Marinette Marine",
+        "LSM",
+        "US Navy"
+      ],
+      "sourceExcerpt": {
+        "text": "Fincantieri, through its U.S. subsidiary Fincantieri Marine Group, has been selected as lead shipyard for the U.S. Navy’s Landing Ship…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/us-navy-mcclung-class-lsm-fincantieri-landing-ship-767x363.png",
+        "kind": "article",
+        "alt": "Fincantieri Wins $1.2 Billion Contract for U.S. Navy Landing Ships",
+        "credit": "Illustration of McKlung-class landing ship / LSM (Fincantieri image)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/fincantieri-us-navy-mcclung-class-landing-ships/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/fincantieri-us-navy-mcclung-class-landing-ships/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-18",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/us-navy-mcclung-class-lsm-fincantieri-landing-ship.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T14:45:38+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Bonne nouvelle pour la France et l’Italie : le Danemark étend sa commande initiale de 1,47 milliard d’euros pour le système de défense…",
+      "url": "https://www.forum-militaire.fr/bonne-nouvelle-pour-la-france-et-litalie-le-danemark-etend-sa-commande-initiale-de-147-milliard-deuros-pour-le-systeme-de-defense-aerienne-samp-t-ng/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armes / chasse",
+        "contrat",
+        "France",
+        "missile"
+      ],
+      "sourceExcerpt": {
+        "text": "Quelques mois seulement après avoir préféré le système franco-italien SAMP/T NG au Patriot américain, le Danemark renforce son engagement auprès…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T14:30:09+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Taiwan: China’s options, and the reasons that might hold Beijing back",
+      "url": "https://www.revueconflits.com/taiwan-chinas-options-and-the-reasons-that-might-hold-beijing-back/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Conflits in English",
+        "Abonné"
+      ],
+      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2021/11/16-Taiwan-Page-2.jpg",
+        "kind": "article",
+        "alt": "Taiwan: China’s options, and the reasons that might hold Beijing back",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/taiwan-chinas-options-and-the-reasons-that-might-hold-beijing-back/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/taiwan-chinas-options-and-the-reasons-that-might-hold-beijing-back/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-18",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2021/11/16-Taiwan-Page-2.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T14:27:14+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "The fortress of the Donbass: the last lock before Kharkiv",
+      "url": "https://www.revueconflits.com/the-fortress-of-the-donbass-the-last-lock-before-kharkiv/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Conflits in English",
+        "Abonné"
+      ],
+      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/11/1154100-scaled.jpg",
+        "kind": "article",
+        "alt": "The fortress of the Donbass: the last lock before Kharkiv",
+        "credit": "Un soldat ukrainien à Sloviansk, novembre 2026. Photo : Murray Wegeler.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/the-fortress-of-the-donbass-the-last-lock-before-kharkiv/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/the-fortress-of-the-donbass-the-last-lock-before-kharkiv/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-18",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/11/1154100-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T14:24:42+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "« Vive le Québec libre »: not a phrase of the past but a project for the future",
+      "url": "https://www.revueconflits.com/vive-le-quebec-libre-not-a-phrase-of-the-past-but-a-project-for-the-future/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Conflits in English",
+        "Abonné"
+      ],
+      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2020/06/drapeau-quebec-francophonie.jpg",
+        "kind": "article",
+        "alt": "« Vive le Québec libre »: not a phrase of the past but a project for the future",
+        "credit": "Drapeau québécois © Unsplash",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/vive-le-quebec-libre-not-a-phrase-of-the-past-but-a-project-for-the-future/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/vive-le-quebec-libre-not-a-phrase-of-the-past-but-a-project-for-the-future/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-18",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2020/06/drapeau-quebec-francophonie.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-18",
       "publishedAt": "2026-12-18T11:46:52+00:00",
       "source": "Zone Militaire — Opex360",
       "sourceType": "Presse spécialisée",
@@ -1497,7 +1806,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-17T13:52:03.065359+00:00"
+      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
     },
     {
       "date": "2026-12-16",
@@ -1510,7 +1819,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-17T13:52:03.065359+00:00"
+      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
     },
     {
       "date": "2026-12-15",
@@ -3764,7 +4073,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
+      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
     },
     {
       "date": "2026-12-10",
@@ -3777,7 +4086,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
+      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
     },
     {
       "date": "2026-12-09",
@@ -4244,7 +4553,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
+      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
     },
     {
       "date": "2026-12-09",
@@ -4257,7 +4566,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
+      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
     },
     {
       "date": "2026-12-08",
@@ -7323,7 +7632,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
+      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
     },
     {
       "date": "2026-12-02",
@@ -7336,7 +7645,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
+      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
     },
     {
       "date": "2026-12-01",
@@ -10802,7 +11111,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
+      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
     },
     {
       "date": "2026-11-23",
@@ -12170,7 +12479,7 @@
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
+      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
     },
     {
       "date": "2026-11-20",
@@ -27294,7 +27603,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
+      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
     },
     {
       "date": "2026-10-23",
@@ -27307,7 +27616,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
+      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
     },
     {
       "date": "2026-10-22",
@@ -27931,7 +28240,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
+      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
     },
     {
       "date": "2026-10-21",
@@ -35034,7 +35343,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
+      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
     },
     {
       "date": "2026-10-07",
@@ -35248,10 +35557,10 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-17T20:51:11.530150+00:00"
+      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
     }
   ],
-  "checkedAt": "2026-12-18T13:28:15.206056+00:00",
+  "checkedAt": "2026-12-18T20:51:43.194771+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -35288,7 +35597,7 @@
       {
         "source": "Forum Militaire",
         "ok": true,
-        "recentItems": 15,
+        "recentItems": 16,
         "error": null
       },
       {
@@ -35318,7 +35627,7 @@
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 11,
+        "recentItems": 10,
         "error": null
       },
       {
@@ -35328,8 +35637,8 @@
         "error": null
       }
     ],
-    "newItems": 11,
-    "articleImages": 851,
+    "newItems": 9,
+    "articleImages": 858,
     "duplicateHeadlinesSkipped": 0
   }
 }
