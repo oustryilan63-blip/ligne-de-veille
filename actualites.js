@@ -4,6 +4,112 @@ window.LDV_NEWS = {
   "items": [
     {
       "date": "2026-12-19",
+      "publishedAt": "2026-12-19T14:32:13+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Berlin officialise l’acquisition de 50 % du groupe franco-allemand KNDS",
+      "url": "https://www.opex360.com/2026/12/19/berlin-officialise-lacquisition-de-50-du-groupe-franco-allemand-knds/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces terrestres",
+        "Industrie",
+        "actionnariat",
+        "Allemagne",
+        "armement terrestre",
+        "capital",
+        "France",
+        "gouvernance",
+        "KNDS",
+        "participation"
+      ],
+      "sourceExcerpt": {
+        "text": "L’introduction en Bourse de KNDS attendra, malgré l’accord trouvé en juin dernier par Paris et Berlin sur la «gouvernance et…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-19T19:58:37.049957+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/embt-2-20220904.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Berlin officialise l’acquisition de 50 % du groupe franco-allemand KNDS ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/19/berlin-officialise-lacquisition-de-50-du-groupe-franco-allemand-knds/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/19/berlin-officialise-lacquisition-de-50-du-groupe-franco-allemand-knds/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-19",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/embt-2-20220904.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T14:12:13+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Canada Names Second Joint Support Ship, Future HMCS Preserver",
+      "url": "https://www.navalnews.com/naval-news/2026/12/canada-names-second-jss-future-hmcs-preserver/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "JSS",
+        "Royal Canadian Navy",
+        "Seaspan Shipyards"
+      ],
+      "sourceExcerpt": {
+        "text": "Seaspan named the Royal Canadian Navy's second Protecteur-class JSS, future HMCS Preserver, on Dec. 18, 2026. Delivery is expected in…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-19T19:58:37.049957+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/Canada-Names-Second-Joint-Support-Ship-Future-HMCS-Preserver-768x479.jpg",
+        "kind": "article",
+        "alt": "Royal Canadian Navy future HMCS Preserver (521) being transferred onto the Seaspan Careen floating drydock at Seaspan's Vancouver Shipyards ahead of launch, with the Vancouver skyline across the harbour.",
+        "credit": "Seaspan)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/canada-names-second-jss-future-hmcs-preserver/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/canada-names-second-jss-future-hmcs-preserver/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-19",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/Canada-Names-Second-Joint-Support-Ship-Future-HMCS-Preserver-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T14:09:52+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Le F-22 américain n’est prêt à voler que 32 % du temps contre 75 % visés, aux États-Unis 41 avions militaires sur 53 ratent leur objectif…",
+      "url": "https://www.forum-militaire.fr/le-f-22-americain-nest-pret-a-voler-que-32-du-temps-contre-75-vises-aux-etats-unis-41-avions-militaires-sur-53-ratent-leur-objectif-depuis-dix-ans/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Armées de l'air",
+        "avion",
+        "drone"
+      ],
+      "sourceExcerpt": {
+        "text": "Le chasseur F-22 et 40 autres appareils militaires américains n’ont jamais atteint leur objectif de disponibilité en dix ans, selon…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-19",
       "publishedAt": "2026-12-19T12:12:25+00:00",
       "source": "Zone Militaire — Opex360",
       "sourceType": "Presse spécialisée",
@@ -459,6 +565,52 @@ window.LDV_NEWS = {
     },
     {
       "date": "2026-12-18",
+      "publishedAt": "2026-12-18T15:33:45+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Défense aérienne : Le Danemark commande des systèmes SAMP/T NG supplémentaires et va produire des missiles ASTER 30",
+      "url": "https://www.opex360.com/2026/12/18/defense-aerienne-le-danemark-commande-des-systemes-de-samp-t-ng-supplementaires-et-va-produire-des-missiles-aster-30/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Défense antimissile",
+        "Europe",
+        "Industrie",
+        "ASTER 30B1NT",
+        "Catherine Vautrin",
+        "Danemark",
+        "défense aérienne",
+        "Eurosam",
+        "Jeppe Bruus",
+        "MBDA",
+        "SAMP/T NG",
+        "Thales"
+      ],
+      "sourceExcerpt": {
+        "text": "En avril, lors de la présentation de ses résultats trimestriels, Thales fit savoir que le contrat relatif à l’acquisition de…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-19T19:58:37.049957+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/aster30b1nt-20250731.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Défense aérienne : Le Danemark commande des systèmes SAMP/T NG supplémentaires et va produire des missiles ASTER 30 ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/18/defense-aerienne-le-danemark-commande-des-systemes-de-samp-t-ng-supplementaires-et-va-produire-des-missiles-aster-30/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/18/defense-aerienne-le-danemark-commande-des-systemes-de-samp-t-ng-supplementaires-et-va-produire-des-missiles-aster-30/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-19",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/aster30b1nt-20250731.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-18",
       "publishedAt": "2026-12-18T14:45:38+00:00",
       "source": "Forum Militaire",
       "sourceType": "Presse spécialisée",
@@ -606,6 +758,45 @@ window.LDV_NEWS = {
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-19",
         "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/SIPA_sipausa31716830_000001-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T13:50:11+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "American Rheinmetall and Port Tampa Bay Sign MOU for GMF140 Frigate Shipyard",
+      "url": "https://www.navalnews.com/naval-news/2026/12/american-rheinmetall-port-tampa-bay-gmf140-frigate-shipyard/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "GMF140",
+        "Rheinmetall",
+        "Shipbuilding",
+        "US Navy"
+      ],
+      "sourceExcerpt": {
+        "text": "American Rheinmetall and Port Tampa Bay have signed a memorandum of understanding (MOU) to develop Rheinmetall’s first U.S. shipyard, dedicated…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-19T19:58:37.049957+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/Rendering_Shipyard@Rheinemtall-766x428.jpg",
+        "kind": "article",
+        "alt": "Aerial 3D rendering of a proposed U.S. shipyard with a Rheinmetall-branded hall, U.S. flag, assembly buildings, a dockside crane, and three moored warships.",
+        "credit": "Aerial concept rendering of Rheinmetall’s proposed U.S. shipyard, covered under the MOU with Port Tampa Bay, showing white assembly halls, a waterfront crane, and three vessels. (Rheinmetall image)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/american-rheinmetall-port-tampa-bay-gmf140-frigate-shipyard/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/american-rheinmetall-port-tampa-bay-gmf140-frigate-shipyard/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-19",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/Rendering_Shipyard@Rheinemtall.jpg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -35858,7 +36049,7 @@ window.LDV_NEWS = {
       "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
     }
   ],
-  "checkedAt": "2026-12-19T12:50:24.501115+00:00",
+  "checkedAt": "2026-12-19T19:58:32.753842+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -35870,9 +36061,9 @@ window.LDV_NEWS = {
     "sources": [
       {
         "source": "Sénat — Défense",
-        "ok": false,
-        "recentItems": 0,
-        "error": "<urlopen error [Errno 101] Network is unreachable>"
+        "ok": true,
+        "recentItems": 2,
+        "error": null
       },
       {
         "source": "Ministère britannique de la Défense",
@@ -35935,8 +36126,8 @@ window.LDV_NEWS = {
         "error": null
       }
     ],
-    "newItems": 8,
-    "articleImages": 865,
+    "newItems": 5,
+    "articleImages": 869,
     "duplicateHeadlinesSkipped": 0
   }
 };
