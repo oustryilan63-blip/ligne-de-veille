@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-18T20:51:43.194771+00:00",
+  "checkedAt": "2026-12-19T12:50:24.501115+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -10,9 +10,11 @@
     "timezone": "Europe/Paris"
   },
   "coverage": {
-    "ok": 11,
+    "ok": 10,
     "total": 11,
-    "unavailable": []
+    "unavailable": [
+      "Sénat — Défense"
+    ]
   },
   "topics": {
     "ukraine-guerre-enjeux": {
@@ -37,9 +39,9 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-18T20:52:01.250951+00:00",
+        "checkedAt": "2026-12-19T12:50:56.060683+00:00",
         "updatedAt": "2026-12-16T17:39:12.448675+00:00",
-        "status": "retained",
+        "status": "unchanged",
         "paragraphs": [
           {
             "title": "Ukraine occupée : des enquêteurs de l'ONU accusent Moscou de persécuter les enfants",
@@ -61,7 +63,7 @@
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",
@@ -71,8 +73,16 @@
       }
     },
     "taiwan-detroit-tensions": {
-      "changedAt": "2026-12-18T20:51:43.194771+00:00",
+      "changedAt": "2026-12-19T12:50:24.501115+00:00",
       "items": [
+        {
+          "title": "Taiwan’s Kang Ding-class Frigate Seen With New Hua Yang VLS",
+          "url": "https://www.navalnews.com/naval-news/2026/12/taiwan-kang-ding-class-frigate-hua-yang-vls/",
+          "source": "Naval News",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-12-19T09:43:43+00:00",
+          "language": "en"
+        },
         {
           "title": "Taiwan: China’s options, and the reasons that might hold Beijing back",
           "url": "https://www.revueconflits.com/taiwan-chinas-options-and-the-reasons-that-might-hold-beijing-back/",
@@ -100,7 +110,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-18T20:52:01.250951+00:00",
+        "checkedAt": "2026-12-19T12:50:56.060683+00:00",
         "updatedAt": "2026-12-16T17:39:12.448675+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -171,8 +181,8 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-18T20:52:01.250951+00:00",
-        "updatedAt": "2026-12-18T20:52:01.250951+00:00",
+        "checkedAt": "2026-12-19T12:50:56.060683+00:00",
+        "updatedAt": "2026-12-19T12:50:56.060683+00:00",
         "status": "updated",
         "paragraphs": [
           {
@@ -190,12 +200,20 @@
             "source": "France 24",
             "url": "https://www.france24.com/fr/%C3%A9missions/les-observateurs/20261218-yemen-houthis-asphyxient-ta%C3%ABz-blocus-humanitaire-influenceurs",
             "publishedAt": "2026-12-18T15:59:17+00:00"
+          },
+          {
+            "title": "Golan syrien : la mort de quatre Casques bleus ravive les tensions autour de la présence militaire israélienne",
+            "text": "Au lendemain de la mort de quatre soldats de la paix népalais sous les tirs de l’armée israélienne, le Conseil de sécurité de l’ONU a reconduit à l’unanimité, jeudi, le mandat de sa mission sur le plateau du Golan syrien. Depuis la chute du régime de Bachar Al-Assad, il y a deux ans, la présence militaire israélienne dans la zone tampon entrave le travail des Casques bleus et suscite les protestations de Damas.",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160035",
+            "publishedAt": "2026-12-17T12:00:00+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",

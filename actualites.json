@@ -1,7 +1,273 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T12:12:25+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "La construction des infrastructures dédiées à un 6e escadron de Rafale a commencé sur la base aérienne d’Orange",
+      "url": "https://www.opex360.com/2026/12/19/la-construction-des-infrastructures-dediees-a-un-6e-escadron-de-rafale-a-commence-sur-la-base-aerienne-dorange/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces aériennes",
+        "5e Escadre de chasse",
+        "aAE",
+        "armée de l'Air & de l'Espace",
+        "BA 115",
+        "Bouygues",
+        "D2ID",
+        "Escadron",
+        "infrastructures",
+        "Orange",
+        "RAF6",
+        "Rafale"
+      ],
+      "sourceExcerpt": {
+        "text": "En février 2023, la Direction de l’immobilier et de l’infrastructure de défense [D2ID, ex-SID] donna le coup d’envoi à la…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-19T12:50:52.031328+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/raf6-20261219.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « La construction des infrastructures dédiées à un 6e escadron de Rafale a commencé sur la base aérienne d’Orange ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/19/la-construction-des-infrastructures-dediees-a-un-6e-escadron-de-rafale-a-commence-sur-la-base-aerienne-dorange/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/19/la-construction-des-infrastructures-dediees-a-un-6e-escadron-de-rafale-a-commence-sur-la-base-aerienne-dorange/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-19",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/raf6-20261219.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T11:15:51+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le programme de Véhicule blindé d’aide à l’engagement est «à la dérive», déplore un rapport parlementaire",
+      "url": "https://www.opex360.com/2026/12/19/le-programme-de-vehicule-blinde-daide-a-lengagement-est-a-la-derive-deplore-un-rapport-parlementaire/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces terrestres",
+        "Industrie",
+        "Arme blindée Cavalerie",
+        "armée de terre",
+        "KNDS France",
+        "Occar",
+        "programme; Arquus",
+        "VBAE",
+        "VBL",
+        "Véhicule blindé d'aide à l'engagement",
+        "véhicule blindé léger"
+      ],
+      "sourceExcerpt": {
+        "text": "Cela fait près de quinze ans que des industriels planchent sur le successeur du Véhicule blindé léger [VBL], utilisé notamment…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-19T12:50:52.031328+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/vbae-1-20251220.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le programme de Véhicule blindé d’aide à l’engagement est «à la dérive», déplore un rapport parlementaire ».",
+        "credit": "Arquus",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/19/le-programme-de-vehicule-blinde-daide-a-lengagement-est-a-la-derive-deplore-un-rapport-parlementaire/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/19/le-programme-de-vehicule-blinde-daide-a-lengagement-est-a-la-derive-deplore-un-rapport-parlementaire/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-19",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/vbae-1-20251220.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T09:43:43+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Taiwan’s Kang Ding-class Frigate Seen With New Hua Yang VLS",
+      "url": "https://www.navalnews.com/naval-news/2026/12/taiwan-kang-ding-class-frigate-hua-yang-vls/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Kang Ding-class",
+        "ROC navy",
+        "Taiwan",
+        "VLS"
+      ],
+      "sourceExcerpt": {
+        "text": "An aerial photo shows the eight-cell Hua Yang VLS aboard Taiwan's upgraded Kang Ding-class frigate ROCS Cheng De (PFG-1208), holding…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-19T12:50:52.031328+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/Kang-Ding-class-frigate-Chengde-PFG-1208-with-the-new-VLS-767x495.jpg",
+        "kind": "article",
+        "alt": "Close-up aerial view of ROCS Cheng De (PFG-1208) showing the eight-cell Hua Yang VLS with closed hatches behind the 76 mm gun, angled missile launchers, Type 997 Artisan radar, and ROC flag.",
+        "credit": "Taiwan Ministry of National Defense)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/taiwan-kang-ding-class-frigate-hua-yang-vls/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/taiwan-kang-ding-class-frigate-hua-yang-vls/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-19",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/Kang-Ding-class-frigate-Chengde-PFG-1208-with-the-new-VLS.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T09:00:22+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Fincantieri-Leonardo JV to Build New Italian Navy AGS SIGINT Ship",
+      "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-leonardo-italian-navy-ags-sigint-ship/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Fincantieri",
+        "Italian Navy",
+        "Leonardo",
+        "Orrizonte Sistemi Navali",
+        "SIGINT"
+      ],
+      "sourceExcerpt": {
+        "text": "The Italian Navy's future AGS SIGINT ship is an 8,300-ton \"spy ship\" for electronic intelligence, unmanned systems, and critical infrastructure…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-19T12:50:52.031328+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/Fincantieri-Leonardo-JV-to-Build-New-Italian-Navy-AGS-SIGINT-Ship-767x523.jpg",
+        "kind": "article",
+        "alt": "Orizzonte Sistemi Navali and NAVARM officials attend the Italian Navy AGS SIGINT ship contract signing ceremony with a graphic of the vessel on screen",
+        "credit": "Italian Navy officers, defense officials, and industry representatives attend the contract signing ceremony between Orizzonte Sistemi Navali (OSN) and Italy's Directorate of Naval Armaments (NAVARM) for the J3MS AGS vessel program on December 18, 2026. A preliminary graphic of the ship is displayed on the video wall behind the attendees. OSN image.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/fincantieri-leonardo-italian-navy-ags-sigint-ship/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/fincantieri-leonardo-italian-navy-ags-sigint-ship/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-19",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/Fincantieri-Leonardo-JV-to-Build-New-Italian-Navy-AGS-SIGINT-Ship.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T06:24:48+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Cette fois-ci, la France devra se passer du Royaume-Uni pour la nouvelle génération du missile de croisière du Rafale : le SCALP Mk II",
+      "url": "https://www.forum-militaire.fr/cette-fois-ci-la-france-devra-se-passer-du-royaume-uni-pour-la-nouvelle-generation-du-missile-de-croisiere-du-rafale-le-scalp-mk-ii/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Industrie",
+        "Marines militaires",
+        "France",
+        "missile"
+      ],
+      "sourceExcerpt": {
+        "text": "Près de trente ans après avoir lancé ensemble le développement du SCALP/Storm Shadow, la France et le Royaume-Uni empruntent des…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T03:00:20+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Bucarest, une capitale en pleine métamorphose",
+      "url": "https://www.revueconflits.com/bucarest-une-capitale-en-pleine-metamorphose/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe de l'Est",
+        "Histoire",
+        "Revue Conflits",
+        "Abonné",
+        "Reportage",
+        "Roumanie"
+      ],
+      "imageCheckedAt": "2026-12-19T12:50:52.031328+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/81-IMG-20260817-WA0935-scaled.jpg",
+        "kind": "article",
+        "alt": "Bucarest, une capitale en pleine métamorphose",
+        "credit": "Bucarest se transforme. (C) Alexandre Aoun.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/bucarest-une-capitale-en-pleine-metamorphose/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/bucarest-une-capitale-en-pleine-metamorphose/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-19",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/81-IMG-20260817-WA0935-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T03:00:03+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Prospective. La Thaïlande veut être un carrefour du monde",
+      "url": "https://www.revueconflits.com/prospective-la-thailande-veut-etre-un-carrefour-du-monde/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Asie du Sud",
+        "Mers et océans",
+        "Revue Conflits",
+        "Abonné",
+        "Asie du sud",
+        "Thaïlande"
+      ],
+      "imageCheckedAt": "2026-12-19T12:50:52.031328+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/saif71-com-yiAdw4FQQLY-unsplash-scaled.jpg",
+        "kind": "article",
+        "alt": "Prospective. La Thaïlande veut être un carrefour du monde",
+        "credit": "(C) Unsplash.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/prospective-la-thailande-veut-etre-un-carrefour-du-monde/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/prospective-la-thailande-veut-etre-un-carrefour-du-monde/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-19",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/saif71-com-yiAdw4FQQLY-unsplash-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-12-18",
       "publishedAt": "2026-12-18T19:47:39+00:00",
@@ -308,6 +574,38 @@
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-18",
         "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2020/06/drapeau-quebec-francophonie.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T14:21:37+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Floating reactors: Russia and China take the atom to sea",
+      "url": "https://www.revueconflits.com/floating-reactors-russia-and-china-take-the-atom-to-sea/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Conflits in English",
+        "Abonné"
+      ],
+      "imageCheckedAt": "2026-12-19T12:50:52.031328+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/SIPA_sipausa31716830_000001-scaled.jpg",
+        "kind": "article",
+        "alt": "Floating reactors: Russia and China take the atom to sea",
+        "credit": "Construction d'une île nucléaire à la centrale nucléaire de Xuwei, à Lianyungang, dans la province du Jiangsu (est de la Chine), le vendredi 6 novembre 2026. Premier projet commercial au monde combinant un réacteur à eau pressurisée (REP) et un réacteur à gaz à haute température (RGHT), il devrait fournir 32,5 millions de tonnes de vapeur industrielle par an à la zone pétrochimique locale et 11,5 milliards de kilowattheures d'électricité au réseau électrique chaque année.(C) Sipa (31716830 000001)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/floating-reactors-russia-and-china-take-the-atom-to-sea/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/floating-reactors-russia-and-china-take-the-atom-to-sea/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-19",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/SIPA_sipausa31716830_000001-scaled.jpg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -35560,7 +35858,7 @@
       "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
     }
   ],
-  "checkedAt": "2026-12-18T20:51:43.194771+00:00",
+  "checkedAt": "2026-12-19T12:50:24.501115+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -35572,9 +35870,9 @@
     "sources": [
       {
         "source": "Sénat — Défense",
-        "ok": true,
-        "recentItems": 2,
-        "error": null
+        "ok": false,
+        "recentItems": 0,
+        "error": "<urlopen error [Errno 101] Network is unreachable>"
       },
       {
         "source": "Ministère britannique de la Défense",
@@ -35637,8 +35935,8 @@
         "error": null
       }
     ],
-    "newItems": 9,
-    "articleImages": 858,
+    "newItems": 8,
+    "articleImages": 865,
     "duplicateHeadlinesSkipped": 0
   }
 }
