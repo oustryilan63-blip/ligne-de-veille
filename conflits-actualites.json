@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-19T19:58:32.753842+00:00",
+  "checkedAt": "2026-12-20T12:55:56.241952+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -37,7 +37,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-19T19:58:38.155279+00:00",
+        "checkedAt": "2026-12-20T12:56:13.810437+00:00",
         "updatedAt": "2026-12-16T17:39:12.448675+00:00",
         "status": "retained",
         "paragraphs": [
@@ -108,7 +108,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-19T19:58:38.155279+00:00",
+        "checkedAt": "2026-12-20T12:56:13.810437+00:00",
         "updatedAt": "2026-12-16T17:39:12.448675+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -179,25 +179,25 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-19T19:58:38.155279+00:00",
-        "updatedAt": "2026-12-19T19:58:38.155279+00:00",
+        "checkedAt": "2026-12-20T12:56:13.810437+00:00",
+        "updatedAt": "2026-12-20T12:56:13.810437+00:00",
         "status": "updated",
         "paragraphs": [
           {
-            "title": "Le Népal réclame \"des comptes\" à Israël après la mort de quatre Casques bleus népalais en Syrie",
-            "text": "Le chef de la diplomatie népalaise s'est rendu à Damas samedi après la mort de quatre Casques bleus népalais lors d'une frappe israélienne mercredi. Aux côtés de son homologue syrien, il a appelé l'ONU et Israël à établir les responsabilités en ouvrant une \"enquête impartiale et indépendante.\"",
+            "title": "Le chef de la diplomatie française en Israël pour tenter de relancer les relations bilatérales",
+            "text": "Le ministre français des Affaires étrangères, Jean-Noël Barrot, est attendu, dimanche, à Jérusalem, pour une rencontre avec son homologue Yaïr Lapid. Paris souhaite renouer avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, malgré des désaccords persistants sur la colonisation en Cisjordanie.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261219-le-n%C3%A9pal-r%C3%A9clame-des-comptes-%C3%A0-isra%C3%ABl-apr%C3%A8s-la-mort-de-quatre-casques-bleus-n%C3%A9palais-en-syrie",
-            "publishedAt": "2026-12-19T19:07:21+00:00"
+            "url": "https://www.france24.com/fr/moyen-orient/20261220-le-chef-de-la-diplomatie-fran%C3%A7aise-barrot-en-israel-pour-tenter-de-relancer-les-relations-bilaterales-eisenkot-netanyahu",
+            "publishedAt": "2026-12-20T08:30:53+00:00"
           },
           {
-            "title": "Gaza : le Hamas accuse Gadi Eisenkot de ne pas tenir ses engagements sur le cessez-le-feu",
-            "text": "Après les propos de Gadi Eisenkot excluant un retrait de l'armée israélienne de la bande de Gaza dans un \"avenir proche\", un haut responsable du Hamas a accusé, samedi, le nouveau Premier ministree de ne pas tenir les engagements pris dans le cadre de la feuille de route du Conseil de la paix, qui prévoit notamment une démilitarisation de l'enclave.",
+            "title": "Rami Abou Jamous : \"la population de Gaza est saturée de problèmes et épuisée\"",
+            "text": "Une semaine après l'arrivée de Gadi Eisenkot au pouvoir en Israël, rien n'a changé pour l'heure dans la bande de Gaza. Le frappes se poursuivent sur l'enclave, et la situation humanitaire est toujours extrême. Les trois quarts de la population vivent sous des tentes, dans le plus grand dénuement; une situation encore aggravée par le froid, la pluie, et les graves inondations qui touchent le territoire.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261219-bande-de-gaza-le-hamas-accuse-gadi-eisenkot-de-ne-pas-tenir-ses-engagements-de-cessez-le-feu",
-            "publishedAt": "2026-12-19T12:45:46+00:00"
+            "url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261219-rami-abou-jamous-la-population-de-gaza-est-satur%C3%A9e-de-probl%C3%A8mes-et-%C3%A9puis%C3%A9e",
+            "publishedAt": "2026-12-19T20:53:22+00:00"
           }
         ],
         "sources": [

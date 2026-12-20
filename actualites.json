@@ -1,7 +1,217 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T12:28:02+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Pour le combat décentralisée et dronisé, l’armée de Terre se met en quête de plusieurs types de véhicules légers",
+      "url": "https://www.opex360.com/2026/12/20/pour-le-combat-decentralisee-et-dronise-larmee-de-terre-se-met-en-quete-de-plusieurs-types-de-vehicules-legers/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces terrestres",
+        "appel d'offres",
+        "armée de terre",
+        "buggy",
+        "combat décentralisé",
+        "Quad",
+        "SIMMT",
+        "véhicules chenillés",
+        "véhicules légers"
+      ],
+      "sourceExcerpt": {
+        "text": "Avec l’omniprésence des drones et de capteurs divers et variés, le champ de bataille est désormais quasiment «transparent». Ce qui,…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/polarismv850-20190521.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Pour le combat décentralisée et dronisé, l’armée de Terre se met en quête de plusieurs types de véhicules légers ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/20/pour-le-combat-decentralisee-et-dronise-larmee-de-terre-se-met-en-quete-de-plusieurs-types-de-vehicules-legers/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/20/pour-le-combat-decentralisee-et-dronise-larmee-de-terre-se-met-en-quete-de-plusieurs-types-de-vehicules-legers/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-20",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/polarismv850-20190521.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T11:29:56+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Engin blindé de reconnaissance et de combat Jaguar sera bientôt doté d’une capacité de lutte antidrone",
+      "url": "https://www.opex360.com/2026/12/20/lengin-blinde-de-reconnaissance-et-de-combat-jaguar-sera-bientot-dote-dune-capacite-de-lutte-antidrone/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces terrestres",
+        "Airburst",
+        "Arme blindée Cavalerie",
+        "armée de terre",
+        "CT40",
+        "EBRC",
+        "ECLIPSE",
+        "Jaguar",
+        "lutte antidrone",
+        "Scorpion"
+      ],
+      "sourceExcerpt": {
+        "text": "Outre le renouvellement des blindés médians de l’armée de Terre, le programme SCORPION [Synergie du contact renforcée par la polyvalence…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/jaguar-20220510.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « L’Engin blindé de reconnaissance et de combat Jaguar sera bientôt doté d’une capacité de lutte antidrone ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/20/lengin-blinde-de-reconnaissance-et-de-combat-jaguar-sera-bientot-dote-dune-capacite-de-lutte-antidrone/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/20/lengin-blinde-de-reconnaissance-et-de-combat-jaguar-sera-bientot-dote-dune-capacite-de-lutte-antidrone/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-20",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/jaguar-20220510.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T09:31:21+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Les États-Unis testent leur futur missile à 1 000 km de portée mais la France et le Royaume-Uni ont choisi une tout autre approche avec…",
+      "url": "https://www.forum-militaire.fr/les-etats-unis-testent-leur-futur-missile-a-1-000-km-de-portee-mais-la-france-et-le-royaume-uni-ont-choisi-une-tout-autre-approche-avec-stratus/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armes / chasse",
+        "France",
+        "missile"
+      ],
+      "sourceExcerpt": {
+        "text": "Cet essai constitue une étape dans le développement d’une nouvelle génération de missiles compatibles avec les lanceurs HIMARS (High Mobility…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T08:55:50+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Au Tadjikistan, l’essor des voitures électriques porté par les modèles chinois",
+      "url": "https://www.revueconflits.com/au-tadjikistan-lessor-des-voitures-electriques-porte-par-les-modeles-chinois/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Asie",
+        "Économie, énergies et entreprises",
+        "Abonné",
+        "Asie centrale"
+      ],
+      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2024/09/2022_AITO_M5_01.jpg",
+        "kind": "article",
+        "alt": "Au Tadjikistan, l’essor des voitures électriques porté par les modèles chinois",
+        "credit": "(c) capture d'écran Huawei",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/au-tadjikistan-lessor-des-voitures-electriques-porte-par-les-modeles-chinois/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/au-tadjikistan-lessor-des-voitures-electriques-porte-par-les-modeles-chinois/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-20",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2024/09/2022_AITO_M5_01.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T08:37:35+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Dans le sud-ouest du Kenya, la saisissante « saison de l’excision »",
+      "url": "https://www.revueconflits.com/dans-le-sud-ouest-du-kenya-la-saisissante-saison-de-lexcision/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Afrique",
+        "Abonné",
+        "kenya",
+        "Reportage"
+      ],
+      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/04/SIPA_01240248_000038-scaled.jpg",
+        "kind": "article",
+        "alt": "Dans le sud-ouest du Kenya, la saisissante « saison de l’excision »",
+        "credit": "A graffiti portrait of Julius Sello Malema SOPA Images//SOPAIMAGES_sopa010483/Credit:Boniface Muthoni / SOPA/SIPA/2511191146",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/dans-le-sud-ouest-du-kenya-la-saisissante-saison-de-lexcision/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/dans-le-sud-ouest-du-kenya-la-saisissante-saison-de-lexcision/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-20",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/04/SIPA_01240248_000038-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T03:00:37+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Livres – 20 décembre",
+      "url": "https://www.revueconflits.com/livres-20-decembre-2/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Livres",
+        "Livre"
+      ],
+      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2024/10/conflits-lecteur-scaled-e1737970920644.jpg",
+        "kind": "article",
+        "alt": "Livres – 20 décembre",
+        "credit": "(C) Conflits.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/livres-20-decembre-2/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/livres-20-decembre-2/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-20",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2024/10/conflits-lecteur-scaled-e1737970920644.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-12-19",
       "publishedAt": "2026-12-19T14:32:13+00:00",
@@ -2295,7 +2505,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
+      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
     },
     {
       "date": "2026-12-16",
@@ -2308,7 +2518,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
+      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
     },
     {
       "date": "2026-12-15",
@@ -4562,7 +4772,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
+      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
     },
     {
       "date": "2026-12-10",
@@ -4575,7 +4785,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
+      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
     },
     {
       "date": "2026-12-09",
@@ -5042,7 +5252,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
+      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
     },
     {
       "date": "2026-12-09",
@@ -5055,7 +5265,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
+      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
     },
     {
       "date": "2026-12-08",
@@ -8121,7 +8331,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
+      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
     },
     {
       "date": "2026-12-02",
@@ -8134,7 +8344,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
+      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
     },
     {
       "date": "2026-12-01",
@@ -11600,7 +11810,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
+      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
     },
     {
       "date": "2026-11-23",
@@ -12968,7 +13178,7 @@
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
+      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
     },
     {
       "date": "2026-11-20",
@@ -28092,7 +28302,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
+      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
     },
     {
       "date": "2026-10-23",
@@ -28105,7 +28315,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
+      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
     },
     {
       "date": "2026-10-22",
@@ -28729,7 +28939,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
+      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
     },
     {
       "date": "2026-10-21",
@@ -35832,7 +36042,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
+      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
     },
     {
       "date": "2026-10-07",
@@ -36046,10 +36256,10 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-18T20:51:48.200096+00:00"
+      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
     }
   ],
-  "checkedAt": "2026-12-19T19:58:32.753842+00:00",
+  "checkedAt": "2026-12-20T12:55:56.241952+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -36126,8 +36336,8 @@
         "error": null
       }
     ],
-    "newItems": 5,
-    "articleImages": 869,
+    "newItems": 6,
+    "articleImages": 874,
     "duplicateHeadlinesSkipped": 0
   }
 }
