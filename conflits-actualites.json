@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-20T12:55:56.241952+00:00",
+  "checkedAt": "2026-12-20T20:21:00.931980+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -16,8 +16,16 @@
   },
   "topics": {
     "ukraine-guerre-enjeux": {
-      "changedAt": "2026-12-18T13:28:15.206056+00:00",
+      "changedAt": "2026-12-20T20:21:00.931980+00:00",
       "items": [
+        {
+          "title": "UK invests in sovereign AI infrastructure to accelerate military innovation with Ukraine",
+          "url": "https://www.gov.uk/government/news/uk-invests-in-sovereign-ai-infrastructure-to-accelerate-military-innovation-with-ukraine",
+          "source": "Ministère britannique de la Défense",
+          "sourceType": "Source officielle",
+          "publishedAt": "2026-12-20T18:57:55+00:00",
+          "language": "en"
+        },
         {
           "title": "La France promet sa première unité de robots de combat pour 2027, en Ukraine un robot ravitailleur a déjà roulé seul sur plus de 18…",
           "url": "https://www.forum-militaire.fr/la-france-promet-sa-premiere-unite-de-robots-de-combat-pour-2027-en-ukraine-un-robot-ravitailleur-a-deja-roule-seul-sur-plus-de-18-kilometres-pres-du-front/",
@@ -25,21 +33,13 @@
           "sourceType": "Presse spécialisée",
           "publishedAt": "2026-12-14T14:12:47+00:00",
           "language": "fr"
-        },
-        {
-          "title": "Ukraine's air force gets stronger with specialist UK training as Defence Secretary welcomes President Zelenskyy to RAF Brize Norton",
-          "url": "https://www.gov.uk/government/news/ukraines-air-force-gets-stronger-with-specialist-uk-training-as-defence-secretary-welcomes-president-zelenskyy-to-raf-brize-norton",
-          "source": "Ministère britannique de la Défense",
-          "sourceType": "Source officielle",
-          "publishedAt": "2026-12-06T17:13:50+00:00",
-          "language": "en"
         }
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-20T12:56:13.810437+00:00",
-        "updatedAt": "2026-12-16T17:39:12.448675+00:00",
-        "status": "retained",
+        "checkedAt": "2026-12-20T20:21:06.991589+00:00",
+        "updatedAt": "2026-12-20T20:21:06.991589+00:00",
+        "status": "updated",
         "paragraphs": [
           {
             "title": "Ukraine occupée : des enquêteurs de l'ONU accusent Moscou de persécuter les enfants",
@@ -48,20 +48,12 @@
             "source": "ONU Info",
             "url": "https://news.un.org/feed/view/fr/story/2026/12/1160015",
             "publishedAt": "2026-12-15T12:00:00+00:00"
-          },
-          {
-            "title": "En Ukraine, la guerre s’intensifie malgré l'annonce d’une trêve de Noël",
-            "text": "Nicole, 12 ans, avait hâte de pouvoir se rendre en famille au pied du sapin de Noël de Zaporijjia, sa ville natale dans le sud-est de l’Ukraine. Quelques jours à peine après sa rencontre avec une équipe de l’Unicef, les résidents assemblés autour de l’arbre ont été pris pour cible par une attaque de drone. Plusieurs personnes, dont une mère et ses deux enfants en bas âge, ont été blessés durant l'attaque.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160007",
-            "publishedAt": "2026-12-14T12:00:00+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",
@@ -108,7 +100,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-20T12:56:13.810437+00:00",
+        "checkedAt": "2026-12-20T20:21:06.991589+00:00",
         "updatedAt": "2026-12-16T17:39:12.448675+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -179,31 +171,39 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-20T12:56:13.810437+00:00",
-        "updatedAt": "2026-12-20T12:56:13.810437+00:00",
+        "checkedAt": "2026-12-20T20:21:06.991589+00:00",
+        "updatedAt": "2026-12-20T20:21:06.991589+00:00",
         "status": "updated",
         "paragraphs": [
           {
-            "title": "Le chef de la diplomatie française en Israël pour tenter de relancer les relations bilatérales",
-            "text": "Le ministre français des Affaires étrangères, Jean-Noël Barrot, est attendu, dimanche, à Jérusalem, pour une rencontre avec son homologue Yaïr Lapid. Paris souhaite renouer avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, malgré des désaccords persistants sur la colonisation en Cisjordanie.",
+            "title": "Emmanuel Macron est attendu lundi au Liban auprès des troupes françaises de la Finul",
+            "text": "Emmanuel Macron devrait se rendre lundi au Liban auprès des soldats français de la Finul, selon une source proche du dossier. Ce déplacement, qui n'a pas été officiellement confirmé, intervient après l'adoption par l'ONU d'une résolution française autorisant les Casques bleus à poursuivre leur mission jusqu'en mars.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261220-le-chef-de-la-diplomatie-fran%C3%A7aise-barrot-en-israel-pour-tenter-de-relancer-les-relations-bilaterales-eisenkot-netanyahu",
-            "publishedAt": "2026-12-20T08:30:53+00:00"
+            "url": "https://www.france24.com/fr/moyen-orient/20261220-emmanuel-macron-est-attendu-lundi-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul-onu-casques-bleus",
+            "publishedAt": "2026-12-20T18:17:58+00:00"
           },
           {
             "title": "Rami Abou Jamous : \"la population de Gaza est saturée de problèmes et épuisée\"",
-            "text": "Une semaine après l'arrivée de Gadi Eisenkot au pouvoir en Israël, rien n'a changé pour l'heure dans la bande de Gaza. Le frappes se poursuivent sur l'enclave, et la situation humanitaire est toujours extrême. Les trois quarts de la population vivent sous des tentes, dans le plus grand dénuement; une situation encore aggravée par le froid, la pluie, et les graves inondations qui touchent le territoire.",
+            "text": "Une semaine après l'arrivée de Gadi Eisenkot au pouvoir en Israël, rien n'a changé, pour l'heure, dans la bande de Gaza. Les frappes se poursuivent sur l'enclave, et la situation humanitaire est toujours extrême. Les trois quarts de la population vivent sous des tentes, dans le plus grand dénuement.",
             "truncated": false,
             "source": "France 24",
             "url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261219-rami-abou-jamous-la-population-de-gaza-est-satur%C3%A9e-de-probl%C3%A8mes-et-%C3%A9puis%C3%A9e",
             "publishedAt": "2026-12-19T20:53:22+00:00"
+          },
+          {
+            "title": "Liban : l’ONU aménage le retrait des Casques bleus sans trancher l’après-FINUL",
+            "text": "Après 48 ans de présence dans le sud du Liban, la force de maintien de la paix de l’ONU verra son mandat expirer le 31 décembre. Une résolution adoptée vendredi par le Conseil de sécurité lui permettra de continuer à épauler l’armée libanaise durant son retrait en 2027. Mais la question du dispositif international appelé à lui succéder reste en suspens, alors que les violations le long de la Ligne bleue se poursuivent.",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160041",
+            "publishedAt": "2026-12-18T12:00:00+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",

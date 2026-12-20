@@ -4,6 +4,100 @@
   "items": [
     {
       "date": "2026-12-20",
+      "publishedAt": "2026-12-20T18:57:55+00:00",
+      "source": "Ministère britannique de la Défense",
+      "sourceType": "Source officielle",
+      "title": "UK invests in sovereign AI infrastructure to accelerate military innovation with Ukraine",
+      "url": "https://www.gov.uk/government/news/uk-invests-in-sovereign-ai-infrastructure-to-accelerate-military-innovation-with-ukraine",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Ministère britannique de la Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "sourceExcerpt": {
+        "text": "The Ministry of Defence is working with British company Valarian to build a secure system for storing and sharing sensitive…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-20T20:21:05.373024+00:00",
+      "image": {
+        "src": "https://assets.publishing.service.gov.uk/media/63495d468fa8f5346732690e/s300_ministry-of-defence-building.jpg",
+        "kind": "article",
+        "alt": "Image fournie avec cette publication par le ministère britannique de la Défense.",
+        "credit": "Ministry of Defence / Crown copyright",
+        "license": "OGL v3",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "sourceUrl": "https://www.gov.uk/government/news/uk-invests-in-sovereign-ai-infrastructure-to-accelerate-military-innovation-with-ukraine",
+        "provider": "gov-uk",
+        "rightsUrl": "https://www.gov.uk/government/news/uk-invests-in-sovereign-ai-infrastructure-to-accelerate-military-innovation-with-ukraine",
+        "evidence": "official-editorial-lead",
+        "checkedAt": "2026-12-20"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T13:19:43+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Irlande veut 144 blindés français et 6 canons Caesar pour équiper une brigade entière, la France vise une signature à la mi-2027 après…",
+      "url": "https://www.forum-militaire.fr/lirlande-veut-144-blindes-francais-et-6-canons-caesar-pour-equiper-une-brigade-entiere-la-france-vise-une-signature-a-la-mi-2027-apres-la-belgique-et-le-luxembourg/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Armées de terre",
+        "Industrie",
+        "Blindé",
+        "contrat",
+        "France"
+      ],
+      "sourceExcerpt": {
+        "text": "L’Irlande négocie avec la France l’achat de 95 Griffon, 35 Serval, 14 Jaguar et 6 canons Caesar Mk2, avec une…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T12:58:17+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Indian Navy Commissions ASW Shallow Water Craft INS Amini and Diving Support Craft",
+      "url": "https://www.navalnews.com/naval-news/2026/12/indian-navy-commissions-asw-shallow-water-craft-ins-amini-and-diving-support-craft/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "ASW SWC",
+        "Diving Support Vessel",
+        "Indian Navy"
+      ],
+      "sourceExcerpt": {
+        "text": "The Indian Navy commissioned INS Amini, an Anti-Submarine Warfare Shallow Water Craft (ASW SWC), and DSC A22, a Diving Support…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-20T20:21:05.373024+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/Amini-767x574.png",
+        "kind": "article",
+        "alt": "Indian Navy Commissions ASW Shallow Water Craft INS Amini and Diving Support Craft",
+        "credit": "INS Amini (P75) ASW SWC. Screengrab from Indian Navy video.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/indian-navy-commissions-asw-shallow-water-craft-ins-amini-and-diving-support-craft/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/indian-navy-commissions-asw-shallow-water-craft-ins-amini-and-diving-support-craft/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-20",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/Amini.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-20",
       "publishedAt": "2026-12-20T12:28:02+00:00",
       "source": "Zone Militaire — Opex360",
       "sourceType": "Presse spécialisée",
@@ -39,6 +133,49 @@
         "sourceUrl": "https://www.opex360.com/2026/12/20/pour-le-combat-decentralisee-et-dronise-larmee-de-terre-se-met-en-quete-de-plusieurs-types-de-vehicules-legers/",
         "provider": "publisher-permission",
         "rightsUrl": "https://www.opex360.com/2026/12/20/pour-le-combat-decentralisee-et-dronise-larmee-de-terre-se-met-en-quete-de-plusieurs-types-de-vehicules-legers/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-20",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/polarismv850-20190521.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T12:28:02+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Pour le combat décentralisé et dronisé, l’armée de Terre se met en quête de plusieurs types de véhicules légers",
+      "url": "https://www.opex360.com/2026/12/20/pour-le-combat-decentralise-et-dronise-larmee-de-terre-se-met-en-quete-de-plusieurs-types-de-vehicules-legers/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces terrestres",
+        "appel d'offres",
+        "armée de terre",
+        "buggy",
+        "combat décentralisé",
+        "Quad",
+        "SIMMT",
+        "véhicules chenillés",
+        "véhicules légers"
+      ],
+      "sourceExcerpt": {
+        "text": "Avec l’omniprésence des drones et de capteurs divers et variés, le champ de bataille est désormais quasiment «transparent». Ce qui,…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-20T20:21:05.373024+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/polarismv850-20190521.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Pour le combat décentralisé et dronisé, l’armée de Terre se met en quête de plusieurs types de véhicules légers ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/20/pour-le-combat-decentralise-et-dronise-larmee-de-terre-se-met-en-quete-de-plusieurs-types-de-vehicules-legers/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/20/pour-le-combat-decentralise-et-dronise-larmee-de-terre-se-met-en-quete-de-plusieurs-types-de-vehicules-legers/",
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-20",
         "assetUrl": "https://www.opex360.com/wp-content/uploads/polarismv850-20190521.jpg",
@@ -209,6 +346,40 @@
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-20",
         "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2024/10/conflits-lecteur-scaled-e1737970920644.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T03:00:01+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Bruits et signaux",
+      "url": "https://www.revueconflits.com/68255-2/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Économie, énergies et entreprises",
+        "Revue Conflits",
+        "Abonné",
+        "Économie"
+      ],
+      "imageCheckedAt": "2026-12-20T20:21:05.373024+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2022/06/SIPA_AP22690568_000001-scaled.jpg",
+        "kind": "article",
+        "alt": "Bruits et signaux",
+        "credit": "La bourse de Séoul C: Ahn Young-joon/AP/SIPA",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/68255-2/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/68255-2/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-20",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2022/06/SIPA_AP22690568_000001-scaled.jpg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -36259,7 +36430,7 @@
       "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
     }
   ],
-  "checkedAt": "2026-12-20T12:55:56.241952+00:00",
+  "checkedAt": "2026-12-20T20:21:00.931980+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -36278,7 +36449,7 @@
       {
         "source": "Ministère britannique de la Défense",
         "ok": true,
-        "recentItems": 1,
+        "recentItems": 2,
         "error": null
       },
       {
@@ -36308,7 +36479,7 @@
       {
         "source": "Blablachars",
         "ok": true,
-        "recentItems": 1,
+        "recentItems": 2,
         "error": null
       },
       {
@@ -36336,8 +36507,8 @@
         "error": null
       }
     ],
-    "newItems": 6,
-    "articleImages": 874,
+    "newItems": 5,
+    "articleImages": 878,
     "duplicateHeadlinesSkipped": 0
   }
 }
