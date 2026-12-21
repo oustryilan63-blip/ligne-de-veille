@@ -1,7 +1,134 @@
 window.LDV_NEWS = {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T21:03:42+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Fairbanks Morse Defense’s Truflo Marine Signs MOU with Babcock to Enhance Support for Fleet Availability",
+      "url": "https://www.navalnews.com/naval-news/2026/12/fairbanks-morse-defenses-truflo-marine-signs-mou-with-babcock-to-enhance-support-for-fleet-availability/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Babcock",
+        "Fairbanks Morse Defense"
+      ],
+      "sourceExcerpt": {
+        "text": "Fairbanks Morse Defense's Truflo Marine and Babcock sign an MOU to strengthen naval supply chains, enhance UK fleet availability, and…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-21T23:18:52.141048+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/Fairbanks-Morse-Defenses-Truflo-Marine-Signs-MOU-with-Babcock-to-Enhance-Support-for-Fleet-Availability-767x372.png",
+        "kind": "article",
+        "alt": "Fairbanks Morse Defense's Truflo Marine Signs MOU with Babcock to Enhance Support for Fleet Availability",
+        "credit": "Fairbanks Morse Defense's Truflo Marine Signs MOU with Babcock to Enhance Support for Fleet Availability",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/fairbanks-morse-defenses-truflo-marine-signs-mou-with-babcock-to-enhance-support-for-fleet-availability/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/fairbanks-morse-defenses-truflo-marine-signs-mou-with-babcock-to-enhance-support-for-fleet-availability/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-21",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/Fairbanks-Morse-Defenses-Truflo-Marine-Signs-MOU-with-Babcock-to-Enhance-Support-for-Fleet-Availability.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T18:38:03+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "L’armée de l’Air & de l’Espace se dote de simulateurs de manœuvres anti-G",
+      "url": "https://www.opex360.com/2026/12/21/larmee-de-lair-de-lespace-se-dote-de-simulateurs-de-manoeuvres-anti-g/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces aériennes",
+        "SSA",
+        "aAE",
+        "armée de l'Air & de l'Espace",
+        "BA 113",
+        "centrifugeuse",
+        "CHARMES",
+        "IRBA",
+        "MAG Trainer",
+        "pilote de chasse",
+        "Service de santé des armées",
+        "simulateur"
+      ],
+      "sourceExcerpt": {
+        "text": "Lors d’un combat aérien, un pilote de chasse est soumis à de fortes accélérations susceptibles de l’exposer à un risque…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-21T23:18:52.141048+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/mag-trainer-20261221.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « L’armée de l’Air & de l’Espace se dote de simulateurs de manœuvres anti-G ».",
+        "credit": "MAG Trainer – AAE",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/21/larmee-de-lair-de-lespace-se-dote-de-simulateurs-de-manoeuvres-anti-g/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/21/larmee-de-lair-de-lespace-se-dote-de-simulateurs-de-manoeuvres-anti-g/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-21",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/mag-trainer-20261221.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T17:39:24+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Un nouvel avion de combat «furtif» a fait son apparition en Chine",
+      "url": "https://www.opex360.com/2026/12/21/un-nouvel-avion-de-combat-furtif-a-fait-son-apparition-en-chine/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Asie-Pacifique",
+        "Forces aériennes",
+        "AVIC",
+        "avion de combat",
+        "Chine",
+        "GAIC",
+        "Indopacifique",
+        "LMDF",
+        "prototype",
+        "STOVL"
+      ],
+      "sourceExcerpt": {
+        "text": "Étant donné que, en Chine, les réseaux sociaux sont étroitement surveillés, si ce n’est contrôlés, chaque diffusion d’images ou de…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-21T23:18:52.141048+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/chine-20261221.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Un nouvel avion de combat «furtif» a fait son apparition en Chine ».",
+        "credit": "Capture d’écran",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/21/un-nouvel-avion-de-combat-furtif-a-fait-son-apparition-en-chine/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/21/un-nouvel-avion-de-combat-furtif-a-fait-son-apparition-en-chine/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-21",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/chine-20261221.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-12-21",
       "publishedAt": "2026-12-21T15:26:03+00:00",
@@ -182,6 +309,44 @@ window.LDV_NEWS = {
       "sourceExcerpt": {
         "text": "La Suède, la Norvège, le Danemark et la Finlande assemblent une force aérienne commune d’environ 250 avions de combat F-35…",
         "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T13:45:22+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Kraken Opens First U.S. Manufacturing Facility for USV Production",
+      "url": "https://www.navalnews.com/naval-news/2026/12/kraken-technology-group-usv-manufacturing-facility-florida/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "K3 SCOUT",
+        "KRaken",
+        "USV"
+      ],
+      "sourceExcerpt": {
+        "text": "Kraken opened its first U.S. factory in Florida and plans to invest up to $50M to produce K3 SCOUT uncrewed…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-21T23:18:52.141048+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/K5-767x511.jpg",
+        "kind": "article",
+        "alt": "Kraken Opens First U.S. Manufacturing Facility for USV Production",
+        "credit": "Kraken K5 USV illustration (Kraken picture)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/kraken-technology-group-usv-manufacturing-facility-florida/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/kraken-technology-group-usv-manufacturing-facility-florida/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-21",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/K5-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
       }
     },
     {
@@ -392,6 +557,83 @@ window.LDV_NEWS = {
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-21",
         "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/11/steven-chen-x8iT65EfCb0-unsplash-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T02:39:30+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Écoles de commerce : l’Espagne passe en tête de classe",
+      "url": "https://www.revueconflits.com/ecoles-de-commerce-lespagne-passe-en-tete-de-classe/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Abonné",
+        "Éducation",
+        "Espagne"
+      ],
+      "imageCheckedAt": "2026-12-21T23:18:52.141048+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2020/04/espagne-lumieres-ecole-de-salamanque-reforme.jpg",
+        "kind": "article",
+        "alt": "Écoles de commerce : l’Espagne passe en tête de classe",
+        "credit": "Cathédrale de Salamanque, Auteurs : CRISTOFORI/SIPA, Numéro de reportage : 00474772_000005 .",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/ecoles-de-commerce-lespagne-passe-en-tete-de-classe/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/ecoles-de-commerce-lespagne-passe-en-tete-de-classe/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-21",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2020/04/espagne-lumieres-ecole-de-salamanque-reforme.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T19:51:17+00:00",
+      "source": "Blablachars",
+      "sourceType": "Presse spécialisée",
+      "title": "ET MAINTENANT PLACE AUX DECISIONS !",
+      "url": "https://blablachars.blogspot.com/2026/12/et-maintenant-place-aux-decisions.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Blablachars. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Allemagne",
+        "blindés",
+        "CAPINT",
+        "chars",
+        "France",
+        "K2 Hyundai Rotem",
+        "KNDS",
+        "Leclerc",
+        "Leopard2"
+      ],
+      "sourceExcerpt": {
+        "text": "Une fois n'est pas coutume, la France a été cette semaine au centre de l'actualité blindée avec la publication de…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-21T23:18:52.141048+00:00",
+      "image": {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhz9iPBmB27AjRj9vJgz06OXqVV5aD_mJiibW4uGF6OKlk1xBEMdGpTqK6NSW69l4yXkFRtW7VzEHbp0dfH3FOuvQB38yv68wwX6PpaWsbdlziAvtz0goOP0rNgTVRriL0JLLqUwciAJpB9WX9LBlA9tVcKSWNfwGGrmEZi4uL6jkiVxOhUT7aTFbyBb4c/w1200-h630-p-k-no-nu/20230209_125238.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « ET MAINTENANT PLACE AUX DECISIONS ! ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://blablachars.blogspot.com/2026/12/et-maintenant-place-aux-decisions.html",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://blablachars.blogspot.com/2026/12/et-maintenant-place-aux-decisions.html",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-21",
+        "assetUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhz9iPBmB27AjRj9vJgz06OXqVV5aD_mJiibW4uGF6OKlk1xBEMdGpTqK6NSW69l4yXkFRtW7VzEHbp0dfH3FOuvQB38yv68wwX6PpaWsbdlziAvtz0goOP0rNgTVRriL0JLLqUwciAJpB9WX9LBlA9tVcKSWNfwGGrmEZi4uL6jkiVxOhUT7aTFbyBb4c/w1200-h630-p-k-no-nu/20230209_125238.jpg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -36823,7 +37065,7 @@ window.LDV_NEWS = {
       "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
     }
   ],
-  "checkedAt": "2026-12-21T16:21:24.799695+00:00",
+  "checkedAt": "2026-12-21T23:18:46.591272+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -36890,7 +37132,7 @@ window.LDV_NEWS = {
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 10,
+        "recentItems": 11,
         "error": null
       },
       {
@@ -36900,8 +37142,8 @@ window.LDV_NEWS = {
         "error": null
       }
     ],
-    "newItems": 11,
-    "articleImages": 887,
+    "newItems": 6,
+    "articleImages": 893,
     "duplicateHeadlinesSkipped": 0
   }
 };
