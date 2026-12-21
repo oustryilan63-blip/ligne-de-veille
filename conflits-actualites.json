@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-20T20:21:00.931980+00:00",
+  "checkedAt": "2026-12-21T16:21:24.799695+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -37,9 +37,9 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-20T20:21:06.991589+00:00",
+        "checkedAt": "2026-12-21T16:21:36.499197+00:00",
         "updatedAt": "2026-12-20T20:21:06.991589+00:00",
-        "status": "updated",
+        "status": "unchanged",
         "paragraphs": [
           {
             "title": "Ukraine occupée : des enquêteurs de l'ONU accusent Moscou de persécuter les enfants",
@@ -100,7 +100,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-20T20:21:06.991589+00:00",
+        "checkedAt": "2026-12-21T16:21:36.499197+00:00",
         "updatedAt": "2026-12-16T17:39:12.448675+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -171,25 +171,25 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-20T20:21:06.991589+00:00",
-        "updatedAt": "2026-12-20T20:21:06.991589+00:00",
+        "checkedAt": "2026-12-21T16:21:36.499197+00:00",
+        "updatedAt": "2026-12-21T16:21:36.499197+00:00",
         "status": "updated",
         "paragraphs": [
           {
-            "title": "Emmanuel Macron est attendu lundi au Liban auprès des troupes françaises de la Finul",
-            "text": "Emmanuel Macron devrait se rendre lundi au Liban auprès des soldats français de la Finul, selon une source proche du dossier. Ce déplacement, qui n'a pas été officiellement confirmé, intervient après l'adoption par l'ONU d'une résolution française autorisant les Casques bleus à poursuivre leur mission jusqu'en mars.",
+            "title": "Barrot dit être entré brièvement à Gaza alors que les frappes israéliennes se poursuivent",
+            "text": "Le chef de la diplomatie française Jean-Noël Barrot a dit être brièvement entré dans la bande de Gaza lundi 21 septembre, la première visite d'un ministre des Affaires étrangères depuis le début de la guerre dans ce territoire palestinien. La situation humanitaire à Gaza suscite de plus en plus d'inquiétudes au niveau international. La quasi-totalité de sa population a été déplacée et les pluies saisonnières ont inondé les abris temporaires, alors que l'hiver s'installe.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261220-emmanuel-macron-est-attendu-lundi-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul-onu-casques-bleus",
-            "publishedAt": "2026-12-20T18:17:58+00:00"
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-barrot-dit-%C3%AAtre-entr%C3%A9-bri%C3%A8vement-%C3%A0-gaza-alors-que-les-frappes-isra%C3%A9liennes-se-poursuivent",
+            "publishedAt": "2026-12-21T15:41:21+00:00"
           },
           {
-            "title": "Rami Abou Jamous : \"la population de Gaza est saturée de problèmes et épuisée\"",
-            "text": "Une semaine après l'arrivée de Gadi Eisenkot au pouvoir en Israël, rien n'a changé, pour l'heure, dans la bande de Gaza. Les frappes se poursuivent sur l'enclave, et la situation humanitaire est toujours extrême. Les trois quarts de la population vivent sous des tentes, dans le plus grand dénuement.",
+            "title": "Explosion au port de Beyrouth : de hauts gradés de l'armée et des services de sécurité arrêtés",
+            "text": "Plus de six ans après l'explosion au port de Beyrouth, l'une des plus grandes déflagrations d'origine non nucléaire dans l'histoire récente, la justice libanaise a arrêté lundi 21 septembre plusieurs hauts gradés de l'armée et des forces de sécurité. Les précisions de notre correspondant, Serge Berberi.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261219-rami-abou-jamous-la-population-de-gaza-est-satur%C3%A9e-de-probl%C3%A8mes-et-%C3%A9puis%C3%A9e",
-            "publishedAt": "2026-12-19T20:53:22+00:00"
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-explosion-au-port-de-beyrouth-de-hauts-grad%C3%A9s-de-l-arm%C3%A9e-et-des-services-de-s%C3%A9curit%C3%A9-arr%C3%AAt%C3%A9s",
+            "publishedAt": "2026-12-21T15:14:52+00:00"
           },
           {
             "title": "Liban : l’ONU aménage le retrait des Casques bleus sans trancher l’après-FINUL",

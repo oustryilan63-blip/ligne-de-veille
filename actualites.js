@@ -1,7 +1,400 @@
 window.LDV_NEWS = {
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T15:26:03+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le Brésil commande seize avions de combat Gripen E/F de plus",
+      "url": "https://www.opex360.com/2026/12/21/le-bresil-commande-seize-avions-de-combat-gripen-e-f-de-plus/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Amériques",
+        "Forces aériennes",
+        "Brésil",
+        "commande",
+        "Embraer",
+        "F-39",
+        "Força Aérea Brasileira",
+        "Gripen E/F",
+        "SAAB",
+        "Suède"
+      ],
+      "sourceExcerpt": {
+        "text": "Fin 2025, la force aérienne brésilienne [Força Aérea Brasileira – FAB] alignait douze avions de combat JAS-39 Gripen E/F –…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/saab-bresil-20190911.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le Brésil commande seize avions de combat Gripen E/F de plus ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/21/le-bresil-commande-seize-avions-de-combat-gripen-e-f-de-plus/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/21/le-bresil-commande-seize-avions-de-combat-gripen-e-f-de-plus/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-21",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/saab-bresil-20190911.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T15:20:02+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Marcurius Wins $28M Award to Build Production USVs for USSOCOM",
+      "url": "https://www.navalnews.com/naval-news/2026/12/marcurius-usvs-28m-ussocom-apfit-award/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "USSOCOM",
+        "USV"
+      ],
+      "sourceExcerpt": {
+        "text": "Marcurius won a $28M APFIT award to produce uncrewed surface vessels (USVs) for USSOCOM through 2027 after its first variant…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/image-4-1024x543.png",
+        "kind": "article",
+        "alt": "Image principale de l’article « Marcurius Wins $28M Award to Build Production USVs for USSOCOM ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/marcurius-usvs-28m-ussocom-apfit-award/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/marcurius-usvs-28m-ussocom-apfit-award/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-21",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/image-4-1024x543.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:46:07+00:00",
+      "source": "Areion — Géopolitique",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Arctique : le nouveau pivot de la puissance russe",
+      "url": "https://www.areion24.news/2026/12/21/larctique-le-nouveau-pivot-de-la-puissance-russe/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Areion — Géopolitique. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Magazine Diplomatie"
+      ],
+      "themes": [
+        "Géopolitique"
+      ],
+      "sourceExcerpt": {
+        "text": "La moitié du territoire russe est située au-delà du 60e parallèle nord, et un tiers au-delà du cercle polaire. En…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00",
+      "image": {
+        "src": "https://www.areion24.news/wp-content/uploads/2026/12/shutterstock_2396993703.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « L’Arctique : le nouveau pivot de la puissance russe ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.areion24.news/2026/12/21/larctique-le-nouveau-pivot-de-la-puissance-russe/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.areion24.news/2026/12/21/larctique-le-nouveau-pivot-de-la-puissance-russe/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-21",
+        "assetUrl": "https://www.areion24.news/wp-content/uploads/2026/12/shutterstock_2396993703.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:32:36+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Leidos to Supply More Than 40 Sea Dart UUVs to US Navy",
+      "url": "https://www.navalnews.com/naval-news/2026/12/leidos-sea-dart-uuv-production-us-navy/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Leidos",
+        "US Navy",
+        "UUV"
+      ],
+      "sourceExcerpt": {
+        "text": "Leidos will supply more than 40 Sea Dart unmanned undersea vehicles (UUVs) to the US Navy, with deliveries expected to…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/leidos-sea-dart-uuv-us-navy-production-1-767x431.jpg",
+        "kind": "article",
+        "alt": "Leidos to Expand U.S. Navy Undersea Autonomy with Sea Dart Production",
+        "credit": "Leidos",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/leidos-sea-dart-uuv-production-us-navy/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/leidos-sea-dart-uuv-production-us-navy/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-21",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/leidos-sea-dart-uuv-us-navy-production-1.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:06:20+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "La Suède, la Norvège, le Danemark et la Finlande réunissent environ 250 avions de chasse, plus que les 184 de l’armée de l’Air française,…",
+      "url": "https://www.forum-militaire.fr/la-suede-la-norvege-le-danemark-et-la-finlande-reunissent-environ-250-avions-de-chasse-plus-que-les-184-de-larmee-de-lair-francaise-avec-2028-pour-objectif/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Armées de l'air",
+        "avion",
+        "France",
+        "Géopolitique"
+      ],
+      "sourceExcerpt": {
+        "text": "La Suède, la Norvège, le Danemark et la Finlande assemblent une force aérienne commune d’environ 250 avions de combat F-35…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T12:12:56+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le Danemark, la Suède, la Finlande et la Norvège s’efforcent de lever les derniers obstacles à la création de la «Nordic Air Power»",
+      "url": "https://www.opex360.com/2026/12/21/le-danemark-la-suede-la-finlande-et-la-norvege-sefforcent-de-lever-les-derniers-obstacles-a-la-creation-de-la-nordic-air-power/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Forces aériennes",
+        "Otan",
+        "Danemark",
+        "défense nordique",
+        "F-35A",
+        "Finlande",
+        "flotte aérienne combinée",
+        "Gripen",
+        "Nordic Air Power",
+        "Norvège",
+        "Suède"
+      ],
+      "sourceExcerpt": {
+        "text": "Au lendemain de la Seconde Guerre Mondiale, la Norvège, la Suède et le Danemark eurent l’intention de créer une «Union…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/f35-norvege-20231208.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le Danemark, la Suède, la Finlande et la Norvège s’efforcent de lever les derniers obstacles à la création de la «Nordic Air Power» ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/21/le-danemark-la-suede-la-finlande-et-la-norvege-sefforcent-de-lever-les-derniers-obstacles-a-la-creation-de-la-nordic-air-power/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/21/le-danemark-la-suede-la-finlande-et-la-norvege-sefforcent-de-lever-les-derniers-obstacles-a-la-creation-de-la-nordic-air-power/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-21",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/f35-norvege-20231208.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T11:23:50+00:00",
+      "source": "Forces Operations Blog",
+      "sourceType": "Presse spécialisée",
+      "title": "L’aventure européenne continue pour HYDIS et Aquila",
+      "url": "https://forcesoperations.com/laventure-europeenne-continue-pour-hydis-et-aquila/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forces Operations Blog. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Focus",
+        "Aquila",
+        "défense sol-air",
+        "Européen",
+        "HYDIS",
+        "MBDA"
+      ],
+      "sourceExcerpt": {
+        "text": "Ce sera donc HYDIS2DP. Retenue face au consortium germano-espagnol HYDEF2, l'équipe emmenée par MBDA poursuivra le développement d'une capacité d'interception…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00",
+      "image": {
+        "src": "https://forcesoperations.com/wp-content/uploads/2026/12/La-victoire-pour-Aquila_001-394x218.png",
+        "kind": "article",
+        "alt": "Image principale de l’article « L’aventure européenne continue pour HYDIS et Aquila ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://forcesoperations.com/laventure-europeenne-continue-pour-hydis-et-aquila/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://forcesoperations.com/laventure-europeenne-continue-pour-hydis-et-aquila/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-21",
+        "assetUrl": "https://forcesoperations.com/wp-content/uploads/2026/12/La-victoire-pour-Aquila_001-394x218.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T08:48:58+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Le « bouche-trou » de l’armée de l’air américaine prend de l’importance face au manque de F-35 : de 129 à 268 F-15EX",
+      "url": "https://www.forum-militaire.fr/le-bouche-trou-de-larmee-de-lair-americaine-prend-de-limportance-face-au-manque-de-f-35-de-129-a-268-f-15ex/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées de l'air",
+        "avion"
+      ],
+      "sourceExcerpt": {
+        "text": "L’armée de l’air américaine vient de revoir considérablement à la hausse ses ambitions pour le Boeing F-15EX Eagle II, un…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T08:46:59+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Et si ? L’Afd arrivait au pouvoir en Allemagne 1/3",
+      "url": "https://www.revueconflits.com/et-si-lafd-arrivait-au-pouvoir-en-allemagne-1-3/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Abonné",
+        "Allemagne",
+        "géoéconomie"
+      ],
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/conflits-carte_2026-12-16_afd-resultats-lander.png",
+        "kind": "article",
+        "alt": "Et si ? L’Afd arrivait au pouvoir en Allemagne 1/3",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/et-si-lafd-arrivait-au-pouvoir-en-allemagne-1-3/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/et-si-lafd-arrivait-au-pouvoir-en-allemagne-1-3/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-21",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/conflits-carte_2026-12-16_afd-resultats-lander.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T07:25:28+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Somalie : des forces antigouvernementales s’emparent d’une ville stratégique",
+      "url": "https://www.revueconflits.com/somalie-des-forces-antigouvernementales-semparent-dune-ville-strategique/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Afrique",
+        "Abonné",
+        "Somalie"
+      ],
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2021/03/Geoffroy-Oc%C3%A9an-indien-pirate-sipa-scaled.jpg",
+        "kind": "article",
+        "alt": "Somalie : des forces antigouvernementales s’emparent d’une ville stratégique",
+        "credit": "Masked Somali pirate File)/NAI102/541753079361/SUNDAY, SEPT. 23, 2012 FILE PHOTO/1212121938",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/somalie-des-forces-antigouvernementales-semparent-dune-ville-strategique/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/somalie-des-forces-antigouvernementales-semparent-dune-ville-strategique/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-21",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2021/03/Geoffroy-Oc%C3%A9an-indien-pirate-sipa-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T03:00:40+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Paris et la banane bleue",
+      "url": "https://www.revueconflits.com/paris-et-la-banane-bleue/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Économie, énergies et entreprises",
+        "Géopolitique de la France",
+        "Revue Conflits",
+        "Abonné",
+        "Économie",
+        "France"
+      ],
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/11/steven-chen-x8iT65EfCb0-unsplash-scaled.jpg",
+        "kind": "article",
+        "alt": "Paris et la banane bleue",
+        "credit": "(C) Unsplash.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/paris-et-la-banane-bleue/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/paris-et-la-banane-bleue/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-21",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/11/steven-chen-x8iT65EfCb0-unsplash-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-12-20",
       "publishedAt": "2026-12-20T18:57:55+00:00",
@@ -2676,7 +3069,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
     },
     {
       "date": "2026-12-16",
@@ -2689,7 +3082,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
     },
     {
       "date": "2026-12-15",
@@ -4943,7 +5336,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
     },
     {
       "date": "2026-12-10",
@@ -4956,7 +5349,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
     },
     {
       "date": "2026-12-09",
@@ -5423,7 +5816,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
     },
     {
       "date": "2026-12-09",
@@ -5436,7 +5829,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
     },
     {
       "date": "2026-12-08",
@@ -8502,7 +8895,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
     },
     {
       "date": "2026-12-02",
@@ -8515,7 +8908,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
     },
     {
       "date": "2026-12-01",
@@ -11981,7 +12374,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
     },
     {
       "date": "2026-11-23",
@@ -13349,7 +13742,7 @@ window.LDV_NEWS = {
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
     },
     {
       "date": "2026-11-20",
@@ -28473,7 +28866,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
     },
     {
       "date": "2026-10-23",
@@ -28486,7 +28879,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
     },
     {
       "date": "2026-10-22",
@@ -29110,7 +29503,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
     },
     {
       "date": "2026-10-21",
@@ -36213,7 +36606,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
     },
     {
       "date": "2026-10-07",
@@ -36427,10 +36820,10 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-20T12:56:01.166777+00:00"
+      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
     }
   ],
-  "checkedAt": "2026-12-20T20:21:00.931980+00:00",
+  "checkedAt": "2026-12-21T16:21:24.799695+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -36449,7 +36842,7 @@ window.LDV_NEWS = {
       {
         "source": "Ministère britannique de la Défense",
         "ok": true,
-        "recentItems": 2,
+        "recentItems": 1,
         "error": null
       },
       {
@@ -36507,8 +36900,8 @@ window.LDV_NEWS = {
         "error": null
       }
     ],
-    "newItems": 5,
-    "articleImages": 878,
+    "newItems": 11,
+    "articleImages": 887,
     "duplicateHeadlinesSkipped": 0
   }
 };
