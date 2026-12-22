@@ -4,6 +4,158 @@
   "items": [
     {
       "date": "2026-12-22",
+      "publishedAt": "2026-12-22T18:35:03+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Pour ses nouvelles missions, la force Sentinelle troque ses Renault Kangoo contre des Dacia Bigster 4×4",
+      "url": "https://www.opex360.com/2026/12/22/pour-ses-nouvelles-missions-la-force-sentinelle-troque-ses-renault-kangoo-contre-des-dacia-bigster-4x4/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces terrestres",
+        "armée de terre",
+        "Commissariat des armées",
+        "Dacia",
+        "Dacia Bigster 4x4",
+        "Force sentinelle",
+        "Kangoo",
+        "OPINT",
+        "Renault",
+        "SCA",
+        "Sentinelle"
+      ],
+      "sourceExcerpt": {
+        "text": "Lancée après les attentats jihadistes commis à Paris en janvier 2015 avec 10 000 soldats, l’opération intérieure [OPINT] Sentinelle n’a…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/dacia-20261222.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Pour ses nouvelles missions, la force Sentinelle troque ses Renault Kangoo contre des Dacia Bigster 4×4 ».",
+        "credit": "armée de Terre",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/22/pour-ses-nouvelles-missions-la-force-sentinelle-troque-ses-renault-kangoo-contre-des-dacia-bigster-4x4/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/22/pour-ses-nouvelles-missions-la-force-sentinelle-troque-ses-renault-kangoo-contre-des-dacia-bigster-4x4/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-22",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/dacia-20261222.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T17:25:55+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le Canada est sur le point de commander seize hélicoptères UH-160 Black Hawk américains pour 1,3 milliard de dollars",
+      "url": "https://www.opex360.com/2026/12/22/le-canada-est-sur-le-point-de-commander-seize-helicopteres-uh-160-black-hawk-americains-pour-13-milliard-de-dollars/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Amériques",
+        "Forces aériennes",
+        "Forces spéciales",
+        "Aviation Royale Canadienne",
+        "canada",
+        "COMFOSCAN",
+        "commande",
+        "Etats-Unis",
+        "Sikorsky",
+        "UH-160 Black Hawk"
+      ],
+      "sourceExcerpt": {
+        "text": "Entre provocations diplomatiques et bras de fer commercial, les relations entre Washington et Ottawa sont mises à rude épreuve depuis…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/blackhawk-20180804.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le Canada est sur le point de commander seize hélicoptères UH-160 Black Hawk américains pour 1,3 milliard de dollars ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/22/le-canada-est-sur-le-point-de-commander-seize-helicopteres-uh-160-black-hawk-americains-pour-13-milliard-de-dollars/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/22/le-canada-est-sur-le-point-de-commander-seize-helicopteres-uh-160-black-hawk-americains-pour-13-milliard-de-dollars/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-22",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/blackhawk-20180804.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T16:36:16+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "South Korea Receives 2nd KDX-III Batch-II Aegis Destroyer",
+      "url": "https://www.navalnews.com/naval-news/2026/12/south-korea-kdx-iii-batch-ii-aegis-destroyer-roks-dasan-jeong-yak-yong/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "HD HHI",
+        "KDX-III Batch-II",
+        "ROK Navy"
+      ],
+      "sourceExcerpt": {
+        "text": "The ROK Navy received ROKS Dasan Jeong Yak-yong, its second KDX-III Batch-II Aegis destroyer, ahead of schedule in Ulsan on…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/ROKS-Dasan_Sea-Trial-768x432.jpg",
+        "kind": "article",
+        "alt": "ROKS Dasan Jeong Yak-yong, South Korea's second KDX-III Batch-II Aegis destroyer, underway during sea trials.",
+        "credit": "ROKS Dasan Jeong Yak-yong during sea trial (HD HHI Photo)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/south-korea-kdx-iii-batch-ii-aegis-destroyer-roks-dasan-jeong-yak-yong/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/south-korea-kdx-iii-batch-ii-aegis-destroyer-roks-dasan-jeong-yak-yong/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-22",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/ROKS-Dasan_Sea-Trial-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T15:12:59+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Le Japon veut désormais 154 avions furtifs F-35, presque autant que les 184 chasseurs de toute l’armée de l’Air française, alors qu’il…",
+      "url": "https://www.forum-militaire.fr/le-japon-veut-desormais-154-avions-furtifs-f-35-presque-autant-que-les-184-chasseurs-de-toute-larmee-de-lair-francaise-alors-quil-nen-possede-encore-que-54/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Armées de l'air",
+        "avion",
+        "France",
+        "Géopolitique"
+      ],
+      "sourceExcerpt": {
+        "text": "Le Japon voulait 147 avions furtifs F-35, il en veut maintenant 154. La décision date du 18 décembre. Elle porte…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-22",
       "publishedAt": "2026-12-22T13:42:06+00:00",
       "source": "Revue Conflits",
       "sourceType": "Presse spécialisée",
@@ -245,6 +397,102 @@
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-22",
         "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/conflits-graph_2026-12-16_saxe-anhalt-landtag.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T06:01:23+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "École Conflits de géopolitique – les études",
+      "url": "https://www.revueconflits.com/ecole-conflits-de-geopolitique-les-etudes/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Revue Conflits",
+        "géoéconomie"
+      ],
+      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/09/28-Carte-Caraibes-115x68-1.png",
+        "kind": "article",
+        "alt": "École Conflits de géopolitique – les études",
+        "credit": "Caraïbes (c) Conflits",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/ecole-conflits-de-geopolitique-les-etudes/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/ecole-conflits-de-geopolitique-les-etudes/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-22",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/09/28-Carte-Caraibes-115x68-1.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T03:41:42+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Ce que Londres n’a pas encore appris sur l’islam politique",
+      "url": "https://www.revueconflits.com/ce-que-londres-na-pas-encore-appris-sur-lislam-politique/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Islam",
+        "Royaume-Uni"
+      ],
+      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2020/06/ed-robertson-ON6Xw8XEUQ8-unsplash-scaled.jpg",
+        "kind": "article",
+        "alt": "Ce que Londres n’a pas encore appris sur l’islam politique",
+        "credit": "La city de Londres, grand centre économique et financier de la capitale britannique - Photo : Unsplash",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/ce-que-londres-na-pas-encore-appris-sur-lislam-politique/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/ce-que-londres-na-pas-encore-appris-sur-lislam-politique/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-22",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2020/06/ed-robertson-ON6Xw8XEUQ8-unsplash-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T02:58:03+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Europe veut éviter de refaire l’erreur de l’IA",
+      "url": "https://www.revueconflits.com/leurope-veut-eviter-de-refaire-lerreur-de-lia/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Revue Conflits"
+      ],
+      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2021/05/markus-spiske-70Rir5vB96U-unsplash-scaled.jpg",
+        "kind": "article",
+        "alt": "L’Europe veut éviter de refaire l’erreur de l’IA",
+        "credit": "Géopolitique du cyberespace. Crédit : Unsplash",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/leurope-veut-eviter-de-refaire-lerreur-de-lia/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/leurope-veut-eviter-de-refaire-lerreur-de-lia/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-22",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2021/05/markus-spiske-70Rir5vB96U-unsplash-scaled.jpg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -678,6 +926,44 @@
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-21",
         "assetUrl": "https://forcesoperations.com/wp-content/uploads/2026/12/La-victoire-pour-Aquila_001-394x218.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T09:29:00+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Finland Orders ATMOS Self-Propelled Guns for Coastal Defence",
+      "url": "https://www.navalnews.com/naval-news/2026/12/finland-atmos-155mm-coastal-artillery/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Coastal Artillery",
+        "Coastal Defense",
+        "Finland"
+      ],
+      "sourceExcerpt": {
+        "text": "Finland's ATMOS order from Elbit Systems will replace fixed 130 TK coastal artillery positions with mobile 155 mm wheeled self-propelled…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/Finland-Orders-ATMOS-Self-Propelled-Guns-for-Coastal-Defence-768x465.jpg",
+        "kind": "article",
+        "alt": "Finland Orders ATMOS Self-Propelled Guns for Coastal Defence",
+        "credit": "Simon Elbeck / Danish Defence (Forsvaret)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/finland-atmos-155mm-coastal-artillery/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/finland-atmos-155mm-coastal-artillery/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-22",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/Finland-Orders-ATMOS-Self-Propelled-Guns-for-Coastal-Defence-scaled.jpg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -3557,7 +3843,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
+      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
     },
     {
       "date": "2026-12-16",
@@ -3570,7 +3856,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
+      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
     },
     {
       "date": "2026-12-15",
@@ -5824,7 +6110,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
+      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
     },
     {
       "date": "2026-12-10",
@@ -5837,7 +6123,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
+      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
     },
     {
       "date": "2026-12-09",
@@ -6304,7 +6590,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
+      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
     },
     {
       "date": "2026-12-09",
@@ -6317,7 +6603,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
+      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
     },
     {
       "date": "2026-12-08",
@@ -9383,7 +9669,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
+      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
     },
     {
       "date": "2026-12-02",
@@ -9396,7 +9682,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
+      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
     },
     {
       "date": "2026-12-01",
@@ -12862,7 +13148,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
+      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
     },
     {
       "date": "2026-11-23",
@@ -14230,7 +14516,7 @@
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
+      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
     },
     {
       "date": "2026-11-20",
@@ -29354,7 +29640,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
+      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
     },
     {
       "date": "2026-10-23",
@@ -29367,7 +29653,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
+      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
     },
     {
       "date": "2026-10-22",
@@ -29991,7 +30277,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
+      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
     },
     {
       "date": "2026-10-21",
@@ -37094,7 +37380,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
+      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
     },
     {
       "date": "2026-10-07",
@@ -37308,10 +37594,10 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
+      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
     }
   ],
-  "checkedAt": "2026-12-22T14:40:51.368156+00:00",
+  "checkedAt": "2026-12-22T21:42:50.953365+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -37348,7 +37634,7 @@
       {
         "source": "Forum Militaire",
         "ok": true,
-        "recentItems": 15,
+        "recentItems": 16,
         "error": null
       },
       {
@@ -37360,7 +37646,7 @@
       {
         "source": "Blablachars",
         "ok": true,
-        "recentItems": 2,
+        "recentItems": 3,
         "error": null
       },
       {
@@ -37378,7 +37664,7 @@
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 11,
+        "recentItems": 12,
         "error": null
       },
       {
@@ -37388,8 +37674,8 @@
         "error": null
       }
     ],
-    "newItems": 7,
-    "articleImages": 899,
+    "newItems": 8,
+    "articleImages": 906,
     "duplicateHeadlinesSkipped": 0
   }
 }
