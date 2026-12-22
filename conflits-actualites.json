@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-21T23:18:46.591272+00:00",
+  "checkedAt": "2026-12-22T14:40:51.368156+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -37,9 +37,9 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-21T23:18:53.707981+00:00",
+        "checkedAt": "2026-12-22T14:40:57.848434+00:00",
         "updatedAt": "2026-12-20T20:21:06.991589+00:00",
-        "status": "unchanged",
+        "status": "retained",
         "paragraphs": [
           {
             "title": "Ukraine occupée : des enquêteurs de l'ONU accusent Moscou de persécuter les enfants",
@@ -100,7 +100,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-21T23:18:53.707981+00:00",
+        "checkedAt": "2026-12-22T14:40:57.848434+00:00",
         "updatedAt": "2026-12-16T17:39:12.448675+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -134,8 +134,16 @@
       }
     },
     "moyen-orient-conflits": {
-      "changedAt": "2026-12-18T13:28:15.206056+00:00",
+      "changedAt": "2026-12-22T14:40:51.368156+00:00",
       "items": [
+        {
+          "title": "Liban : le Premier ministre appelle à l’unité après la mort d’un partisan du Hezbollah",
+          "url": "https://www.revueconflits.com/liban-le-premier-ministre-appelle-a-lunite-apres-la-mort-dun-partisan-du-hezbollah/",
+          "source": "Revue Conflits",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-12-22T13:38:07+00:00",
+          "language": "fr"
+        },
         {
           "title": "La Finlande choisit l’obusier israélien ATMOS aux dépens du CAESAr pour moderniser sa défense côtière",
           "url": "https://www.opex360.com/2026/12/18/la-finlande-choisit-lobusier-israelien-atmos-aux-depens-du-caesar-pour-moderniser-sa-defense-cotiere/",
@@ -159,45 +167,37 @@
           "sourceType": "Presse spécialisée",
           "publishedAt": "2026-12-17T08:01:01+00:00",
           "language": "fr"
-        },
-        {
-          "title": "Regard de Hirbod Dehghani-Azar sur la guerre en Iran et l’avenir de la République islamique",
-          "url": "https://www.areion24.news/2026/12/16/regard-de-hirbod-dehghani-azar-sur-la-guerre-en-iran-et-lavenir-de-la-republique-islamique/",
-          "source": "Areion — Géopolitique",
-          "sourceType": "Presse spécialisée",
-          "publishedAt": "2026-12-16T06:44:41+00:00",
-          "language": "fr"
         }
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-21T23:18:53.707981+00:00",
-        "updatedAt": "2026-12-21T23:18:53.707981+00:00",
+        "checkedAt": "2026-12-22T14:40:57.848434+00:00",
+        "updatedAt": "2026-12-22T14:40:57.848434+00:00",
         "status": "updated",
         "paragraphs": [
           {
-            "title": "Armes du Hezbollah au Liban : \"Seules les autorités légitimes doivent pouvoir les utiliser\"",
-            "text": "Dimanche, 200 000 Libanais se sont rassemblés à Beyrouth pour dénoncer le processus de désarmement du Hezbollah défendu par l'État. Le général à la retraite Naji Malaeb analyse ses blocages, la solidité de l’alliance du Hezbollah avec le mouvement Amal, parti chiite dirigé par le président du Parlement Nabih Berri, et la marge de manœuvre de l'armée libanaise.",
+            "title": "Le Premier ministre israélien Eisenkot se rend aux États-Unis pour rencontrer Donald Trump",
+            "text": "Le président américain Donald Trump reçoit ⁠le 22 décembre dans sa résidence ​de Mar-a-Lago le nouveau Premier ministre israélien Gadi Eisenkot pour leur première rencontre en personne, lors de laquelle les deux dirigeants pourraient façonner leur gestion commune de conflits au Moyen-Orient.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261221-armes-hezbollah-liban-seules-autorites-legitimes-doivent-pouvoir-utiliser-manifestations-beyrouth",
-            "publishedAt": "2026-12-21T17:07:47+00:00"
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-le-premier-ministre-isra%C3%A9lien-eisenkot-se-rend-aux-%C3%A9tats-unis-pour-rencontrer-donald-trump",
+            "publishedAt": "2026-12-22T10:49:12+00:00"
           },
           {
-            "title": "Barrot dit être entré brièvement à Gaza alors que les frappes israéliennes se poursuivent",
-            "text": "Le chef de la diplomatie française Jean-Noël Barrot a dit être brièvement entré dans la bande de Gaza lundi 21 septembre, la première visite d'un ministre des Affaires étrangères depuis le début de la guerre dans ce territoire palestinien. La situation humanitaire à Gaza suscite de plus en plus d'inquiétudes au niveau international. La quasi-totalité de sa population a été déplacée et les pluies saisonnières ont inondé les abris temporaires, alors que l'hiver s'installe.",
+            "title": "Emmanuel Macron rencontre des maires de villes et villages dans le sud du Liban",
+            "text": "Après un déplacement hautement symbolique auprès des Casques bleus français dans le sud du Liban, Emmanuel Macron doit rencontrer mardi 22 décembre à Beyrouth le président Joseph Aoun, mis sous pression par le Hezbollah qui refuse de se laisser désarmer, pour lui apporter son soutien et préparer l'après-Finul. Le président français a également rencontré des maires de villes et villages du Sud-Liban. Notre correspondant Serge Berberi nous en dit plus.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-barrot-dit-%C3%AAtre-entr%C3%A9-bri%C3%A8vement-%C3%A0-gaza-alors-que-les-frappes-isra%C3%A9liennes-se-poursuivent",
-            "publishedAt": "2026-12-21T15:41:21+00:00"
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-emmanuel-macron-rencontre-des-maires-de-villes-et-villages-dans-le-sud-du-liban",
+            "publishedAt": "2026-12-22T10:40:55+00:00"
           },
           {
-            "title": "Liban : l’ONU aménage le retrait des Casques bleus sans trancher l’après-FINUL",
-            "text": "Après 48 ans de présence dans le sud du Liban, la force de maintien de la paix de l’ONU verra son mandat expirer le 31 décembre. Une résolution adoptée vendredi par le Conseil de sécurité lui permettra de continuer à épauler l’armée libanaise durant son retrait en 2027. Mais la question du dispositif international appelé à lui succéder reste en suspens, alors que les violations le long de la Ligne bleue se poursuivent.",
+            "title": "Liban : un risque « réel » de vide sécuritaire à l'approche du départ des Casques bleus",
+            "text": "Le risque d'un vide sécuritaire au Liban après le retrait des Casques bleus « est réel », a déclaré lundi le chef des opérations de paix de l'ONU, alors que le mandat de la Force intérimaire des Nations Unies au Liban (FINUL) expire à la fin du mois.",
             "truncated": false,
             "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160041",
-            "publishedAt": "2026-12-18T12:00:00+00:00"
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160051",
+            "publishedAt": "2026-12-21T12:00:00+00:00"
           }
         ],
         "sources": [

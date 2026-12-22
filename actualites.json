@@ -3,6 +3,252 @@
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
     {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T13:42:06+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "À Cadarache, le réacteur expérimental RJH prépare l’avenir de l’industrie et de la médecine nucléaires",
+      "url": "https://www.revueconflits.com/a-cadarache-le-reacteur-experimental-rjh-prepare-lavenir-de-lindustrie-et-de-la-medecine-nucleaires/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Économie, énergies et entreprises",
+        "Abonné",
+        "Nucléaire",
+        "Reportage"
+      ],
+      "imageCheckedAt": "2026-12-22T14:40:56.398694+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2025/01/nuclear-power-plant-4535760_1280-1.jpg",
+        "kind": "article",
+        "alt": "À Cadarache, le réacteur expérimental RJH prépare l’avenir de l’industrie et de la médecine nucléaires",
+        "credit": "Centrale nucléaire. (C) Unsplash.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/a-cadarache-le-reacteur-experimental-rjh-prepare-lavenir-de-lindustrie-et-de-la-medecine-nucleaires/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/a-cadarache-le-reacteur-experimental-rjh-prepare-lavenir-de-lindustrie-et-de-la-medecine-nucleaires/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-22",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2025/01/nuclear-power-plant-4535760_1280-1.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T13:38:07+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Liban : le Premier ministre appelle à l’unité après la mort d’un partisan du Hezbollah",
+      "url": "https://www.revueconflits.com/liban-le-premier-ministre-appelle-a-lunite-apres-la-mort-dun-partisan-du-hezbollah/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Moyen-Orient",
+        "Abonné",
+        "Liban",
+        "Reportage"
+      ],
+      "imageCheckedAt": "2026-12-22T14:40:56.398694+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2024/11/AFP__20241127__36NB6UN__v1__PNGRetina__LibanCessezLeFeuEntreIsraelEtLeHezbollah.png",
+        "kind": "article",
+        "alt": "Liban : le Premier ministre appelle à l’unité après la mort d’un partisan du Hezbollah",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/liban-le-premier-ministre-appelle-a-lunite-apres-la-mort-dun-partisan-du-hezbollah/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/liban-le-premier-ministre-appelle-a-lunite-apres-la-mort-dun-partisan-du-hezbollah/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-22",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2024/11/AFP__20241127__36NB6UN__v1__PNGRetina__LibanCessezLeFeuEntreIsraelEtLeHezbollah.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T12:15:36+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Raytheon’s SPY-6 Radar on Track for IOC in Fall 2027",
+      "url": "https://www.navalnews.com/naval-news/2026/12/raytheons-spy-6-radar-on-track-for-ioc-in-fall-2027/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Flight III",
+        "Raytheon",
+        "SPY-6",
+        "US Navy"
+      ],
+      "sourceExcerpt": {
+        "text": "Raytheon tells Naval News the U.S. Navy's SPY-6 radar is on track for IOC in fall 2027, with over 80%…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-22T14:40:56.398694+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/O0A1603_USSTedStevensRTX-2026-768x512.jpg",
+        "kind": "article",
+        "alt": "Raytheon's SPY-6 Radar on Track for IOC in Fall 2027",
+        "credit": "Raytheon picture by Courtney Ryan Stills)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/raytheons-spy-6-radar-on-track-for-ioc-in-fall-2027/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/raytheons-spy-6-radar-on-track-for-ioc-in-fall-2027/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-22",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/O0A1603_USSTedStevensRTX-2026-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T11:57:41+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Allemagne confirme la commande de 75 chars Leopard 2A8 supplémentaires auprès de KNDS",
+      "url": "https://www.opex360.com/2026/12/22/lallemagne-confirme-la-commande-de-75-chars-leopard-2a8-supplementaires-aupres-de-knds/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Forces terrestres",
+        "Allemagne",
+        "Arme blindée Cavalerie",
+        "blindé",
+        "Bundeswehr",
+        "commande",
+        "Corps d'armée",
+        "KNDS Deutschland",
+        "Leopard 2A8"
+      ],
+      "sourceExcerpt": {
+        "text": "Dans leur rapport sur l’avenir de l’Arme blindée cavalerie, les députés Michel Criaud [Horizons] et Romain Tonussi [RN] ont estimé…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-22T14:40:56.398694+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/leo2a8-20251120.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « L’Allemagne confirme la commande de 75 chars Leopard 2A8 supplémentaires auprès de KNDS ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/22/lallemagne-confirme-la-commande-de-75-chars-leopard-2a8-supplementaires-aupres-de-knds/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/22/lallemagne-confirme-la-commande-de-75-chars-leopard-2a8-supplementaires-aupres-de-knds/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-22",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/leo2a8-20251120.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T09:36:55+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "La France a déjà livré trois frégates FDI à la Grèce, alors que sa première unité attend toujours son admission au service actif : un…",
+      "url": "https://www.forum-militaire.fr/la-france-a-deja-livre-trois-fregates-fdi-a-la-grece-alors-que-sa-premiere-unite-attend-toujours-son-admission-au-service-actif-un-decalage-qui-sexplique/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Marines militaires",
+        "navire"
+      ],
+      "sourceExcerpt": {
+        "text": "Quatorze mois après sa livraison à la Marine nationale, la première frégate de défense et d’intervention (FDI) française, l’Amiral Ronarc’h,…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T09:22:39+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Vietnam Unveils ASW Corvette and Naval Weapons at VIDEX 2026",
+      "url": "https://www.navalnews.com/naval-news/2026/12/vietnam-asw-corvette-naval-weapons-videx-2026/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Corvette",
+        "Naval Gun System",
+        "Vietnam",
+        "Vietnam People’s Navy"
+      ],
+      "sourceExcerpt": {
+        "text": "At VIDEX 2026 in Hanoi, Vietnam displayed a 104.8 m ASW corvette, the PT-176 naval gun, the 240 km VSM-02…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-22T14:40:56.398694+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/1-768x512.jpg",
+        "kind": "article",
+        "alt": "Vietnam New ASW corvette",
+        "credit": "Gordon Arthur)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/vietnam-asw-corvette-naval-weapons-videx-2026/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/vietnam-asw-corvette-naval-weapons-videx-2026/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-22",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/1-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T09:20:23+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Et si ? L’AfD arrivait au pouvoir en Allemagne 2/3",
+      "url": "https://www.revueconflits.com/et-si-lafd-arrivait-au-pouvoir-en-allemagne-2-3/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Abonné",
+        "Allemagne",
+        "géoéconomie"
+      ],
+      "imageCheckedAt": "2026-12-22T14:40:56.398694+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/conflits-graph_2026-12-16_saxe-anhalt-landtag.png",
+        "kind": "article",
+        "alt": "Et si ? L’AfD arrivait au pouvoir en Allemagne 2/3",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/et-si-lafd-arrivait-au-pouvoir-en-allemagne-2-3/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/et-si-lafd-arrivait-au-pouvoir-en-allemagne-2-3/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-22",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/conflits-graph_2026-12-16_saxe-anhalt-landtag.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
       "date": "2026-12-21",
       "publishedAt": "2026-12-21T21:03:42+00:00",
       "source": "Naval News",
@@ -37065,7 +37311,7 @@
       "imageCheckedAt": "2026-12-21T16:21:28.483419+00:00"
     }
   ],
-  "checkedAt": "2026-12-21T23:18:46.591272+00:00",
+  "checkedAt": "2026-12-22T14:40:51.368156+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -37102,7 +37348,7 @@
       {
         "source": "Forum Militaire",
         "ok": true,
-        "recentItems": 16,
+        "recentItems": 15,
         "error": null
       },
       {
@@ -37120,7 +37366,7 @@
       {
         "source": "Forces Operations Blog",
         "ok": true,
-        "recentItems": 5,
+        "recentItems": 4,
         "error": null
       },
       {
@@ -37142,8 +37388,8 @@
         "error": null
       }
     ],
-    "newItems": 6,
-    "articleImages": 893,
+    "newItems": 7,
+    "articleImages": 899,
     "duplicateHeadlinesSkipped": 0
   }
 }
