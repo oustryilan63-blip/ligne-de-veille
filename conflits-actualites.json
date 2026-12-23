@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-23T14:27:40.455896+00:00",
+  "checkedAt": "2026-12-23T21:40:21.116844+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -45,9 +45,9 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-23T14:27:48.580614+00:00",
+        "checkedAt": "2026-12-23T21:40:26.357204+00:00",
         "updatedAt": "2026-12-23T14:27:48.580614+00:00",
-        "status": "updated",
+        "status": "retained",
         "paragraphs": [
           {
             "title": "Ukraine : des centaines de milliers d’enfants contraints de vivre leur enfance sous terre",
@@ -61,7 +61,7 @@
         "sources": [
           {
             "source": "ONU Info",
-            "ok": true
+            "ok": false
           },
           {
             "source": "France 24",
@@ -108,7 +108,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-23T14:27:48.580614+00:00",
+        "checkedAt": "2026-12-23T21:40:26.357204+00:00",
         "updatedAt": "2026-12-16T17:39:12.448675+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -179,8 +179,8 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-23T14:27:48.580614+00:00",
-        "updatedAt": "2026-12-23T14:27:48.580614+00:00",
+        "checkedAt": "2026-12-23T21:40:26.357204+00:00",
+        "updatedAt": "2026-12-23T21:40:26.357204+00:00",
         "status": "updated",
         "paragraphs": [
           {
@@ -198,20 +198,12 @@
             "source": "France 24",
             "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-la-france-soutient-la-reconstruction-du-liban-assure-macron-en-quittant-beyrouth",
             "publishedAt": "2026-12-22T16:12:51+00:00"
-          },
-          {
-            "title": "Gaza et Cisjordanie : l'ONU demande 4,6 milliards de dollars pour faire face à l'urgence humanitaire",
-            "text": "La situation s’aggrave et les besoins augmentent fortement à Gaza et en Cisjordanie, deux territoires ravagés par la guerre, a averti mardi à Genève Ramiz Alakbarov, coordinateur spécial par intérim de l’ONU pour le processus de paix au Moyen-Orient, lors du lancement d’un plan de réponse aux besoins humanitaires pour 2027.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160054",
-            "publishedAt": "2026-12-22T12:00:00+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": true
+            "ok": false
           },
           {
             "source": "France 24",

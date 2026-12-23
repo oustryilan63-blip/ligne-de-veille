@@ -4,6 +4,172 @@ window.LDV_NEWS = {
   "items": [
     {
       "date": "2026-12-23",
+      "publishedAt": "2026-12-23T18:24:06+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le Pérou renforce sa défense aérienne avec l’acquisition d’un radar à longue portée GM400α auprès de Thales",
+      "url": "https://www.opex360.com/2026/12/23/le-perou-renforce-sa-defense-aerienne-avec-lacquisition-dun-radar-a-longue-portee-gm400%ce%b1-aupres-de-thales/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Amériques",
+        "Forces aériennes",
+        "Industrie",
+        "contrat",
+        "défense aérienne",
+        "Fuerza Aérea del Perú",
+        "GM400α",
+        "Pérou",
+        "surveillance aérienne",
+        "Thales"
+      ],
+      "sourceExcerpt": {
+        "text": "Au début du mois de décembre, Lockheed Martin a fait savoir que le Pérou venait de lui commander un second…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-23T21:40:25.351228+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/gm400-alpha-20211115.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le Pérou renforce sa défense aérienne avec l’acquisition d’un radar à longue portée GM400α auprès de Thales ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/23/le-perou-renforce-sa-defense-aerienne-avec-lacquisition-dun-radar-a-longue-portee-gm400%ce%b1-aupres-de-thales/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/23/le-perou-renforce-sa-defense-aerienne-avec-lacquisition-dun-radar-a-longue-portee-gm400%ce%b1-aupres-de-thales/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-23",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/gm400-alpha-20211115.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T17:13:02+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "La Suède s’associe à l’Allemagne pour développer et acquérir conjointement le futur missile Taurus NEO",
+      "url": "https://www.opex360.com/2026/12/23/la-suede-sassocie-a-lallemagne-pour-developper-et-acquerir-conjointement-le-futur-missile-taurus-neo/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Forces aériennes",
+        "Industrie",
+        "Allemagne",
+        "FMV",
+        "longue portée",
+        "MBDA Deutschland",
+        "missile de croisière",
+        "Occar",
+        "SAAB",
+        "Suède",
+        "Taurus Neo"
+      ],
+      "sourceExcerpt": {
+        "text": "Ce n’est que très récemment que l’état-major suédois a décidé d’acquérir le missile de croisière air-sol à longue portée KEPD-350…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-23T21:40:25.351228+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/gripen-taurus-20260824.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « La Suède s’associe à l’Allemagne pour développer et acquérir conjointement le futur missile Taurus NEO ».",
+        "credit": "FMV",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/23/la-suede-sassocie-a-lallemagne-pour-developper-et-acquerir-conjointement-le-futur-missile-taurus-neo/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/23/la-suede-sassocie-a-lallemagne-pour-developper-et-acquerir-conjointement-le-futur-missile-taurus-neo/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-23",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/gripen-taurus-20260824.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T14:59:56+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Fincantieri Lays Keel of Second Italian Navy FREMM EVO Frigate",
+      "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-lays-keel-second-italian-navy-fremm-evo-frigate/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Fincantieri",
+        "FREMM EVO",
+        "Italian Navy"
+      ],
+      "sourceExcerpt": {
+        "text": "Fincantieri laid the keel of the second Italian Navy FREMM EVO frigate at Riva Trigoso; delivery is set for June…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-23T21:40:25.351228+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/FREMM-EVO-AAW-ASW-767x413.jpg",
+        "kind": "article",
+        "alt": "Rendering of the FREMM EVO frigate underway at sea",
+        "credit": "Rendering of the FREMM EVO frigate underway. Screencapture from Fincantieri video.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/fincantieri-lays-keel-second-italian-navy-fremm-evo-frigate/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/fincantieri-lays-keel-second-italian-navy-fremm-evo-frigate/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-23",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/FREMM-EVO-AAW-ASW.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T14:41:41+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Fincantieri Secures €40M EIB Loan for Shipbuilding Digitalisation",
+      "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-eib-digital-transformation-financing/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "European Union",
+        "Fincantieri",
+        "Shipbuilding"
+      ],
+      "sourceExcerpt": {
+        "text": "The European Investment Bank (EIB) and Fincantieri announce the signing of a €40 million financing agreement to accelerate digital transformation…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-23T21:40:25.351228+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/fincantieri-eib-shipbuilding-digitalisation-768x768.jpeg",
+        "kind": "article",
+        "alt": "Fincantieri Secures €40M EIB Loan for Shipbuilding Digitalisation",
+        "credit": "Fincantieri picture",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/fincantieri-eib-digital-transformation-financing/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/fincantieri-eib-digital-transformation-financing/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-23",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/fincantieri-eib-shipbuilding-digitalisation.jpeg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-23",
       "publishedAt": "2026-12-23T14:10:34+00:00",
       "source": "Forum Militaire",
       "sourceType": "Presse spécialisée",
@@ -352,6 +518,73 @@ window.LDV_NEWS = {
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-23",
         "assetUrl": "https://www.areion24.news/wp-content/uploads/2026/12/0105_Europe_France_Tyopologie_Demographie_V3-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T04:39:13+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Le mètre carré géopolitique — L’immobilier d’ici 2031 : cinq forces, trois trajectoires",
+      "url": "https://www.revueconflits.com/le-metre-carre-geopolitique-limmobilier-dici-2031-cinq-forces-trois-trajectoires/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Économie, énergies et entreprises",
+        "Géopolitique de la France",
+        "Abonné",
+        "Chemins de France",
+        "géoéconomie"
+      ],
+      "imageCheckedAt": "2026-12-23T21:40:25.351228+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/Ventes-trajectoires-2031.png",
+        "kind": "article",
+        "alt": "Le mètre carré géopolitique — L’immobilier d’ici 2031 : cinq forces, trois trajectoires",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/le-metre-carre-geopolitique-limmobilier-dici-2031-cinq-forces-trois-trajectoires/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/le-metre-carre-geopolitique-limmobilier-dici-2031-cinq-forces-trois-trajectoires/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-23",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/Ventes-trajectoires-2031.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T02:41:49+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Madagascar : depuis l’exil, Andry Rajoelina contre-attaque",
+      "url": "https://www.revueconflits.com/madagascar-depuis-lexil-andry-rajoelina-contre-attaque/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Afrique",
+        "Madagascar"
+      ],
+      "imageCheckedAt": "2026-12-23T21:40:25.351228+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2023/06/SIPA_01078848_000009-scaled.jpg",
+        "kind": "article",
+        "alt": "Madagascar : depuis l’exil, Andry Rajoelina contre-attaque",
+        "credit": "Le président malgache Andry Rajoelina (à gauche, au premier plan) passe en revue les troupes lors d'une célébration marquant le 62e anniversaire de l'indépendance de Madagascar à Antananarivo CHINE NOUVELLE/SIPA/2206270909",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/madagascar-depuis-lexil-andry-rajoelina-contre-attaque/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/madagascar-depuis-lexil-andry-rajoelina-contre-attaque/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-23",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2023/06/SIPA_01078848_000009-scaled.jpg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -38059,7 +38292,7 @@ window.LDV_NEWS = {
       "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
     }
   ],
-  "checkedAt": "2026-12-23T14:27:40.455896+00:00",
+  "checkedAt": "2026-12-23T21:40:21.116844+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -38114,7 +38347,7 @@ window.LDV_NEWS = {
       {
         "source": "Forces Operations Blog",
         "ok": true,
-        "recentItems": 5,
+        "recentItems": 4,
         "error": null
       },
       {
@@ -38126,7 +38359,7 @@ window.LDV_NEWS = {
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 14,
+        "recentItems": 12,
         "error": null
       },
       {
@@ -38136,8 +38369,8 @@ window.LDV_NEWS = {
         "error": null
       }
     ],
-    "newItems": 13,
-    "articleImages": 917,
+    "newItems": 6,
+    "articleImages": 923,
     "duplicateHeadlinesSkipped": 1
   }
 };
