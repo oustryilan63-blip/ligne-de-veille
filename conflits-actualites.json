@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-22T21:42:50.953365+00:00",
+  "checkedAt": "2026-12-23T14:27:40.455896+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -16,8 +16,16 @@
   },
   "topics": {
     "ukraine-guerre-enjeux": {
-      "changedAt": "2026-12-20T20:21:00.931980+00:00",
+      "changedAt": "2026-12-23T14:27:40.455896+00:00",
       "items": [
+        {
+          "title": "L’Italie dément tout transfert d’avions de combat Eurofighter F2000 T1 à l’Ukraine",
+          "url": "https://www.opex360.com/2026/12/23/litalie-dement-tout-transfert-davions-de-combat-eurofighter-f2000-t1-a-lukraine/",
+          "source": "Zone Militaire — Opex360",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-12-23T11:52:36+00:00",
+          "language": "fr"
+        },
         {
           "title": "UK invests in sovereign AI infrastructure to accelerate military innovation with Ukraine",
           "url": "https://www.gov.uk/government/news/uk-invests-in-sovereign-ai-infrastructure-to-accelerate-military-innovation-with-ukraine",
@@ -37,23 +45,23 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-22T21:43:08.349023+00:00",
-        "updatedAt": "2026-12-20T20:21:06.991589+00:00",
-        "status": "retained",
+        "checkedAt": "2026-12-23T14:27:48.580614+00:00",
+        "updatedAt": "2026-12-23T14:27:48.580614+00:00",
+        "status": "updated",
         "paragraphs": [
           {
-            "title": "Ukraine occupée : des enquêteurs de l'ONU accusent Moscou de persécuter les enfants",
-            "text": "Les autorités russes ont commis un crime contre l’humanité de persécution en imposant leur système éducatif et un enseignement patriotique et militaire aux enfants ukrainiens dans les territoires occupés, afin d’effacer leur identité nationale et de les rallier à la Russie. C’est la conclusion d’un nouveau rapport de la Commission internationale indépendante d’enquête des Nations Unies sur l’Ukraine, publié mardi.",
+            "title": "Ukraine : des centaines de milliers d’enfants contraints de vivre leur enfance sous terre",
+            "text": "Les attaques incessantes contraignent des centaines de milliers d’enfants à travers l’Ukraine à passer une part toujours plus importante de leur enfance sous terre, a alerté mardi le Fonds des Nations Unies pour l’enfance (UNICEF).",
             "truncated": false,
             "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160015",
-            "publishedAt": "2026-12-15T12:00:00+00:00"
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160052",
+            "publishedAt": "2026-12-22T12:00:00+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",
@@ -100,7 +108,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-22T21:43:08.349023+00:00",
+        "checkedAt": "2026-12-23T14:27:48.580614+00:00",
         "updatedAt": "2026-12-16T17:39:12.448675+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -171,10 +179,18 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-22T21:43:08.349023+00:00",
-        "updatedAt": "2026-12-22T21:43:08.349023+00:00",
+        "checkedAt": "2026-12-23T14:27:48.580614+00:00",
+        "updatedAt": "2026-12-23T14:27:48.580614+00:00",
         "status": "updated",
         "paragraphs": [
+          {
+            "title": "Le nouveau Premier ministre israélien Eisenkot a rencontré Trump pour un premier échange",
+            "text": "Le nouveau Premier ministre israélien Gadi Eisenkot a rencontré Donald Trump mardi 22 décembre à la résidence Mar-a-Lago, en Floride. \"C'est un honneur d'être ici avec le président Trump, le meilleur ami d'Israël. J'aimerais vous remercier pour votre contribution à notre sécurité nationale et à notre prospérité\", a déclaré Gadi Eisenkot.",
+            "truncated": false,
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-le-nouveau-premier-ministre-isra%C3%A9lien-eisenkot-a-rencontr%C3%A9-trump-pour-un-premier-%C3%A9change",
+            "publishedAt": "2026-12-23T10:46:45+00:00"
+          },
           {
             "title": "Macron fait ses adieux au Liban, sans \"regret\"",
             "text": "Des \"impatiences\" mais pas de \"regret\" : Emmanuel Macron a fait mardi le bilan à chaud de son action pour le Liban, pays auquel il vient de dire au revoir après un déplacement hautement symbolique centré sur la question de l'après-Finul.",
@@ -184,18 +200,18 @@
             "publishedAt": "2026-12-22T16:12:51+00:00"
           },
           {
-            "title": "Liban : Emmanuel Macron s'entretient avec le président Joseph Aoun",
-            "text": "Après un déplacement hautement symbolique auprès des Casques bleus français au Liban, Emmanuel Macron s'est rendu à Baabda, où il s'est entretenu avec le président Joseph Aoun, mis sous pression par le Hezbollah qui refuse de se laisser désarmer. Les précisions de notre correspondant Serge Berberi.",
+            "title": "Gaza et Cisjordanie : l'ONU demande 4,6 milliards de dollars pour faire face à l'urgence humanitaire",
+            "text": "La situation s’aggrave et les besoins augmentent fortement à Gaza et en Cisjordanie, deux territoires ravagés par la guerre, a averti mardi à Genève Ramiz Alakbarov, coordinateur spécial par intérim de l’ONU pour le processus de paix au Moyen-Orient, lors du lancement d’un plan de réponse aux besoins humanitaires pour 2027.",
             "truncated": false,
-            "source": "France 24",
-            "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-liban-emmanuel-macron-s-entretient-avec-le-pr%C3%A9sident-joseph-aoun",
-            "publishedAt": "2026-12-22T14:43:17+00:00"
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160054",
+            "publishedAt": "2026-12-22T12:00:00+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",

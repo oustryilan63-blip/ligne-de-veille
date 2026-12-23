@@ -1,7 +1,390 @@
 window.LDV_NEWS = {
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T14:10:34+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "La Suisse commande 32 canons antiaériens Skyranger pour protéger ses centrales et ses aérodromes, la France attend toujours le verdict…",
+      "url": "https://www.forum-militaire.fr/la-suisse-commande-32-canons-antiaeriens-skyranger-pour-proteger-ses-centrales-et-ses-aerodromes-la-france-attend-toujours-le-verdict-pour-son-systeme-samp-t-ng/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Armées de terre",
+        "Industrie",
+        "contrat",
+        "France",
+        "missile"
+      ],
+      "sourceExcerpt": {
+        "text": "La Suisse a signé l’achat de 32 canons antiaériens Skyranger 35 montés sur camion, livrables entre fin 2028 et début…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T12:13:00+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "First U.S. Navy MQ-25A Stingray Arrives at NAS Patuxent River",
+      "url": "https://www.navalnews.com/naval-news/2026/12/first-mq-25a-stingray-arrives-nas-patuxent-river/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "MQ-25",
+        "UAV",
+        "US Navy"
+      ],
+      "sourceExcerpt": {
+        "text": "An MQ-25A Stingray completed its first ferry flight to its primary test base on December 20, 2026, landing at Naval…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-23T14:27:46.466374+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/101718051-768x512.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « First U.S. Navy MQ-25A Stingray Arrives at NAS Patuxent River ».",
+        "credit": "A U.S. Navy MQ-25A Stingray rolls down the runway after landing at Naval Air Station Patuxent River following it's first nonstop ferry flight from from Mascoutah, Illinois. U.S. Navy photo.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/first-mq-25a-stingray-arrives-nas-patuxent-river/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/first-mq-25a-stingray-arrives-nas-patuxent-river/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-23",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/101718051-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T12:00:25+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Ce que Le Palais de Désérable dit de la géopolitique du vin",
+      "url": "https://www.revueconflits.com/ce-que-le-palais-de-deserable-dit-de-la-geopolitique-du-vin/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Géopolitique de la France",
+        "Histoire",
+        "Abonné",
+        "Agriculture",
+        "France",
+        "Union européenne",
+        "Vin"
+      ],
+      "imageCheckedAt": "2026-12-23T14:27:46.466374+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/sue-winston-gGs55RCA2MY-unsplash-scaled.jpg",
+        "kind": "article",
+        "alt": "Ce que Le Palais de Désérable dit de la géopolitique du vin",
+        "credit": "(C) Unsplash.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/ce-que-le-palais-de-deserable-dit-de-la-geopolitique-du-vin/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/ce-que-le-palais-de-deserable-dit-de-la-geopolitique-du-vin/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-23",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/sue-winston-gGs55RCA2MY-unsplash-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T11:52:36+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Italie dément tout transfert d’avions de combat Eurofighter F2000 T1 à l’Ukraine",
+      "url": "https://www.opex360.com/2026/12/23/litalie-dement-tout-transfert-davions-de-combat-eurofighter-f2000-t1-a-lukraine/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Forces aériennes",
+        "13e paquet d'aide militaire",
+        "aide militaire",
+        "aviation de combat",
+        "Eurofighter",
+        "F2000",
+        "Georgia Meloni",
+        "Italie",
+        "Mattteo Salvini",
+        "Ukraine"
+      ],
+      "sourceExcerpt": {
+        "text": "Aligner plusieurs modèles d’avions de combat n’est sans doute pas pertinent au regard des contraintes en matière de logistique, de…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-23T14:27:46.466374+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/italie-ef-2000-pitchblack-20240724.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « L’Italie dément tout transfert d’avions de combat Eurofighter F2000 T1 à l’Ukraine ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/23/litalie-dement-tout-transfert-davions-de-combat-eurofighter-f2000-t1-a-lukraine/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/23/litalie-dement-tout-transfert-davions-de-combat-eurofighter-f2000-t1-a-lukraine/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-23",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/italie-ef-2000-pitchblack-20240724.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T09:37:27+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Türkiye’s DESAN and US Firm ECR Sign MoU to Pursue US Navy Frigate Contract",
+      "url": "https://www.navalnews.com/naval-news/2026/12/desan-ecr-us-navy-frigate-contract/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Desan Shipyard",
+        "Frigate",
+        "US Navy"
+      ],
+      "sourceExcerpt": {
+        "text": "DESAN and ECR signed an MoU to pursue a US Navy frigate contract, proposing to build the first two ships…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-23T14:27:46.466374+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/desan-ecr-us-navy-frigate-partnership-767x431.jpg",
+        "kind": "article",
+        "alt": "Türkiye’s DESAN and US Firm ECR Sign MoU to Pursue US Navy Frigate Contract",
+        "credit": ": East Coast Repair & Fabrication.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/desan-ecr-us-navy-frigate-contract/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/desan-ecr-us-navy-frigate-contract/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-23",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/desan-ecr-us-navy-frigate-partnership.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T09:36:20+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "La France va devoir se passer de son porte-avions pendant 18 mois pour recharger les deux réacteurs nucléaires du Charles de Gaulle",
+      "url": "https://www.forum-militaire.fr/la-france-va-devoir-se-passer-de-son-porte-avions-pendant-18-mois-pour-recharger-les-deux-reacteurs-nucleaires-du-charles-de-gaulle/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Marines militaires",
+        "France",
+        "navire"
+      ],
+      "sourceExcerpt": {
+        "text": "Le porte-avions Charles de Gaulle se prépare à son dernier grand déploiement avant une immobilisation prévue de dix-huit mois à…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T09:13:57+00:00",
+      "source": "Forces Operations Blog",
+      "sourceType": "Presse spécialisée",
+      "title": "Un supplément de « Made in France » pour les artilleurs slovènes",
+      "url": "https://forcesoperations.com/un-supplement-de-made-in-france-pour-les-artilleurs-slovenes/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forces Operations Blog. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualités",
+        "artillerie",
+        "Atlas",
+        "Caesar",
+        "Slovénie",
+        "Thales"
+      ],
+      "sourceExcerpt": {
+        "text": "Après les canons CAESAR, la Slovénie se tourne à nouveau vers l'industrie française pour poursuivre la modernisation de ses capacités…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-23T14:27:46.466374+00:00",
+      "image": {
+        "src": "https://forcesoperations.com/wp-content/uploads/2026/12/Un-peu-plus-de-Made-in-France-pour-les-artilleurs-slovenes_001-394x218.png",
+        "kind": "article",
+        "alt": "Image principale de l’article « Un supplément de « Made in France » pour les artilleurs slovènes ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://forcesoperations.com/un-supplement-de-made-in-france-pour-les-artilleurs-slovenes/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://forcesoperations.com/un-supplement-de-made-in-france-pour-les-artilleurs-slovenes/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-23",
+        "assetUrl": "https://forcesoperations.com/wp-content/uploads/2026/12/Un-peu-plus-de-Made-in-France-pour-les-artilleurs-slovenes_001-394x218.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T08:56:53+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Et si ? L’AfD arrivait au pouvoir en Allemagne 3/3",
+      "url": "https://www.revueconflits.com/et-si-lafd-arrivait-au-pouvoir-en-allemagne-3-3/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Revue Conflits",
+        "Abonné",
+        "Allemagne",
+        "géoéconomie"
+      ],
+      "imageCheckedAt": "2026-12-23T14:27:46.466374+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/conflits-graph_2026-12-16_afd-scenarios.png",
+        "kind": "article",
+        "alt": "Et si ? L’AfD arrivait au pouvoir en Allemagne 3/3",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/et-si-lafd-arrivait-au-pouvoir-en-allemagne-3-3/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/et-si-lafd-arrivait-au-pouvoir-en-allemagne-3-3/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-23",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/conflits-graph_2026-12-16_afd-scenarios.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T08:54:49+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Corse : les résidences secondaires appartiennent d’abord aux Corses",
+      "url": "https://www.revueconflits.com/corse-les-residences-secondaires-appartiennent-dabord-aux-corses/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Géopolitique de la France",
+        "Abonné",
+        "Chemins de France",
+        "France"
+      ],
+      "imageCheckedAt": "2026-12-23T14:27:46.466374+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/corse-profils-communes.png",
+        "kind": "article",
+        "alt": "Corse : les résidences secondaires appartiennent d’abord aux Corses",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/corse-les-residences-secondaires-appartiennent-dabord-aux-corses/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/corse-les-residences-secondaires-appartiennent-dabord-aux-corses/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-23",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/corse-profils-communes.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T06:33:00+00:00",
+      "source": "Areion — Géopolitique",
+      "sourceType": "Presse spécialisée",
+      "title": "La France, en état de panique démographique ?",
+      "url": "https://www.areion24.news/2026/12/23/la-france-en-etat-de-panique-demographique/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Areion — Géopolitique. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Magazine Carto"
+      ],
+      "themes": [
+        "Géopolitique"
+      ],
+      "sourceExcerpt": {
+        "text": "La France a longtemps fait figure d’exception démographique en Europe grâce à une fécondité plus dynamique que celle de ses…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-23T14:27:46.466374+00:00",
+      "image": {
+        "src": "https://www.areion24.news/wp-content/uploads/2026/12/0105_Europe_France_Tyopologie_Demographie_V3-scaled.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « La France, en état de panique démographique ? ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.areion24.news/2026/12/23/la-france-en-etat-de-panique-demographique/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.areion24.news/2026/12/23/la-france-en-etat-de-panique-demographique/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-23",
+        "assetUrl": "https://www.areion24.news/wp-content/uploads/2026/12/0105_Europe_France_Tyopologie_Demographie_V3-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T00:01:03+00:00",
+      "source": "Ministère britannique de la Défense",
+      "sourceType": "Source officielle",
+      "title": "UK recycles nuclear submarine for first time",
+      "url": "https://www.gov.uk/government/news/uk-recycles-nuclear-submarine-for-first-time",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Ministère britannique de la Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "sourceExcerpt": {
+        "text": "A Royal Navy nuclear submarine that served the nation for decades has been structurally dismantled and prepared to be recycled…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-23T14:27:46.466374+00:00",
+      "image": {
+        "src": "https://assets.publishing.service.gov.uk/media/6b2a5bb7cca583e1904cd35c/s300_SDA-2025-039-1052.jpg",
+        "kind": "article",
+        "alt": "Image fournie avec cette publication par le ministère britannique de la Défense.",
+        "credit": "Ministry of Defence / Crown copyright",
+        "license": "OGL v3",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "sourceUrl": "https://www.gov.uk/government/news/uk-recycles-nuclear-submarine-for-first-time",
+        "provider": "gov-uk",
+        "rightsUrl": "https://www.gov.uk/government/news/uk-recycles-nuclear-submarine-for-first-time",
+        "evidence": "official-editorial-lead",
+        "checkedAt": "2026-12-23"
+      }
+    },
     {
       "date": "2026-12-22",
       "publishedAt": "2026-12-22T18:35:03+00:00",
@@ -126,6 +509,85 @@ window.LDV_NEWS = {
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-22",
         "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/ROKS-Dasan_Sea-Trial-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T15:26:02+00:00",
+      "source": "Blablachars",
+      "sourceType": "Presse spécialisée",
+      "title": "QUELQUES CHIFFRES POUR FINIR L'ANNEE.",
+      "url": "https://blablachars.blogspot.com/2026/12/quelques-chiffres-pour-finir-lannee.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Blablachars. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "chars",
+        "marché",
+        "perspectives",
+        "VCI"
+      ],
+      "sourceExcerpt": {
+        "text": "Le média Defence Agenda a publié au début du mois une étude complète sur les perspectives du marché mondial des…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-23T14:27:46.466374+00:00",
+      "image": {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0nWg6x-vErs2TT7zcqnpXdj-0x_stXr9hv3YeHoRSBdoro3A_nO8MdJVHDOpW86E7vpO9OnpXqtpMfCOlyGZBMpXLJBPGdzMBGlg37HUmM9SHDe8M46tjh_6nnznhRB8G1ufpBCqJ2SfRLIX1LAaEd7CZUIpqlkIs8jRus5sSL6qWxSjk9iMK1d3G_NY/w1200-h630-p-k-no-nu/Mod%C3%A8les%20chars.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « QUELQUES CHIFFRES POUR FINIR L'ANNEE. ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://blablachars.blogspot.com/2026/12/quelques-chiffres-pour-finir-lannee.html",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://blablachars.blogspot.com/2026/12/quelques-chiffres-pour-finir-lannee.html",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-23",
+        "assetUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0nWg6x-vErs2TT7zcqnpXdj-0x_stXr9hv3YeHoRSBdoro3A_nO8MdJVHDOpW86E7vpO9OnpXqtpMfCOlyGZBMpXLJBPGdzMBGlg37HUmM9SHDe8M46tjh_6nnznhRB8G1ufpBCqJ2SfRLIX1LAaEd7CZUIpqlkIs8jRus5sSL6qWxSjk9iMK1d3G_NY/w1200-h630-p-k-no-nu/Mod%C3%A8les%20chars.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T15:16:12+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Arabie saoudite a l’intention d’acquérir des satellites d’alerte avancée américains pour 12 milliards de dollars",
+      "url": "https://www.opex360.com/2026/12/22/larabie-saoudite-a-lintention-dacquerir-des-satellites-dalerte-avancee-americains-pour-12-milliards-de-dollars/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Défense antimissile",
+        "Espace",
+        "Moyen-Orient",
+        "alerte avancée",
+        "Arabie Saoudite",
+        "Etats-Unis",
+        "satellite"
+      ],
+      "sourceExcerpt": {
+        "text": "Actuellement, la capacité des États-Unis à détecter les départs de missiles balistiques repose sur le système SBIRS [Space-Based Infrared System],…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-23T14:27:46.466374+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/alerte-avancee-20261222.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « L’Arabie saoudite a l’intention d’acquérir des satellites d’alerte avancée américains pour 12 milliards de dollars ».",
+        "credit": "Northrop Grumman",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/22/larabie-saoudite-a-lintention-dacquerir-des-satellites-dalerte-avancee-americains-pour-12-milliards-de-dollars/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/22/larabie-saoudite-a-lintention-dacquerir-des-satellites-dalerte-avancee-americains-pour-12-milliards-de-dollars/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-23",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/alerte-avancee-20261222.jpg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -37597,7 +38059,7 @@ window.LDV_NEWS = {
       "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
     }
   ],
-  "checkedAt": "2026-12-22T21:42:50.953365+00:00",
+  "checkedAt": "2026-12-23T14:27:40.455896+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -37610,13 +38072,13 @@ window.LDV_NEWS = {
       {
         "source": "Sénat — Défense",
         "ok": true,
-        "recentItems": 2,
+        "recentItems": 0,
         "error": null
       },
       {
         "source": "Ministère britannique de la Défense",
         "ok": true,
-        "recentItems": 1,
+        "recentItems": 2,
         "error": null
       },
       {
@@ -37634,7 +38096,7 @@ window.LDV_NEWS = {
       {
         "source": "Forum Militaire",
         "ok": true,
-        "recentItems": 16,
+        "recentItems": 15,
         "error": null
       },
       {
@@ -37652,7 +38114,7 @@ window.LDV_NEWS = {
       {
         "source": "Forces Operations Blog",
         "ok": true,
-        "recentItems": 4,
+        "recentItems": 5,
         "error": null
       },
       {
@@ -37664,7 +38126,7 @@ window.LDV_NEWS = {
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 12,
+        "recentItems": 14,
         "error": null
       },
       {
@@ -37674,8 +38136,8 @@ window.LDV_NEWS = {
         "error": null
       }
     ],
-    "newItems": 8,
-    "articleImages": 906,
-    "duplicateHeadlinesSkipped": 0
+    "newItems": 13,
+    "articleImages": 917,
+    "duplicateHeadlinesSkipped": 1
   }
 };
