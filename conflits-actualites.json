@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-23T21:40:21.116844+00:00",
+  "checkedAt": "2026-12-24T14:28:45.091367+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -16,8 +16,16 @@
   },
   "topics": {
     "ukraine-guerre-enjeux": {
-      "changedAt": "2026-12-23T14:27:40.455896+00:00",
+      "changedAt": "2026-12-24T14:28:45.091367+00:00",
       "items": [
+        {
+          "title": "Entretien avec Skahl, combattant français dans les unités d’assaut ukrainiennes",
+          "url": "https://www.revueconflits.com/avant-les-drones-il-y-avait-beaucoup-de-combat-urbain-maintenant-les-assauts-cest-la-foret-entretien-avec-skahl-combattant-francais-dans-les-unites-dass/",
+          "source": "Revue Conflits",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-12-24T08:00:38+00:00",
+          "language": "fr"
+        },
         {
           "title": "L’Italie dément tout transfert d’avions de combat Eurofighter F2000 T1 à l’Ukraine",
           "url": "https://www.opex360.com/2026/12/23/litalie-dement-tout-transfert-davions-de-combat-eurofighter-f2000-t1-a-lukraine/",
@@ -45,7 +53,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-23T21:40:26.357204+00:00",
+        "checkedAt": "2026-12-24T14:29:17.565533+00:00",
         "updatedAt": "2026-12-23T14:27:48.580614+00:00",
         "status": "retained",
         "paragraphs": [
@@ -108,7 +116,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-23T21:40:26.357204+00:00",
+        "checkedAt": "2026-12-24T14:29:17.565533+00:00",
         "updatedAt": "2026-12-16T17:39:12.448675+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -179,10 +187,18 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-23T21:40:26.357204+00:00",
-        "updatedAt": "2026-12-23T21:40:26.357204+00:00",
+        "checkedAt": "2026-12-24T14:29:17.565533+00:00",
+        "updatedAt": "2026-12-24T14:29:17.565533+00:00",
         "status": "updated",
         "paragraphs": [
+          {
+            "title": "La détresse des palestiniens à Gaza submergés par les intempéries",
+            "text": "Des centaines de milliers de déplacés palestiniens éprouvent un hiver infernal avec très peu d'aide humanitaire.",
+            "truncated": false,
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-la-d%C3%A9tresse-des-palestiniens-%C3%A0-gaza-submerg%C3%A9s-par-les-intemp%C3%A9ries",
+            "publishedAt": "2026-12-24T14:19:40+00:00"
+          },
           {
             "title": "Le nouveau Premier ministre israélien Eisenkot a rencontré Trump pour un premier échange",
             "text": "Le nouveau Premier ministre israélien Gadi Eisenkot a rencontré Donald Trump mardi 22 décembre à la résidence Mar-a-Lago, en Floride. \"C'est un honneur d'être ici avec le président Trump, le meilleur ami d'Israël. J'aimerais vous remercier pour votre contribution à notre sécurité nationale et à notre prospérité\", a déclaré Gadi Eisenkot.",
@@ -190,14 +206,6 @@
             "source": "France 24",
             "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-le-nouveau-premier-ministre-isra%C3%A9lien-eisenkot-a-rencontr%C3%A9-trump-pour-un-premier-%C3%A9change",
             "publishedAt": "2026-12-23T10:46:45+00:00"
-          },
-          {
-            "title": "Macron fait ses adieux au Liban, sans \"regret\"",
-            "text": "Des \"impatiences\" mais pas de \"regret\" : Emmanuel Macron a fait mardi le bilan à chaud de son action pour le Liban, pays auquel il vient de dire au revoir après un déplacement hautement symbolique centré sur la question de l'après-Finul.",
-            "truncated": false,
-            "source": "France 24",
-            "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-la-france-soutient-la-reconstruction-du-liban-assure-macron-en-quittant-beyrouth",
-            "publishedAt": "2026-12-22T16:12:51+00:00"
           }
         ],
         "sources": [

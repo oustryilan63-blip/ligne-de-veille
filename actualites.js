@@ -1,7 +1,346 @@
 window.LDV_NEWS = {
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T14:05:19+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Le char Leclerc n’est plus fabriqué depuis 2007 et la France n’a jamais relancé sa chaîne, l’Allemagne a sorti d’usine en 2025 son premier…",
+      "url": "https://www.forum-militaire.fr/le-char-leclerc-nest-plus-fabrique-depuis-2007-et-la-france-na-jamais-relance-sa-chaine-lallemagne-a-sorti-dusine-en-2025-son-premier-leopard-2-neuf-depuis-1992/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Armées",
+        "Armées de terre",
+        "Industrie",
+        "char",
+        "France",
+        "Histoire"
+      ],
+      "sourceExcerpt": {
+        "text": "Le dernier char Leclerc neuf a été livré à l’armée de Terre en 2007 : la commande avait été divisée…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T13:26:13+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "China’s nuclear buildup. Interview with Tong Zhao",
+      "url": "https://www.revueconflits.com/chinas-nuclear-buildup-interview-with-tong-zhao/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Conflits in English",
+        "Abonné"
+      ],
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/SIPA_sipausa31716830_000001-scaled.jpg",
+        "kind": "article",
+        "alt": "China’s nuclear buildup. Interview with Tong Zhao",
+        "credit": "Construction d'une île nucléaire à la centrale nucléaire de Xuwei, à Lianyungang, dans la province du Jiangsu (est de la Chine), le vendredi 6 novembre 2026. Premier projet commercial au monde combinant un réacteur à eau pressurisée (REP) et un réacteur à gaz à haute température (RGHT), il devrait fournir 32,5 millions de tonnes de vapeur industrielle par an à la zone pétrochimique locale et 11,5 milliards de kilowattheures d'électricité au réseau électrique chaque année.(C) Sipa (31716830 000001)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/chinas-nuclear-buildup-interview-with-tong-zhao/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/chinas-nuclear-buildup-interview-with-tong-zhao/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-24",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/SIPA_sipausa31716830_000001-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T12:04:49+00:00",
+      "source": "Ministère britannique de la Défense",
+      "sourceType": "Source officielle",
+      "title": "Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures",
+      "url": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Ministère britannique de la Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "sourceExcerpt": {
+        "text": "Defence sites will be better protected from hostile drones as restricted airspace is introduced over 155 new sites across the…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00",
+      "image": {
+        "src": "https://assets.publishing.service.gov.uk/media/63495d468fa8f5346732690e/s300_ministry-of-defence-building.jpg",
+        "kind": "article",
+        "alt": "Image fournie avec cette publication par le ministère britannique de la Défense.",
+        "credit": "Ministry of Defence / Crown copyright",
+        "license": "OGL v3",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "sourceUrl": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
+        "provider": "gov-uk",
+        "rightsUrl": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
+        "evidence": "official-editorial-lead",
+        "checkedAt": "2026-12-24"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T11:41:36+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le ministère des Armées se met en quête d’un nouvel hélicoptère pour la formation initiale des pilotes militaires",
+      "url": "https://www.opex360.com/2026/12/24/le-ministere-des-armees-se-met-en-quete-dun-nouvel-helicoptere-pour-la-formation-initiale-des-pilotes-militaires/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces terrestres",
+        "ALAT",
+        "Dax",
+        "demande d'informations",
+        "DMAé",
+        "EALAT",
+        "École de l'aviation légère de l'armée de Terre",
+        "formation",
+        "H120",
+        "hélicoptère",
+        "Helidax",
+        "marché"
+      ],
+      "sourceExcerpt": {
+        "text": "Les futurs pilotes militaires d’hélicoptères commencent tous leur formation à l’École de l’aviation légère de l’armée de Terre [EALAT], implantée…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/ealat-20261224.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le ministère des Armées se met en quête d’un nouvel hélicoptère pour la formation initiale des pilotes militaires ».",
+        "credit": "EALAT / Armée de Terre",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/24/le-ministere-des-armees-se-met-en-quete-dun-nouvel-helicoptere-pour-la-formation-initiale-des-pilotes-militaires/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/24/le-ministere-des-armees-se-met-en-quete-dun-nouvel-helicoptere-pour-la-formation-initiale-des-pilotes-militaires/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-24",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/ealat-20261224.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T10:30:01+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Raytheon Eyes SPY-6 Integration on Japan’s Aegis and Non-Aegis Warships",
+      "url": "https://www.navalnews.com/features/2026/12/raytheon-spy-6-japan-aegis-non-aegis-warships/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Features",
+        "News",
+        "JMSDF",
+        "Raytheon",
+        "SPY-6"
+      ],
+      "sourceExcerpt": {
+        "text": "Raytheon tells Naval News SPY-6 could fit Japan’s Aegis and non-Aegis ships, including Mogami-class frigates, alongside a JPY 949M supplier…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/mogami-ffm-jmsdf-spy-6-768x548.jpg",
+        "kind": "article",
+        "alt": "JMSDF Mogami-class frigate JS Yahagi (FFM-5) maneuvering at sea",
+        "credit": "The Japan Maritime Self-Defense Force (JMSDF) Mogami-class frigate JS Yahagi (FFM-5) underway at sea. Raytheon has told Naval News that its AN/SPY-6 radar family could technically be integrated with indigenous Japanese combat management systems aboard platforms such as the Mogami-class and New FFM frigates, though Japan has not selected SPY-6 for either program. JMSDF photo.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/features/2026/12/raytheon-spy-6-japan-aegis-non-aegis-warships/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/features/2026/12/raytheon-spy-6-japan-aegis-non-aegis-warships/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-24",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/mogami-ffm-jmsdf-spy-6-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T08:53:05+00:00",
+      "source": "Forces Operations Blog",
+      "sourceType": "Presse spécialisée",
+      "title": "L’appui à la formation initiale des pilotes d’hélicoptère potentiellement remis en jeu",
+      "url": "https://forcesoperations.com/lappui-a-la-formation-initiale-des-pilotes-dhelicoptere-potentiellement-remis-en-jeu/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forces Operations Blog. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualités",
+        "6e RHC",
+        "ALAT",
+        "DMAé",
+        "HeliDax"
+      ],
+      "sourceExcerpt": {
+        "text": "Vingt ans après avoir misé sur son externalisation, l'appui à la formation initiale des pilotes d'hélicoptères français devrait être remise…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00",
+      "image": {
+        "src": "https://forcesoperations.com/wp-content/uploads/2026/12/Lappui-a-la-formation-initiale-des-pilotes-dhelicoptere-potentiellement-remis-en-jeu_001-394x218.png",
+        "kind": "article",
+        "alt": "Image principale de l’article « L’appui à la formation initiale des pilotes d’hélicoptère potentiellement remis en jeu ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://forcesoperations.com/lappui-a-la-formation-initiale-des-pilotes-dhelicoptere-potentiellement-remis-en-jeu/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://forcesoperations.com/lappui-a-la-formation-initiale-des-pilotes-dhelicoptere-potentiellement-remis-en-jeu/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-24",
+        "assetUrl": "https://forcesoperations.com/wp-content/uploads/2026/12/Lappui-a-la-formation-initiale-des-pilotes-dhelicoptere-potentiellement-remis-en-jeu_001-394x218.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T08:08:13+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Depuis 91 ans, la France possède un record mondial de vitesse signé par son contre-torpilleur Le Terrible « f1lashé » à 83,4 km/h en 1935",
+      "url": "https://www.forum-militaire.fr/depuis-91-ans-la-france-possede-un-record-mondial-de-vitesse-signe-par-son-contre-torpilleur-le-terrible-f1lashe-a-834-km-h-en-1935/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Marines militaires",
+        "Histoire",
+        "navire"
+      ],
+      "sourceExcerpt": {
+        "text": "Le 30 juillet 1935, au large des îles Glénans, un contre-torpilleur français atteignait la vitesse exceptionnelle de 45,029 nœuds, soit…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T08:00:38+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Entretien avec Skahl, combattant français dans les unités d’assaut ukrainiennes",
+      "url": "https://www.revueconflits.com/avant-les-drones-il-y-avait-beaucoup-de-combat-urbain-maintenant-les-assauts-cest-la-foret-entretien-avec-skahl-combattant-francais-dans-les-unites-dass/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Revue Conflits",
+        "Abonné",
+        "Entretien",
+        "Guerre en Ukraine",
+        "Reportage"
+      ],
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/11/Skhal-scaled.jpg",
+        "kind": "article",
+        "alt": "Entretien avec Skahl, combattant français dans les unités d’assaut ukrainiennes",
+        "credit": "Skhal à Zaporijia, le long du Dniepr, où nous l'avons rencontré. (C) Murray Wegeler.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/avant-les-drones-il-y-avait-beaucoup-de-combat-urbain-maintenant-les-assauts-cest-la-foret-entretien-avec-skahl-combattant-francais-dans-les-unites-dass/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/avant-les-drones-il-y-avait-beaucoup-de-combat-urbain-maintenant-les-assauts-cest-la-foret-entretien-avec-skahl-combattant-francais-dans-les-unites-dass/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-24",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/11/Skhal-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T07:10:32+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Serbie : la transition politique avance sur fond de soupçons de sabotage russe",
+      "url": "https://www.revueconflits.com/serbie-la-transition-politique-avance-sur-fond-de-soupcons-de-sabotage-russe/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Abonné",
+        "Serbie"
+      ],
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/10/SIPA_ap23069596_000129-scaled.jpg",
+        "kind": "article",
+        "alt": "Serbie : la transition politique avance sur fond de soupçons de sabotage russe",
+        "credit": "People celebrate after Aleksandar Vucic, leader of the right-wing Serbian Progressive Party (SNS) , seen on the top display, conceded defeat in the parliamentary election in Belgrade, Serbia, Sunday, Oct. 25, 2026. (AP Photo/Armin Durgut)/XVG230/26298761462548//2610252210",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/serbie-la-transition-politique-avance-sur-fond-de-soupcons-de-sabotage-russe/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/serbie-la-transition-politique-avance-sur-fond-de-soupcons-de-sabotage-russe/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-24",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/10/SIPA_ap23069596_000129-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T06:19:52+00:00",
+      "source": "Areion — Géopolitique",
+      "sourceType": "Presse spécialisée",
+      "title": "L’harmonie asiatique, un nouveau paradigme pour faire la paix au XXIe siècle ?",
+      "url": "https://www.areion24.news/2026/12/24/lharmonie-asiatique-un-nouveau-paradigme-pour-faire-la-paix-au-xxie-siecle/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Areion — Géopolitique. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Magazine Les Grands Dossiers de Diplomatie"
+      ],
+      "themes": [
+        "Géopolitique"
+      ],
+      "sourceExcerpt": {
+        "text": "Vous avez publié en 2025 un rapport intitulé « Repenser l’harmonie en Asie » (1). Comment définissez vous l’héritage philosophique…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00",
+      "image": {
+        "src": "https://www.areion24.news/wp-content/uploads/2026/12/55659946795_10bf09eb9a_o.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « L’harmonie asiatique, un nouveau paradigme pour faire la paix au XXIe siècle ? ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.areion24.news/2026/12/24/lharmonie-asiatique-un-nouveau-paradigme-pour-faire-la-paix-au-xxie-siecle/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.areion24.news/2026/12/24/lharmonie-asiatique-un-nouveau-paradigme-pour-faire-la-paix-au-xxie-siecle/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-24",
+        "assetUrl": "https://www.areion24.news/wp-content/uploads/2026/12/55659946795_10bf09eb9a_o.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-12-23",
       "publishedAt": "2026-12-23T18:24:06+00:00",
@@ -89,6 +428,50 @@ window.LDV_NEWS = {
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-23",
         "assetUrl": "https://www.opex360.com/wp-content/uploads/gripen-taurus-20260824.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T15:20:00+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Un F/A-18 Hornet finlandais a abattu un drone inconnu près de la ville de Pihtipudas",
+      "url": "https://www.opex360.com/2026/12/23/un-f-a-18-hornet-finlandais-a-abattu-un-drone-inconnu-pres-de-la-ville-de-pihtipudas/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces aériennes",
+        "Otan",
+        "AIM-120 AMRAAM",
+        "drone",
+        "F/A-18 Hornet",
+        "Finlande",
+        "force aérienne finlandaise",
+        "interception",
+        "Pihtipudas",
+        "Système intégré de défense aérienne et antimissile"
+      ],
+      "sourceExcerpt": {
+        "text": "Entre 2014 et 2021, sur fond de tensions engendrées par l’annexion de la Crimée, Helsinki a recensé, chaque année, entre…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/f18-finlande-20261223.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Un F/A-18 Hornet finlandais a abattu un drone inconnu près de la ville de Pihtipudas ».",
+        "credit": "Ministère finlandais de la Défense",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/23/un-f-a-18-hornet-finlandais-a-abattu-un-drone-inconnu-pres-de-la-ville-de-pihtipudas/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/23/un-f-a-18-hornet-finlandais-a-abattu-un-drone-inconnu-pres-de-la-ville-de-pihtipudas/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-24",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/f18-finlande-20261223.jpg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -480,6 +863,44 @@ window.LDV_NEWS = {
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-23",
         "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/corse-profils-communes.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T08:50:06+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Italy Signs Contract Addendum for Sixth Next-Generation Coastal Minehunter",
+      "url": "https://www.navalnews.com/naval-news/2026/12/italy-sixth-next-generation-coastal-minehunter/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Intermarine",
+        "Italian Navy",
+        "Mine Warfare"
+      ],
+      "sourceExcerpt": {
+        "text": "Intermarine and Leonardo signed an addendum for a sixth Italian Navy Next-Generation Coastal Minehunter (CNG-C), leaving two options under the…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2025/10/intermarine1-768x578.jpeg",
+        "kind": "article",
+        "alt": "Next-Generation Coastal Minehunter",
+        "credit": "Next-Generation Coastal Minehunter",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/italy-sixth-next-generation-coastal-minehunter/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/italy-sixth-next-generation-coastal-minehunter/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-24",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2025/10/intermarine1.jpeg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -4538,7 +4959,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
     },
     {
       "date": "2026-12-16",
@@ -4551,7 +4972,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
     },
     {
       "date": "2026-12-15",
@@ -6805,7 +7226,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
     },
     {
       "date": "2026-12-10",
@@ -6818,7 +7239,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
     },
     {
       "date": "2026-12-09",
@@ -7285,7 +7706,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
     },
     {
       "date": "2026-12-09",
@@ -7298,7 +7719,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
     },
     {
       "date": "2026-12-08",
@@ -10364,7 +10785,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
     },
     {
       "date": "2026-12-02",
@@ -10377,7 +10798,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
     },
     {
       "date": "2026-12-01",
@@ -13843,7 +14264,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
     },
     {
       "date": "2026-11-23",
@@ -15211,7 +15632,7 @@ window.LDV_NEWS = {
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
     },
     {
       "date": "2026-11-20",
@@ -30335,7 +30756,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
     },
     {
       "date": "2026-10-23",
@@ -30348,7 +30769,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
     },
     {
       "date": "2026-10-22",
@@ -30972,7 +31393,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
     },
     {
       "date": "2026-10-21",
@@ -38075,7 +38496,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
     },
     {
       "date": "2026-10-07",
@@ -38289,10 +38710,10 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-22T21:42:56.717570+00:00"
+      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
     }
   ],
-  "checkedAt": "2026-12-23T21:40:21.116844+00:00",
+  "checkedAt": "2026-12-24T14:28:45.091367+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -38311,7 +38732,7 @@ window.LDV_NEWS = {
       {
         "source": "Ministère britannique de la Défense",
         "ok": true,
-        "recentItems": 2,
+        "recentItems": 3,
         "error": null
       },
       {
@@ -38347,7 +38768,7 @@ window.LDV_NEWS = {
       {
         "source": "Forces Operations Blog",
         "ok": true,
-        "recentItems": 4,
+        "recentItems": 5,
         "error": null
       },
       {
@@ -38359,7 +38780,7 @@ window.LDV_NEWS = {
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 12,
+        "recentItems": 11,
         "error": null
       },
       {
@@ -38369,8 +38790,8 @@ window.LDV_NEWS = {
         "error": null
       }
     ],
-    "newItems": 6,
-    "articleImages": 923,
-    "duplicateHeadlinesSkipped": 1
+    "newItems": 12,
+    "articleImages": 933,
+    "duplicateHeadlinesSkipped": 0
   }
 };
