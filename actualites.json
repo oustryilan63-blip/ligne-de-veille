@@ -4,6 +4,94 @@
   "items": [
     {
       "date": "2026-12-24",
+      "publishedAt": "2026-12-24T18:58:47+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "L’armée de l’Air & de l’Espace valide une nouvelle capacité pour le drone MQ-9A Reaper",
+      "url": "https://www.opex360.com/2026/12/24/larmee-de-lair-de-lespace-valide-une-nouvelle-capacite-pour-le-drone-mq-9a-reaper/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces aériennes",
+        "33e ESRA",
+        "aAE",
+        "armée de l'Air & de l'Espace",
+        "CEAM",
+        "drone",
+        "FR-ACE",
+        "MORANE",
+        "MQ-9A Reaper",
+        "RAMTS"
+      ],
+      "sourceExcerpt": {
+        "text": "Que ce soit à cause d’une dégradation des conditions météorologiques, d’une avarie ou, plus simplement d’un impératif opérationnel, il peut…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-24T21:42:28.988431+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/reaper-corse-20260615.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « L’armée de l’Air & de l’Espace valide une nouvelle capacité pour le drone MQ-9A Reaper ».",
+        "credit": "armée de l’Air & de l’Espace",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/24/larmee-de-lair-de-lespace-valide-une-nouvelle-capacite-pour-le-drone-mq-9a-reaper/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/24/larmee-de-lair-de-lespace-valide-une-nouvelle-capacite-pour-le-drone-mq-9a-reaper/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-24",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/reaper-corse-20260615.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T17:26:04+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "La Royal Navy risque d’être dépourvue de frégates de lutte anti-sous-marine en 2028",
+      "url": "https://www.opex360.com/2026/12/24/la-royal-navy-risque-detre-depourvue-de-fregate-de-lutte-anti-sous-marine-en-2028/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Forces navales",
+        "frégate",
+        "lutte anti-sous-marine",
+        "retrait",
+        "Royal Navy",
+        "Royaume-Uni",
+        "Type 23",
+        "type 26",
+        "Type 31"
+      ],
+      "sourceExcerpt": {
+        "text": "Publié en octobre, un rapport parlementaire britannique s’était inquiété de la capacité de la Royal Navy à traquer les sous-marins…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-24T21:42:28.988431+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/hmsmontrose-20190711.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « La Royal Navy risque d’être dépourvue de frégates de lutte anti-sous-marine en 2028 ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/24/la-royal-navy-risque-detre-depourvue-de-fregate-de-lutte-anti-sous-marine-en-2028/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/24/la-royal-navy-risque-detre-depourvue-de-fregate-de-lutte-anti-sous-marine-en-2028/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-24",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/hmsmontrose-20190711.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-24",
       "publishedAt": "2026-12-24T14:05:19+00:00",
       "source": "Forum Militaire",
       "sourceType": "Presse spécialisée",
@@ -305,6 +393,42 @@
     },
     {
       "date": "2026-12-24",
+      "publishedAt": "2026-12-24T06:45:30+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Ormuz : 2,7 navires par jour",
+      "url": "https://www.revueconflits.com/ormuz-27-navires-par-jour/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Économie, énergies et entreprises",
+        "Escalade en Iran",
+        "Moyen-Orient",
+        "Abonné",
+        "géoéconomie",
+        "mer"
+      ],
+      "imageCheckedAt": "2026-12-24T21:42:28.988431+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/conflits-graph_2026-12-13_ormuz-trafic.png",
+        "kind": "article",
+        "alt": "Ormuz : 2,7 navires par jour",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/ormuz-27-navires-par-jour/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/ormuz-27-navires-par-jour/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-24",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/conflits-graph_2026-12-13_ormuz-trafic.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-24",
       "publishedAt": "2026-12-24T06:19:52+00:00",
       "source": "Areion — Géopolitique",
       "sourceType": "Presse spécialisée",
@@ -338,6 +462,40 @@
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-24",
         "assetUrl": "https://www.areion24.news/wp-content/uploads/2026/12/55659946795_10bf09eb9a_o.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T03:22:37+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "L’arsenal nucléaire chinois en plein essor. Entretien avec Tong Zhao",
+      "url": "https://www.revueconflits.com/larsenal-nucleaire-chinois-en-plein-essor-entretien-avec-tong-zhao/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Asie",
+        "Abonné",
+        "Chine",
+        "Nucléaire"
+      ],
+      "imageCheckedAt": "2026-12-24T21:42:28.988431+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/SIPA_sipausa31716830_000001-scaled.jpg",
+        "kind": "article",
+        "alt": "L’arsenal nucléaire chinois en plein essor. Entretien avec Tong Zhao",
+        "credit": "Construction d'une île nucléaire à la centrale nucléaire de Xuwei, à Lianyungang, dans la province du Jiangsu (est de la Chine), le vendredi 6 novembre 2026. Premier projet commercial au monde combinant un réacteur à eau pressurisée (REP) et un réacteur à gaz à haute température (RGHT), il devrait fournir 32,5 millions de tonnes de vapeur industrielle par an à la zone pétrochimique locale et 11,5 milliards de kilowattheures d'électricité au réseau électrique chaque année.(C) Sipa (31716830 000001)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/larsenal-nucleaire-chinois-en-plein-essor-entretien-avec-tong-zhao/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/larsenal-nucleaire-chinois-en-plein-essor-entretien-avec-tong-zhao/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-24",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/SIPA_sipausa31716830_000001-scaled.jpg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -38713,7 +38871,7 @@
       "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
     }
   ],
-  "checkedAt": "2026-12-24T14:28:45.091367+00:00",
+  "checkedAt": "2026-12-24T21:42:24.781563+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -38768,7 +38926,7 @@
       {
         "source": "Forces Operations Blog",
         "ok": true,
-        "recentItems": 5,
+        "recentItems": 4,
         "error": null
       },
       {
@@ -38790,8 +38948,8 @@
         "error": null
       }
     ],
-    "newItems": 12,
-    "articleImages": 933,
+    "newItems": 4,
+    "articleImages": 937,
     "duplicateHeadlinesSkipped": 0
   }
 }

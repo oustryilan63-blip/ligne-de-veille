@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-24T14:28:45.091367+00:00",
+  "checkedAt": "2026-12-24T21:42:24.781563+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -53,7 +53,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-24T14:29:17.565533+00:00",
+        "checkedAt": "2026-12-24T21:42:31.031008+00:00",
         "updatedAt": "2026-12-23T14:27:48.580614+00:00",
         "status": "retained",
         "paragraphs": [
@@ -79,7 +79,7 @@
       }
     },
     "taiwan-detroit-tensions": {
-      "changedAt": "2026-12-19T12:50:24.501115+00:00",
+      "changedAt": "2026-12-24T21:42:24.781563+00:00",
       "items": [
         {
           "title": "Taiwan’s Kang Ding-class Frigate Seen With New Hua Yang VLS",
@@ -104,19 +104,11 @@
           "sourceType": "Presse spécialisée",
           "publishedAt": "2026-12-14T03:29:16+00:00",
           "language": "fr"
-        },
-        {
-          "title": "Taiwan Receives First Two MQ-9B SeaGuardian UAVs",
-          "url": "https://www.navalnews.com/naval-news/2026/12/taiwan-receives-first-two-mq-9b-seaguardian-uavs/",
-          "source": "Naval News",
-          "sourceType": "Presse spécialisée",
-          "publishedAt": "2026-12-10T15:18:28+00:00",
-          "language": "en"
         }
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-24T14:29:17.565533+00:00",
+        "checkedAt": "2026-12-24T21:42:31.031008+00:00",
         "updatedAt": "2026-12-16T17:39:12.448675+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -150,8 +142,16 @@
       }
     },
     "moyen-orient-conflits": {
-      "changedAt": "2026-12-22T14:40:51.368156+00:00",
+      "changedAt": "2026-12-24T21:42:24.781563+00:00",
       "items": [
+        {
+          "title": "Ormuz : 2,7 navires par jour",
+          "url": "https://www.revueconflits.com/ormuz-27-navires-par-jour/",
+          "source": "Revue Conflits",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-12-24T06:45:30+00:00",
+          "language": "fr"
+        },
         {
           "title": "Liban : le Premier ministre appelle à l’unité après la mort d’un partisan du Hezbollah",
           "url": "https://www.revueconflits.com/liban-le-premier-ministre-appelle-a-lunite-apres-la-mort-dun-partisan-du-hezbollah/",
@@ -175,21 +175,13 @@
           "sourceType": "Presse spécialisée",
           "publishedAt": "2026-12-17T17:42:01+00:00",
           "language": "fr"
-        },
-        {
-          "title": "Ormuz : un détroit sans véritable échappatoire",
-          "url": "https://www.revueconflits.com/ormuz-un-detroit-sans-veritable-echappatoire/",
-          "source": "Revue Conflits",
-          "sourceType": "Presse spécialisée",
-          "publishedAt": "2026-12-17T08:01:01+00:00",
-          "language": "fr"
         }
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-24T14:29:17.565533+00:00",
+        "checkedAt": "2026-12-24T21:42:31.031008+00:00",
         "updatedAt": "2026-12-24T14:29:17.565533+00:00",
-        "status": "updated",
+        "status": "unchanged",
         "paragraphs": [
           {
             "title": "La détresse des palestiniens à Gaza submergés par les intempéries",
