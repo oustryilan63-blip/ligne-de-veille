@@ -1,7 +1,286 @@
 window.LDV_NEWS = {
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T11:21:51+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le blindé Jaguar a démontré sa capacité à évoluer en milieu montagnard",
+      "url": "https://www.opex360.com/2026/12/25/le-blinde-jaguar-a-demontre-sa-capacite-a-evoluer-en-milieu-montagnard/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces terrestres",
+        "27e BIM",
+        "4e Régiment de Chasseurs",
+        "armée de terre",
+        "CERCES 26",
+        "EBRC",
+        "évaluation",
+        "Jaguar",
+        "montagne",
+        "Scorpion",
+        "STAT"
+      ],
+      "sourceExcerpt": {
+        "text": "Encore mis en œuvre par le 4e Régiment de Chasseurs [RCh], rattaché à la 27e Brigade d’Infanterie de Montagne [BIM],…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-25T14:22:20.164025+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/jaguar-montagne-20261225.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le blindé Jaguar a démontré sa capacité à évoluer en milieu montagnard ».",
+        "credit": "Section technique de l’armée de Terre",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/25/le-blinde-jaguar-a-demontre-sa-capacite-a-evoluer-en-milieu-montagnard/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/25/le-blinde-jaguar-a-demontre-sa-capacite-a-evoluer-en-milieu-montagnard/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-25",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/jaguar-montagne-20261225.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T10:36:14+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
+      "url": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Japan",
+        "JMSDF"
+      ],
+      "sourceExcerpt": {
+        "text": "Japan's FY2027 draft defense budget reaches a record ¥13.39T ($82.7B), funding VLS submarine plans, hypersonic missile R&D, and three new…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-25T14:22:20.164025+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/VLS-submarine-767x459.jpeg",
+        "kind": "article",
+        "alt": "Japan Approves Record Draft Defense Budget with New VLS Submarine",
+        "credit": "Conceptual illustration of the operation of a submarine-launched vertical launching system (VLS). (Japan Ministry of Defense)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-25",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/VLS-submarine.jpeg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T10:00:12+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Zone Militaire vous souhaite un très joyeux Noël 2026 !",
+      "url": "https://www.opex360.com/2026/12/25/zone-militaire-vous-souhaite-un-tres-joyeux-noel-2026/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Non classé",
+        "Noël",
+        "voeux"
+      ],
+      "sourceExcerpt": {
+        "text": "Voici donc Noël. En ce jour si particulier qui appelle la joie, l’espérance et la concorde, que vous soyez en…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-25T14:22:20.164025+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/noel-2026.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Zone Militaire vous souhaite un très joyeux Noël 2026 ! ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/25/zone-militaire-vous-souhaite-un-tres-joyeux-noel-2026/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/25/zone-militaire-vous-souhaite-un-tres-joyeux-noel-2026/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-25",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/noel-2026.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T09:22:43+00:00",
+      "source": "Forces Operations Blog",
+      "sourceType": "Presse spécialisée",
+      "title": "Le plan du SSA pour transformer trains et bus en ambulances improvisées",
+      "url": "https://forcesoperations.com/le-plan-du-ssa-pour-transformer-trains-et-bus-en-ambulances-improvisees/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forces Operations Blog. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualités",
+        "MEDEVAC",
+        "Service de santé des armées",
+        "soutien santé"
+      ],
+      "sourceExcerpt": {
+        "text": "Modifier certains véhicules civils pour l'évacuation médicale, c'est l'idée soutenue par le Service de santé des armées (SSA) pour répondre…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-25T14:22:20.164025+00:00",
+      "image": {
+        "src": "https://forcesoperations.com/wp-content/uploads/2026/12/Le-plan-du-SSA-pour-transformer-trains-et-bus-en-ambulances-improvisees_001-394x218.png",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le plan du SSA pour transformer trains et bus en ambulances improvisées ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://forcesoperations.com/le-plan-du-ssa-pour-transformer-trains-et-bus-en-ambulances-improvisees/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://forcesoperations.com/le-plan-du-ssa-pour-transformer-trains-et-bus-en-ambulances-improvisees/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-25",
+        "assetUrl": "https://forcesoperations.com/wp-content/uploads/2026/12/Le-plan-du-SSA-pour-transformer-trains-et-bus-en-ambulances-improvisees_001-394x218.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T08:39:42+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "La France et l’Allemagne préparent le canon « du futur » qui équipera les futurs destroyers français et qui ne tirera aucun obus",
+      "url": "https://www.forum-militaire.fr/ce-canon-electromagnetique-pourrait-bientot-equiper-les-destroyers-francais/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Marines militaires",
+        "France",
+        "navire"
+      ],
+      "sourceExcerpt": {
+        "text": "Pendant qu’au stand voisin Naval Group présentait le SCX-26, nouveau concept de destroyer pensé pour la décennie 2040, l’Institut franco-allemand…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T08:18:49+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Conflit certain – Les États-Unis attaquent Cuba (1/5). État des lieux",
+      "url": "https://www.revueconflits.com/conflit-certain-les-etats-unis-attaquent-cuba-1-5-lile-lannee-2026-et-ceux-qui-decident/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Amérique",
+        "Amérique latine",
+        "Abonné",
+        "Cuba",
+        "géoéconomie"
+      ],
+      "imageCheckedAt": "2026-12-25T14:22:20.164025+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2019/06/obama-castro-2015-cuba.png",
+        "kind": "article",
+        "alt": "Conflit certain – Les États-Unis attaquent Cuba (1/5). État des lieux",
+        "credit": "Barack Obama et Raul Castro à Cuba le 21 mars 2016. SIPA, AP22191339_000002",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/conflit-certain-les-etats-unis-attaquent-cuba-1-5-lile-lannee-2026-et-ceux-qui-decident/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/conflit-certain-les-etats-unis-attaquent-cuba-1-5-lile-lannee-2026-et-ceux-qui-decident/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-25",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2019/06/obama-castro-2015-cuba.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T04:32:21+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Joyeux Noël !",
+      "url": "https://www.revueconflits.com/joyeux-noel-4/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Revue Conflits",
+        "Littérature"
+      ],
+      "imageCheckedAt": "2026-12-25T14:22:20.164025+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2022/12/Noel-scaled.jpg",
+        "kind": "article",
+        "alt": "Joyeux Noël !",
+        "credit": "Lorenzo Monaco, 1406, Nativité (c) MET",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/joyeux-noel-4/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/joyeux-noel-4/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-25",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2022/12/Noel-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T03:00:27+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Livres – 25 décembre",
+      "url": "https://www.revueconflits.com/livres-25-decembre/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Livres",
+        "Livre"
+      ],
+      "imageCheckedAt": "2026-12-25T14:22:20.164025+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2024/10/conflits-lecteur-scaled-e1737970920644.jpg",
+        "kind": "article",
+        "alt": "Livres – 25 décembre",
+        "credit": "(C) Conflits.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/livres-25-decembre/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/livres-25-decembre/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-25",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2024/10/conflits-lecteur-scaled-e1737970920644.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-12-24",
       "publishedAt": "2026-12-24T18:58:47+00:00",
@@ -38871,7 +39150,7 @@ window.LDV_NEWS = {
       "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
     }
   ],
-  "checkedAt": "2026-12-24T21:42:24.781563+00:00",
+  "checkedAt": "2026-12-25T14:21:53.085417+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -38883,9 +39162,9 @@ window.LDV_NEWS = {
     "sources": [
       {
         "source": "Sénat — Défense",
-        "ok": true,
+        "ok": false,
         "recentItems": 0,
-        "error": null
+        "error": "<urlopen error [Errno 101] Network is unreachable>"
       },
       {
         "source": "Ministère britannique de la Défense",
@@ -38938,18 +39217,18 @@ window.LDV_NEWS = {
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 11,
+        "recentItems": 6,
         "error": null
       },
       {
         "source": "Areion — Géopolitique",
         "ok": true,
-        "recentItems": 5,
+        "recentItems": 3,
         "error": null
       }
     ],
-    "newItems": 4,
-    "articleImages": 937,
-    "duplicateHeadlinesSkipped": 0
+    "newItems": 8,
+    "articleImages": 944,
+    "duplicateHeadlinesSkipped": 1
   }
 };

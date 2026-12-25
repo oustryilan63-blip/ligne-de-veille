@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-24T21:42:24.781563+00:00",
+  "checkedAt": "2026-12-25T14:21:53.085417+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -10,9 +10,11 @@
     "timezone": "Europe/Paris"
   },
   "coverage": {
-    "ok": 11,
+    "ok": 10,
     "total": 11,
-    "unavailable": []
+    "unavailable": [
+      "Sénat — Défense"
+    ]
   },
   "topics": {
     "ukraine-guerre-enjeux": {
@@ -53,7 +55,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-24T21:42:31.031008+00:00",
+        "checkedAt": "2026-12-25T14:22:22.062077+00:00",
         "updatedAt": "2026-12-23T14:27:48.580614+00:00",
         "status": "retained",
         "paragraphs": [
@@ -69,11 +71,11 @@
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",
-            "ok": true
+            "ok": false
           }
         ]
       }
@@ -108,7 +110,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-24T21:42:31.031008+00:00",
+        "checkedAt": "2026-12-25T14:22:22.062077+00:00",
         "updatedAt": "2026-12-16T17:39:12.448675+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -132,7 +134,7 @@
         "sources": [
           {
             "source": "France 24",
-            "ok": true
+            "ok": false
           },
           {
             "source": "RFI",
@@ -179,7 +181,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-24T21:42:31.031008+00:00",
+        "checkedAt": "2026-12-25T14:22:22.062077+00:00",
         "updatedAt": "2026-12-24T14:29:17.565533+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -203,7 +205,7 @@
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",
