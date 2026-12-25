@@ -4,6 +4,30 @@ window.LDV_NEWS = {
   "items": [
     {
       "date": "2026-12-25",
+      "publishedAt": "2026-12-25T15:50:38+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "La France paie 20 000 euros l’heure de vol de son Rafale, l’Allemagne en a compté jusqu’à 88 000 pour son Eurofighter : pourquoi ces…",
+      "url": "https://www.forum-militaire.fr/la-france-paie-20-000-euros-lheure-de-vol-de-son-rafale-lallemagne-en-a-compte-jusqua-88-000-pour-son-eurofighter-pourquoi-ces-chiffres-ne-se-comparent-pas/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Armées de l'air",
+        "avion",
+        "France"
+      ],
+      "sourceExcerpt": {
+        "text": "Rafale, F-35, Eurofighter Typhoon : leurs heures de vol s’affichent entre 14 600 et 88 000 euros, sauf que personne…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-25",
       "publishedAt": "2026-12-25T11:21:51+00:00",
       "source": "Zone Militaire — Opex360",
       "sourceType": "Presse spécialisée",
@@ -282,6 +306,38 @@ window.LDV_NEWS = {
       }
     },
     {
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T02:46:45+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Podcast – Que nous réserve l’année 2027",
+      "url": "https://www.revueconflits.com/podcast-que-nous-reserve-lannee-2027/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Podcasts",
+        "Podcasts Géostratégie"
+      ],
+      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/vignette-youtube_2027-le-futur.png",
+        "kind": "article",
+        "alt": "Podcast – Que nous réserve l’année 2027",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/podcast-que-nous-reserve-lannee-2027/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/podcast-que-nous-reserve-lannee-2027/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-25",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/vignette-youtube_2027-le-futur.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
       "date": "2026-12-24",
       "publishedAt": "2026-12-24T18:58:47+00:00",
       "source": "Zone Militaire — Opex360",
@@ -305,7 +361,7 @@ window.LDV_NEWS = {
         "RAMTS"
       ],
       "sourceExcerpt": {
-        "text": "Que ce soit à cause d’une dégradation des conditions météorologiques, d’une avarie ou, plus simplement d’un impératif opérationnel, il peut…",
+        "text": "Que ce soit à cause d’une dégradation des conditions météorologiques, d’une avarie ou, plus simplement, d’un impératif opérationnel, il peut…",
         "kind": "feed-excerpt"
       },
       "imageCheckedAt": "2026-12-24T21:42:28.988431+00:00",
@@ -366,6 +422,51 @@ window.LDV_NEWS = {
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-24",
         "assetUrl": "https://www.opex360.com/wp-content/uploads/hmsmontrose-20190711.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T15:45:51+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Estonie confirme son intention de se doter à nouveau d’une aviation de combat avec l’achat de 6 chasseurs légers",
+      "url": "https://www.opex360.com/2026/12/24/lestonie-confirme-son-intention-de-se-doter-a-nouveau-dune-aviation-de-combat-avec-lachat-de-6-chasseurs-legers/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Forces aériennes",
+        "Otan",
+        "aviation de chasse",
+        "Baltic Air Policing",
+        "Estonie",
+        "F/A-20",
+        "force aérienne estonienne",
+        "L-39",
+        "M346",
+        "Plan de développement"
+      ],
+      "sourceExcerpt": {
+        "text": "En 1938, l’Estonie négocia l’achat de douze avions de combat Spitfire MKI auprès du constructeur britannique Vickers Supermarine afin de…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/skyfoxx-20261224.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « L’Estonie confirme son intention de se doter à nouveau d’une aviation de combat avec l’achat de 6 chasseurs légers ».",
+        "credit": "Aero Vodochody",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/24/lestonie-confirme-son-intention-de-se-doter-a-nouveau-dune-aviation-de-combat-avec-lachat-de-6-chasseurs-legers/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/24/lestonie-confirme-son-intention-de-se-doter-a-nouveau-dune-aviation-de-combat-avec-lachat-de-6-chasseurs-legers/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-25",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/skyfoxx-20261224.jpg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -5396,7 +5497,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
+      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
     },
     {
       "date": "2026-12-16",
@@ -5409,7 +5510,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
+      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
     },
     {
       "date": "2026-12-15",
@@ -7663,7 +7764,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
+      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
     },
     {
       "date": "2026-12-10",
@@ -7676,7 +7777,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
+      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
     },
     {
       "date": "2026-12-09",
@@ -8143,7 +8244,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
+      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
     },
     {
       "date": "2026-12-09",
@@ -8156,7 +8257,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
+      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
     },
     {
       "date": "2026-12-08",
@@ -11222,7 +11323,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
+      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
     },
     {
       "date": "2026-12-02",
@@ -11235,7 +11336,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
+      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
     },
     {
       "date": "2026-12-01",
@@ -14701,7 +14802,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
+      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
     },
     {
       "date": "2026-11-23",
@@ -16069,7 +16170,7 @@ window.LDV_NEWS = {
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
+      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
     },
     {
       "date": "2026-11-20",
@@ -31193,7 +31294,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
+      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
     },
     {
       "date": "2026-10-23",
@@ -31206,7 +31307,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
+      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
     },
     {
       "date": "2026-10-22",
@@ -31830,7 +31931,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
+      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
     },
     {
       "date": "2026-10-21",
@@ -38933,7 +39034,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
+      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
     },
     {
       "date": "2026-10-07",
@@ -39147,10 +39248,10 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-24T14:29:09.421986+00:00"
+      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
     }
   ],
-  "checkedAt": "2026-12-25T14:21:53.085417+00:00",
+  "checkedAt": "2026-12-25T21:42:42.122995+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -39187,7 +39288,7 @@ window.LDV_NEWS = {
       {
         "source": "Forum Militaire",
         "ok": true,
-        "recentItems": 15,
+        "recentItems": 14,
         "error": null
       },
       {
@@ -39227,8 +39328,8 @@ window.LDV_NEWS = {
         "error": null
       }
     ],
-    "newItems": 8,
-    "articleImages": 944,
+    "newItems": 3,
+    "articleImages": 946,
     "duplicateHeadlinesSkipped": 1
   }
 };

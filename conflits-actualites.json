@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-25T14:21:53.085417+00:00",
+  "checkedAt": "2026-12-25T21:42:42.122995+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -55,10 +55,18 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-25T14:22:22.062077+00:00",
-        "updatedAt": "2026-12-23T14:27:48.580614+00:00",
-        "status": "retained",
+        "checkedAt": "2026-12-25T21:46:06.648925+00:00",
+        "updatedAt": "2026-12-25T21:46:06.648925+00:00",
+        "status": "updated",
         "paragraphs": [
+          {
+            "title": "Ukraine : Guterres appelle à transformer la trêve de Noël en cessez-le-feu",
+            "text": "À quelques jours de la fin de son mandat, le chef de l’ONU exhorte Kiev et Moscou à mettre à profit les pauses annoncées pour Noël et le Nouvel An afin de négocier un véritable cessez-le-feu. Il presse aussi les donateurs de financer davantage l’aide humanitaire en 2027, alors que 31 millions de personnes dans le besoin sont restées sans assistance cette année.",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160060",
+            "publishedAt": "2026-12-23T12:00:00+00:00"
+          },
           {
             "title": "Ukraine : des centaines de milliers d’enfants contraints de vivre leur enfance sous terre",
             "text": "Les attaques incessantes contraignent des centaines de milliers d’enfants à travers l’Ukraine à passer une part toujours plus importante de leur enfance sous terre, a alerté mardi le Fonds des Nations Unies pour l’enfance (UNICEF).",
@@ -75,7 +83,7 @@
           },
           {
             "source": "France 24",
-            "ok": false
+            "ok": true
           }
         ]
       }
@@ -110,7 +118,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-25T14:22:22.062077+00:00",
+        "checkedAt": "2026-12-25T21:46:06.648925+00:00",
         "updatedAt": "2026-12-16T17:39:12.448675+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -134,7 +142,7 @@
         "sources": [
           {
             "source": "France 24",
-            "ok": false
+            "ok": true
           },
           {
             "source": "RFI",
@@ -181,17 +189,25 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-25T14:22:22.062077+00:00",
-        "updatedAt": "2026-12-24T14:29:17.565533+00:00",
-        "status": "unchanged",
+        "checkedAt": "2026-12-25T21:46:06.648925+00:00",
+        "updatedAt": "2026-12-25T21:46:06.648925+00:00",
+        "status": "updated",
         "paragraphs": [
           {
-            "title": "La détresse des palestiniens à Gaza submergés par les intempéries",
-            "text": "Des centaines de milliers de déplacés palestiniens éprouvent un hiver infernal avec très peu d'aide humanitaire.",
+            "title": "Au Yémen ravagé par la guerre, l’OMS soutient les équipes médicales d’urgence",
+            "text": "Alors que le conflit au Yémen s’enlise, les services de santé, mis à rude épreuve, continueront de bénéficier d’un soutien médical spécialisé dont ils ont cruellement besoin dans trois gouvernorats du pays, a annoncé jeudi l’Organisation mondiale de la santé (OMS).",
             "truncated": false,
-            "source": "France 24",
-            "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-la-d%C3%A9tresse-des-palestiniens-%C3%A0-gaza-submerg%C3%A9s-par-les-intemp%C3%A9ries",
-            "publishedAt": "2026-12-24T14:19:40+00:00"
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160068",
+            "publishedAt": "2026-12-24T12:00:00+00:00"
+          },
+          {
+            "title": "Iran : un an après le soulèvement populaire, la répression s’intensifie",
+            "text": "Près d’un an après le début des manifestations contre la vie chère en Iran, la mission internationale indépendante d’enquête de l’ONU alerte sur le durcissement de la répression. Selon ses experts, Téhéran instrumentalise le conflit avec les États-Unis et Israël pour étouffer toute contestation, à coups de lois répressives, d’arrestations arbitraires et de condamnations à mort.",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160059",
+            "publishedAt": "2026-12-23T12:00:00+00:00"
           },
           {
             "title": "Le nouveau Premier ministre israélien Eisenkot a rencontré Trump pour un premier échange",
