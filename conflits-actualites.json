@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-25T21:42:42.122995+00:00",
+  "checkedAt": "2026-12-26T13:50:07.593922+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -10,16 +10,22 @@
     "timezone": "Europe/Paris"
   },
   "coverage": {
-    "ok": 10,
+    "ok": 11,
     "total": 11,
-    "unavailable": [
-      "Sénat — Défense"
-    ]
+    "unavailable": []
   },
   "topics": {
     "ukraine-guerre-enjeux": {
-      "changedAt": "2026-12-24T14:28:45.091367+00:00",
+      "changedAt": "2026-12-26T13:50:07.593922+00:00",
       "items": [
+        {
+          "title": "« I pray for the man across from me »: a French volunteer’s account from Ukraine",
+          "url": "https://www.revueconflits.com/i-pray-for-the-man-across-from-me-a-french-volunteers-account-from-ukraine/",
+          "source": "Revue Conflits",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-12-26T12:22:38+00:00",
+          "language": "en"
+        },
         {
           "title": "Entretien avec Skahl, combattant français dans les unités d’assaut ukrainiennes",
           "url": "https://www.revueconflits.com/avant-les-drones-il-y-avait-beaucoup-de-combat-urbain-maintenant-les-assauts-cest-la-foret-entretien-avec-skahl-combattant-francais-dans-les-unites-dass/",
@@ -43,21 +49,13 @@
           "sourceType": "Source officielle",
           "publishedAt": "2026-12-20T18:57:55+00:00",
           "language": "en"
-        },
-        {
-          "title": "La France promet sa première unité de robots de combat pour 2027, en Ukraine un robot ravitailleur a déjà roulé seul sur plus de 18…",
-          "url": "https://www.forum-militaire.fr/la-france-promet-sa-premiere-unite-de-robots-de-combat-pour-2027-en-ukraine-un-robot-ravitailleur-a-deja-roule-seul-sur-plus-de-18-kilometres-pres-du-front/",
-          "source": "Forum Militaire",
-          "sourceType": "Presse spécialisée",
-          "publishedAt": "2026-12-14T14:12:47+00:00",
-          "language": "fr"
         }
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-25T21:46:06.648925+00:00",
+        "checkedAt": "2026-12-26T13:50:14.545907+00:00",
         "updatedAt": "2026-12-25T21:46:06.648925+00:00",
-        "status": "updated",
+        "status": "unchanged",
         "paragraphs": [
           {
             "title": "Ukraine : Guterres appelle à transformer la trêve de Noël en cessez-le-feu",
@@ -83,7 +81,7 @@
           },
           {
             "source": "France 24",
-            "ok": true
+            "ok": false
           }
         ]
       }
@@ -118,9 +116,9 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-25T21:46:06.648925+00:00",
-        "updatedAt": "2026-12-16T17:39:12.448675+00:00",
-        "status": "unchanged",
+        "checkedAt": "2026-12-26T13:50:14.545907+00:00",
+        "updatedAt": "2026-12-26T13:50:14.545907+00:00",
+        "status": "updated",
         "paragraphs": [
           {
             "title": "Une délégation chinoise effectue une rare visite à Taïwan «pour parvenir à un consensus»",
@@ -129,20 +127,12 @@
             "source": "RFI",
             "url": "https://www.rfi.fr/fr/asie-pacifique/20261216-une-d%C3%A9l%C3%A9gation-chinoise-effectue-une-rare-visite-%C3%A0-ta%C3%AFwan-pour-parvenir-%C3%A0-un-consensus",
             "publishedAt": "2026-12-16T13:50:59+00:00"
-          },
-          {
-            "title": "Puces Nvidia retrouvées en Chine : Taïwan demande des comptes au géant américain",
-            "text": "Après l'audition de Jensen Huang devant le Congrès américain, c'est au tour de Taïwan de demander des explications. Le ministère taïwanais de l'Économie veut savoir comment des puces Nvidia, assemblées sur l'île par la société Gigabyte Technology, ont pu se retrouver dans un centre de données à Shanghai malgré les restrictions américaines à l'exportation. Nvidia reconnaît s'exposer à des sanctions potentiellement « importantes ».",
-            "truncated": false,
-            "source": "RFI",
-            "url": "https://www.rfi.fr/fr/asie-pacifique/20261211-puces-nvidia-retrouv%C3%A9es-en-chine-ta%C3%AFwan-demande-des-comptes-au-g%C3%A9ant-am%C3%A9ricain",
-            "publishedAt": "2026-12-11T23:28:48+00:00"
           }
         ],
         "sources": [
           {
             "source": "France 24",
-            "ok": true
+            "ok": false
           },
           {
             "source": "RFI",
@@ -152,22 +142,22 @@
       }
     },
     "moyen-orient-conflits": {
-      "changedAt": "2026-12-24T21:42:24.781563+00:00",
+      "changedAt": "2026-12-26T13:50:07.593922+00:00",
       "items": [
+        {
+          "title": "The Strait of Hormuz: not closed, but emptied",
+          "url": "https://www.revueconflits.com/the-strait-of-hormuz-not-closed-but-emptied/",
+          "source": "Revue Conflits",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-12-26T10:27:42+00:00",
+          "language": "en"
+        },
         {
           "title": "Ormuz : 2,7 navires par jour",
           "url": "https://www.revueconflits.com/ormuz-27-navires-par-jour/",
           "source": "Revue Conflits",
           "sourceType": "Presse spécialisée",
           "publishedAt": "2026-12-24T06:45:30+00:00",
-          "language": "fr"
-        },
-        {
-          "title": "Liban : le Premier ministre appelle à l’unité après la mort d’un partisan du Hezbollah",
-          "url": "https://www.revueconflits.com/liban-le-premier-ministre-appelle-a-lunite-apres-la-mort-dun-partisan-du-hezbollah/",
-          "source": "Revue Conflits",
-          "sourceType": "Presse spécialisée",
-          "publishedAt": "2026-12-22T13:38:07+00:00",
           "language": "fr"
         },
         {
@@ -189,10 +179,18 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-25T21:46:06.648925+00:00",
-        "updatedAt": "2026-12-25T21:46:06.648925+00:00",
+        "checkedAt": "2026-12-26T13:50:14.545907+00:00",
+        "updatedAt": "2026-12-26T13:50:14.545907+00:00",
         "status": "updated",
         "paragraphs": [
+          {
+            "title": "La détresse des palestiniens à Gaza submergés par les intempéries",
+            "text": "Des centaines de milliers de déplacés palestiniens éprouvent un hiver infernal avec très peu d'aide humanitaire.",
+            "truncated": false,
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-la-d%C3%A9tresse-des-palestiniens-%C3%A0-gaza-submerg%C3%A9s-par-les-intemp%C3%A9ries",
+            "publishedAt": "2026-12-24T14:19:40+00:00"
+          },
           {
             "title": "Au Yémen ravagé par la guerre, l’OMS soutient les équipes médicales d’urgence",
             "text": "Alors que le conflit au Yémen s’enlise, les services de santé, mis à rude épreuve, continueront de bénéficier d’un soutien médical spécialisé dont ils ont cruellement besoin dans trois gouvernorats du pays, a annoncé jeudi l’Organisation mondiale de la santé (OMS).",
@@ -208,14 +206,6 @@
             "source": "ONU Info",
             "url": "https://news.un.org/feed/view/fr/story/2026/12/1160059",
             "publishedAt": "2026-12-23T12:00:00+00:00"
-          },
-          {
-            "title": "Le nouveau Premier ministre israélien Eisenkot a rencontré Trump pour un premier échange",
-            "text": "Le nouveau Premier ministre israélien Gadi Eisenkot a rencontré Donald Trump mardi 22 décembre à la résidence Mar-a-Lago, en Floride. \"C'est un honneur d'être ici avec le président Trump, le meilleur ami d'Israël. J'aimerais vous remercier pour votre contribution à notre sécurité nationale et à notre prospérité\", a déclaré Gadi Eisenkot.",
-            "truncated": false,
-            "source": "France 24",
-            "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-le-nouveau-premier-ministre-isra%C3%A9lien-eisenkot-a-rencontr%C3%A9-trump-pour-un-premier-%C3%A9change",
-            "publishedAt": "2026-12-23T10:46:45+00:00"
           }
         ],
         "sources": [

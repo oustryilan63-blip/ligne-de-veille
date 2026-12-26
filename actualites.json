@@ -1,7 +1,217 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T13:44:21+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Agence de l’innovation de défense va tester un drone intercepteur pouvant être lancé «depuis une arme du fantassin»",
+      "url": "https://www.opex360.com/2026/12/26/lagence-de-linnovation-de-defense-va-tester-un-drone-intercepteur-pouvant-etre-lance-depuis-une-arme-du-fantassin/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces terrestres",
+        "Technologie",
+        "Agence de l'innovation de Défense",
+        "AID",
+        "armée de terre",
+        "drone intercepteur",
+        "Epervier",
+        "fantassin",
+        "infanterie",
+        "Inventam",
+        "lutte antidrone"
+      ],
+      "sourceExcerpt": {
+        "text": "En septembre, l’armée de Terre a fait savoir qu’elle venait de recevoir 400 M4 AI Drone Guardian, c’est-à-dire des fusils…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-26T13:50:12.627766+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/rima-20250623.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « L’Agence de l’innovation de défense va tester un drone intercepteur pouvant être lancé «depuis une arme du fantassin» ».",
+        "credit": "armée de Terre",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/26/lagence-de-linnovation-de-defense-va-tester-un-drone-intercepteur-pouvant-etre-lance-depuis-une-arme-du-fantassin/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/26/lagence-de-linnovation-de-defense-va-tester-un-drone-intercepteur-pouvant-etre-lance-depuis-une-arme-du-fantassin/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-26",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/rima-20250623.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T12:22:38+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "« I pray for the man across from me »: a French volunteer’s account from Ukraine",
+      "url": "https://www.revueconflits.com/i-pray-for-the-man-across-from-me-a-french-volunteers-account-from-ukraine/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Conflits in English",
+        "Abonné",
+        "Guerre en Ukraine"
+      ],
+      "imageCheckedAt": "2026-12-26T13:50:12.627766+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/11/Skhal-scaled.jpg",
+        "kind": "article",
+        "alt": "« I pray for the man across from me »: a French volunteer’s account from Ukraine",
+        "credit": "Skhal à Zaporijia, le long du Dniepr, où nous l'avons rencontré. (C) Murray Wegeler.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/i-pray-for-the-man-across-from-me-a-french-volunteers-account-from-ukraine/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/i-pray-for-the-man-across-from-me-a-french-volunteers-account-from-ukraine/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-26",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/11/Skhal-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T11:06:24+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "L’objet abattu par un F/A-18 Hornet finlandais était un missile de croisière russe Kh-101",
+      "url": "https://www.opex360.com/2026/12/26/lobjet-abattu-par-un-f-a-18-hornet-finlandais-etait-un-missile-de-croisiere-russe-kh-101/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Otan",
+        "Alexander Stubb",
+        "F/A-18 Hornet",
+        "Finlande",
+        "Kh-101",
+        "missile de croisière",
+        "Russie"
+      ],
+      "sourceExcerpt": {
+        "text": "Le 23 décembre, soit vingt-quatre heures après avoir confirmé sa contribution au système intégré de défense aérienne et antimissile de…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-26T13:50:12.627766+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/kh101-20261120.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « L’objet abattu par un F/A-18 Hornet finlandais était un missile de croisière russe Kh-101 ».",
+        "credit": "Kh-101",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/26/lobjet-abattu-par-un-f-a-18-hornet-finlandais-etait-un-missile-de-croisiere-russe-kh-101/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/26/lobjet-abattu-par-un-f-a-18-hornet-finlandais-etait-un-missile-de-croisiere-russe-kh-101/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-26",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/kh101-20261120.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T10:30:15+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "What if the AfD came to power? (1/3): Who leads the AfD?",
+      "url": "https://www.revueconflits.com/what-if-the-afd-came-to-power-1-3-who-leads-the-afd/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Conflits in English",
+        "Abonné",
+        "Allemagne"
+      ],
+      "imageCheckedAt": "2026-12-26T13:50:12.627766+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/conflits-carte_2026-12-16_afd-resultats-lander.png",
+        "kind": "article",
+        "alt": "What if the AfD came to power? (1/3): Who leads the AfD?",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/what-if-the-afd-came-to-power-1-3-who-leads-the-afd/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/what-if-the-afd-came-to-power-1-3-who-leads-the-afd/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-26",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/conflits-carte_2026-12-16_afd-resultats-lander.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T10:27:42+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "The Strait of Hormuz: not closed, but emptied",
+      "url": "https://www.revueconflits.com/the-strait-of-hormuz-not-closed-but-emptied/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Conflits in English",
+        "Abonné",
+        "Iran"
+      ],
+      "imageCheckedAt": "2026-12-26T13:50:12.627766+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/conflits-graph_2026-12-13_ormuz-trafic.png",
+        "kind": "article",
+        "alt": "The Strait of Hormuz: not closed, but emptied",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/the-strait-of-hormuz-not-closed-but-emptied/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/the-strait-of-hormuz-not-closed-but-emptied/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-26",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/conflits-graph_2026-12-13_ormuz-trafic.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T08:38:41+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Les États-Unis voulaient donner une leçon à la Turquie avec leurs sanctions : ils ont en réalité créé un « monstre » dans la production de…",
+      "url": "https://www.forum-militaire.fr/la-turquie-ne-compte-plus-se-limiter-au-ciel-son-geant-de-la-defense-aselsan-annonce-vouloir-produire-des-milliers-de-drones-sous-marins-kamikazes/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armes / chasse",
+        "Industrie",
+        "drone",
+        "high-tech"
+      ],
+      "sourceExcerpt": {
+        "text": "Après avoir tout raflé sur le drone aérien, la Turquie plonge sous l’eau. ASELSAN a annoncé le 9 décembre 2026…",
+        "kind": "feed-excerpt"
+      }
+    },
     {
       "date": "2026-12-25",
       "publishedAt": "2026-12-25T15:50:38+00:00",
@@ -878,6 +1088,19 @@
         "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/SIPA_sipausa31716830_000001-scaled.jpg",
         "permissionConfirmedAt": "2026-10-11"
       }
+    },
+    {
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-23T23:00:00+00:00",
+      "source": "Sénat — Défense",
+      "sourceType": "Source officielle",
+      "title": "Résilience des infrastructures critiques et renforcement de la cybersécurité - Texte n° 45",
+      "url": "https://www.senat.fr/leg/tas26-045.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "imageCheckedAt": "2026-12-26T13:50:12.627766+00:00"
     },
     {
       "date": "2026-12-23",
@@ -39251,7 +39474,7 @@
       "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
     }
   ],
-  "checkedAt": "2026-12-25T21:42:42.122995+00:00",
+  "checkedAt": "2026-12-26T13:50:07.593922+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -39263,9 +39486,9 @@
     "sources": [
       {
         "source": "Sénat — Défense",
-        "ok": false,
-        "recentItems": 0,
-        "error": "<urlopen error [Errno 101] Network is unreachable>"
+        "ok": true,
+        "recentItems": 1,
+        "error": null
       },
       {
         "source": "Ministère britannique de la Défense",
@@ -39328,8 +39551,8 @@
         "error": null
       }
     ],
-    "newItems": 3,
-    "articleImages": 946,
+    "newItems": 7,
+    "articleImages": 951,
     "duplicateHeadlinesSkipped": 1
   }
 }
