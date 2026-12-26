@@ -4,6 +4,71 @@ window.LDV_NEWS = {
   "items": [
     {
       "date": "2026-12-26",
+      "publishedAt": "2026-12-26T15:04:11+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le Service de santé des armées veut pouvoir utiliser des bus et des trains civils pour faire face à un afflux massif de blessés",
+      "url": "https://www.opex360.com/2026/12/26/le-service-de-sante-des-armees-veut-pouvoir-utiliser-des-bus-et-des-trains-civils-pour-faire-face-un-afflux-massif-de-blesses/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "SSA",
+        "appel d'offres",
+        "haute intensité",
+        "MEDEVAC",
+        "Service de santé des armées",
+        "train sanitaire",
+        "Unikit",
+        "véhicule sanitaire"
+      ],
+      "sourceExcerpt": {
+        "text": "Son expérience opérationnelle n’étant plus à démontrer, le Service de santé des armées [SSA] va pourtant devoir se réapproprier certains…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-26T20:32:38.717000+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/ssa-axone-20190820.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le Service de santé des armées veut pouvoir utiliser des bus et des trains civils pour faire face à un afflux massif de blessés ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/26/le-service-de-sante-des-armees-veut-pouvoir-utiliser-des-bus-et-des-trains-civils-pour-faire-face-un-afflux-massif-de-blesses/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/26/le-service-de-sante-des-armees-veut-pouvoir-utiliser-des-bus-et-des-trains-civils-pour-faire-face-un-afflux-massif-de-blesses/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-26",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/ssa-axone-20190820.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T14:06:11+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Avec 225 avions de chasse Rafale et Mirage 2000, la France talonne l’Allemagne et devance le Royaume-Uni, mais elle ne publie plus combien…",
+      "url": "https://www.forum-militaire.fr/avec-225-avions-de-chasse-rafale-et-mirage-2000-la-france-talonne-lallemagne-et-devance-le-royaume-uni-mais-elle-ne-publie-plus-combien-peuvent-reellement-decoller/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Armées",
+        "Armées de l'air",
+        "avion",
+        "France"
+      ],
+      "sourceExcerpt": {
+        "text": "La France a 225 Rafale et Mirage 2000, et elle garde pour elle le nombre de ceux qui peuvent voler.…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-26",
       "publishedAt": "2026-12-26T13:44:21+00:00",
       "source": "Zone Militaire — Opex360",
       "sourceType": "Presse spécialisée",
@@ -190,6 +255,39 @@ window.LDV_NEWS = {
     },
     {
       "date": "2026-12-26",
+      "publishedAt": "2026-12-26T10:24:30+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "A geopolitics of wine: on François-Henri Désérable’s Le Palais",
+      "url": "https://www.revueconflits.com/a-geopolitics-of-wine-on-francois-henri-deserables-le-palais/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Conflits in English",
+        "Abonné",
+        "Chemins de France"
+      ],
+      "imageCheckedAt": "2026-12-26T20:32:38.717000+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/sue-winston-gGs55RCA2MY-unsplash-scaled.jpg",
+        "kind": "article",
+        "alt": "A geopolitics of wine: on François-Henri Désérable’s Le Palais",
+        "credit": "(C) Unsplash.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/a-geopolitics-of-wine-on-francois-henri-deserables-le-palais/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/a-geopolitics-of-wine-on-francois-henri-deserables-le-palais/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-26",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/sue-winston-gGs55RCA2MY-unsplash-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-26",
       "publishedAt": "2026-12-26T08:38:41+00:00",
       "source": "Forum Militaire",
       "sourceType": "Presse spécialisée",
@@ -210,6 +308,41 @@ window.LDV_NEWS = {
       "sourceExcerpt": {
         "text": "Après avoir tout raflé sur le drone aérien, la Turquie plonge sous l’eau. ASELSAN a annoncé le 9 décembre 2026…",
         "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T05:25:41+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Conflit certain – Les États-Unis attaquent Cuba (2/5). Une île à bout de souffle",
+      "url": "https://www.revueconflits.com/conflit-certain-les-etats-unis-attaquent-cuba-2-5-une-ile-a-bout-de-souffle-et-la-chine/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Amérique",
+        "Amérique latine",
+        "Abonné",
+        "Cuba",
+        "géoéconomie"
+      ],
+      "imageCheckedAt": "2026-12-26T20:32:38.717000+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2021/04/delaney-turner-Q9BzwfMEF4s-unsplash-2-scaled-e1619684037368.jpg",
+        "kind": "article",
+        "alt": "Conflit certain – Les États-Unis attaquent Cuba (2/5). Une île à bout de souffle",
+        "credit": "Le communisme cubain peut-il tenir sans les Castro ? Crédit photo : Unsplash",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/conflit-certain-les-etats-unis-attaquent-cuba-2-5-une-ile-a-bout-de-souffle-et-la-chine/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/conflit-certain-les-etats-unis-attaquent-cuba-2-5-une-ile-a-bout-de-souffle-et-la-chine/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-26",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2021/04/delaney-turner-Q9BzwfMEF4s-unsplash-2-scaled-e1619684037368.jpg",
+        "permissionConfirmedAt": "2026-10-11"
       }
     },
     {
@@ -39474,7 +39607,7 @@ window.LDV_NEWS = {
       "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
     }
   ],
-  "checkedAt": "2026-12-26T13:50:07.593922+00:00",
+  "checkedAt": "2026-12-26T20:32:10.976977+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -39486,9 +39619,9 @@ window.LDV_NEWS = {
     "sources": [
       {
         "source": "Sénat — Défense",
-        "ok": true,
-        "recentItems": 1,
-        "error": null
+        "ok": false,
+        "recentItems": 0,
+        "error": "<urlopen error [Errno 101] Network is unreachable>"
       },
       {
         "source": "Ministère britannique de la Défense",
@@ -39551,8 +39684,8 @@ window.LDV_NEWS = {
         "error": null
       }
     ],
-    "newItems": 7,
-    "articleImages": 951,
+    "newItems": 4,
+    "articleImages": 954,
     "duplicateHeadlinesSkipped": 1
   }
 };
