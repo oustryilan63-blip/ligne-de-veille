@@ -4,6 +4,67 @@
   "items": [
     {
       "date": "2026-12-27",
+      "publishedAt": "2026-12-27T19:31:13+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Les États-Unis déploient des avions près de Cuba, dont le président avertit qu’elle ne se rendra pas",
+      "url": "https://www.revueconflits.com/les-etats-unis-deploient-des-avions-pres-de-cuba-dont-le-president-avertit-quelle-ne-se-rendra-pas/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Amérique latine",
+        "Abonné",
+        "Cuba"
+      ],
+      "imageCheckedAt": "2026-12-27T21:08:49.796612+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2022/12/11-Carte-Cuba-115x80_page-0001.jpg",
+        "kind": "article",
+        "alt": "Les États-Unis déploient des avions près de Cuba, dont le président avertit qu’elle ne se rendra pas",
+        "credit": "Cuba (c) Conflits",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/les-etats-unis-deploient-des-avions-pres-de-cuba-dont-le-president-avertit-quelle-ne-se-rendra-pas/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/les-etats-unis-deploient-des-avions-pres-de-cuba-dont-le-president-avertit-quelle-ne-se-rendra-pas/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-27",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2022/12/11-Carte-Cuba-115x80_page-0001.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-27T14:04:39+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "En 2027, l’armée française doit recevoir 215 blindés, 7 avions de transport A400M, un sous-marin nucléaire d’attaque et une frégate neuve,…",
+      "url": "https://www.forum-militaire.fr/en-2027-larmee-francaise-doit-recevoir-215-blindes-7-avions-de-transport-a400m-un-sous-marin-nucleaire-dattaque-et-une-fregate-neuve-mais-seulement-2-avions-rafale/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Armées",
+        "Armées de l'air",
+        "Armées de terre",
+        "Industrie",
+        "Marines militaires",
+        "avion",
+        "Blindé",
+        "France",
+        "navire"
+      ],
+      "sourceExcerpt": {
+        "text": "L’armée française attend en 2027 des blindés Griffon, Jaguar et Serval, sept A400M, le sous-marin Rubis et la frégate Amiral…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-27",
       "publishedAt": "2026-12-27T12:14:03+00:00",
       "source": "Zone Militaire — Opex360",
       "sourceType": "Presse spécialisée",
@@ -39858,7 +39919,7 @@
       "imageCheckedAt": "2026-12-27T14:04:15.578923+00:00"
     }
   ],
-  "checkedAt": "2026-12-27T14:04:12.283976+00:00",
+  "checkedAt": "2026-12-27T21:08:46.353728+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -39877,7 +39938,7 @@
       {
         "source": "Ministère britannique de la Défense",
         "ok": true,
-        "recentItems": 3,
+        "recentItems": 2,
         "error": null
       },
       {
@@ -39895,7 +39956,7 @@
       {
         "source": "Forum Militaire",
         "ok": true,
-        "recentItems": 13,
+        "recentItems": 14,
         "error": null
       },
       {
@@ -39907,7 +39968,7 @@
       {
         "source": "Blablachars",
         "ok": true,
-        "recentItems": 3,
+        "recentItems": 2,
         "error": null
       },
       {
@@ -39935,8 +39996,8 @@
         "error": null
       }
     ],
-    "newItems": 7,
-    "articleImages": 960,
+    "newItems": 2,
+    "articleImages": 961,
     "duplicateHeadlinesSkipped": 1
   }
 }
