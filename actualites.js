@@ -1,7 +1,258 @@
 window.LDV_NEWS = {
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-27T12:14:03+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "La France et les Pays-Bas développent VitalsIQ, un système numérique dédié au suivi médical des combattants blessés",
+      "url": "https://www.opex360.com/2026/12/27/la-france-et-les-pays-bas-developpent-vitalsiq-un-systeme-numerique-dedie-au-suivi-medical-des-combattants-blesses/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "SSA",
+        "blessés",
+        "DGO",
+        "haute intensité",
+        "Offroad Apps",
+        "Service de santé des armées",
+        "suivi médical",
+        "VitalsIQ"
+      ],
+      "sourceExcerpt": {
+        "text": "Lors d’une opération dite de «basse intensité», l’évacuation d’un combattant gravement blessé vers un hôpital militaire [rôle 4] en France…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-27T14:04:15.578923+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/vitalsiq-20261227.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « La France et les Pays-Bas développent VitalsIQ, un système numérique dédié au suivi médical des combattants blessés ».",
+        "credit": "Ministère néerlandais de la Défense",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/27/la-france-et-les-pays-bas-developpent-vitalsiq-un-systeme-numerique-dedie-au-suivi-medical-des-combattants-blesses/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/27/la-france-et-les-pays-bas-developpent-vitalsiq-un-systeme-numerique-dedie-au-suivi-medical-des-combattants-blesses/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-27",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/vitalsiq-20261227.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-27T11:22:28+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le Royaume-Uni a envisagé d’acquérir des Rafale Marine en 2006",
+      "url": "https://www.opex360.com/2026/12/27/le-royaume-uni-a-envisage-dacquerir-des-rafale-marine-en-2006/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Forces navales",
+        "Carrier Vessel Future",
+        "Diplomatie",
+        "France",
+        "JSF",
+        "PA2",
+        "porte-avions",
+        "Rafale",
+        "Rafale M. F-35B",
+        "Royaume-Uni"
+      ],
+      "sourceExcerpt": {
+        "text": "En 1999, la France proposa au Royaume-Uni de nouer une coopération pour construire trois porte-avions, dont un pour la Marine…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-27T14:04:15.578923+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/rafalem-20200301.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le Royaume-Uni a envisagé d’acquérir des Rafale Marine en 2006 ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/27/le-royaume-uni-a-envisage-dacquerir-des-rafale-marine-en-2006/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/27/le-royaume-uni-a-envisage-dacquerir-des-rafale-marine-en-2006/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-27",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/rafalem-20200301.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-27T09:42:35+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "La Corée du Sud n’attend pas 2040 pour préparer son futur char de combat et présente un K2 Black Panther à tourelle inhabitée",
+      "url": "https://www.forum-militaire.fr/la-coree-du-sud-nattend-pas-2040-pour-preparer-son-futur-char-de-combat-et-presente-un-k2-black-panther-a-tourelle-inhabitee/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées de terre",
+        "char"
+      ],
+      "sourceExcerpt": {
+        "text": "La Corée du Sud prépare déjà l’après-K2 Black Panther, alors même que son char de combat connaît un succès commercial…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-27T09:29:28+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial",
+      "url": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "ROC navy",
+        "Submarine",
+        "Taiwan"
+      ],
+      "sourceExcerpt": {
+        "text": "Taiwan’s Hai Kun submarine (SS-711) conducted its first deep-submergence trial on December 24, 2026, after completing shallow-water tests, CSBC says.…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-27T14:04:15.578923+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/taiwan-hai-kun-submarine-deep-sea-trials-767x435.jpg",
+        "kind": "article",
+        "alt": "Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial",
+        "credit": "Hai Kun submarine during sea trials (Taiwan MoD picture)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-27",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/taiwan-hai-kun-submarine-deep-sea-trials-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-27T07:38:44+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Italie après la fin de l’exception française",
+      "url": "https://www.revueconflits.com/litalie-apres-la-fin-de-lexception-francaise/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Abonné",
+        "France",
+        "Italie"
+      ],
+      "imageCheckedAt": "2026-12-27T14:04:15.578923+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/09/Traite-de-Quirinale-scaled.jpg",
+        "kind": "article",
+        "alt": "L’Italie après la fin de l’exception française",
+        "credit": "French President Emmanuel Macron (L), Italian Prime Minister Mario Draghi (R) during the press conference after the Signing of the Quirinal Treaty between Italy and France in Rome ,ITALY-26-11-2021//AGFEDITORIAL_agf013296/2111261351/Credit:Francesco Fotia/AGF/SIPA/2111261359",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/litalie-apres-la-fin-de-lexception-francaise/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/litalie-apres-la-fin-de-lexception-francaise/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-27",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/09/Traite-de-Quirinale-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-27T07:28:13+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Conflit certain – Les États-Unis attaquent Cuba (3/5). Pétrole, migrants, espions : les canaux d’une crise",
+      "url": "https://www.revueconflits.com/conflit-certain-les-etats-unis-attaquent-cuba-3-5-petrole-migrants-espions-les-canaux-dune-crise-et-le-poids-de-lhistoire/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Amérique",
+        "Amérique latine",
+        "Abonné",
+        "Cuba",
+        "géoéconomie"
+      ],
+      "imageCheckedAt": "2026-12-27T14:04:15.578923+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2020/01/cuba-russie-guerre-froide.jpg",
+        "kind": "article",
+        "alt": "Conflit certain – Les États-Unis attaquent Cuba (3/5). Pétrole, migrants, espions : les canaux d’une crise",
+        "credit": "Vladimir Poutine et le président cubain Miguel Diaz-Canel le 29 octobre 2019, Auteurs : Alexander Nemenov/AP/SIPA, Numéro de reportage : AP22393602_000003.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/conflit-certain-les-etats-unis-attaquent-cuba-3-5-petrole-migrants-espions-les-canaux-dune-crise-et-le-poids-de-lhistoire/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/conflit-certain-les-etats-unis-attaquent-cuba-3-5-petrole-migrants-espions-les-canaux-dune-crise-et-le-poids-de-lhistoire/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-27",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2020/01/cuba-russie-guerre-froide.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-27T04:21:05+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Le mètre carré géopolitique — Le grand reflux (2020-2026)",
+      "url": "https://www.revueconflits.com/le-metre-carre-geopolitique-le-grand-reflux-2020-2026/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Économie, énergies et entreprises",
+        "Géopolitique de la France",
+        "Abonné",
+        "Chemins de France",
+        "géoéconomie"
+      ],
+      "imageCheckedAt": "2026-12-27T14:04:15.578923+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/11/steven-chen-x8iT65EfCb0-unsplash-scaled.jpg",
+        "kind": "article",
+        "alt": "Le mètre carré géopolitique — Le grand reflux (2020-2026)",
+        "credit": "(C) Unsplash.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/le-metre-carre-geopolitique-le-grand-reflux-2020-2026/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/le-metre-carre-geopolitique-le-grand-reflux-2020-2026/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-27",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/11/steven-chen-x8iT65EfCb0-unsplash-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-12-26",
       "publishedAt": "2026-12-26T15:04:11+00:00",
@@ -1233,7 +1484,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-26T13:50:12.627766+00:00"
+      "imageCheckedAt": "2026-12-27T14:04:15.578923+00:00"
     },
     {
       "date": "2026-12-23",
@@ -5853,7 +6104,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
+      "imageCheckedAt": "2026-12-27T14:04:15.578923+00:00"
     },
     {
       "date": "2026-12-16",
@@ -5866,7 +6117,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
+      "imageCheckedAt": "2026-12-27T14:04:15.578923+00:00"
     },
     {
       "date": "2026-12-15",
@@ -8120,7 +8371,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
+      "imageCheckedAt": "2026-12-27T14:04:15.578923+00:00"
     },
     {
       "date": "2026-12-10",
@@ -8133,7 +8384,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
+      "imageCheckedAt": "2026-12-27T14:04:15.578923+00:00"
     },
     {
       "date": "2026-12-09",
@@ -8600,7 +8851,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
+      "imageCheckedAt": "2026-12-27T14:04:15.578923+00:00"
     },
     {
       "date": "2026-12-09",
@@ -8613,7 +8864,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
+      "imageCheckedAt": "2026-12-27T14:04:15.578923+00:00"
     },
     {
       "date": "2026-12-08",
@@ -11679,7 +11930,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
+      "imageCheckedAt": "2026-12-27T14:04:15.578923+00:00"
     },
     {
       "date": "2026-12-02",
@@ -11692,7 +11943,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
+      "imageCheckedAt": "2026-12-27T14:04:15.578923+00:00"
     },
     {
       "date": "2026-12-01",
@@ -15158,7 +15409,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
+      "imageCheckedAt": "2026-12-27T14:04:15.578923+00:00"
     },
     {
       "date": "2026-11-23",
@@ -16526,7 +16777,7 @@ window.LDV_NEWS = {
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
+      "imageCheckedAt": "2026-12-27T14:04:15.578923+00:00"
     },
     {
       "date": "2026-11-20",
@@ -31650,7 +31901,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
+      "imageCheckedAt": "2026-12-27T14:04:15.578923+00:00"
     },
     {
       "date": "2026-10-23",
@@ -31663,7 +31914,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
+      "imageCheckedAt": "2026-12-27T14:04:15.578923+00:00"
     },
     {
       "date": "2026-10-22",
@@ -32287,7 +32538,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
+      "imageCheckedAt": "2026-12-27T14:04:15.578923+00:00"
     },
     {
       "date": "2026-10-21",
@@ -39390,7 +39641,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
+      "imageCheckedAt": "2026-12-27T14:04:15.578923+00:00"
     },
     {
       "date": "2026-10-07",
@@ -39604,10 +39855,10 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-25T21:43:10.041886+00:00"
+      "imageCheckedAt": "2026-12-27T14:04:15.578923+00:00"
     }
   ],
-  "checkedAt": "2026-12-26T20:32:10.976977+00:00",
+  "checkedAt": "2026-12-27T14:04:12.283976+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -39619,9 +39870,9 @@ window.LDV_NEWS = {
     "sources": [
       {
         "source": "Sénat — Défense",
-        "ok": false,
-        "recentItems": 0,
-        "error": "<urlopen error [Errno 101] Network is unreachable>"
+        "ok": true,
+        "recentItems": 1,
+        "error": null
       },
       {
         "source": "Ministère britannique de la Défense",
@@ -39644,7 +39895,7 @@ window.LDV_NEWS = {
       {
         "source": "Forum Militaire",
         "ok": true,
-        "recentItems": 14,
+        "recentItems": 13,
         "error": null
       },
       {
@@ -39684,8 +39935,8 @@ window.LDV_NEWS = {
         "error": null
       }
     ],
-    "newItems": 4,
-    "articleImages": 954,
+    "newItems": 7,
+    "articleImages": 960,
     "duplicateHeadlinesSkipped": 1
   }
 };
