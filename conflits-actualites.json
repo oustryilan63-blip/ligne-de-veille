@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-27T21:08:46.353728+00:00",
+  "checkedAt": "2026-12-28T17:19:29.347994+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -53,9 +53,9 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-27T21:08:50.758338+00:00",
+        "checkedAt": "2026-12-28T17:19:49.977462+00:00",
         "updatedAt": "2026-12-25T21:46:06.648925+00:00",
-        "status": "retained",
+        "status": "unchanged",
         "paragraphs": [
           {
             "title": "Ukraine : Guterres appelle à transformer la trêve de Noël en cessez-le-feu",
@@ -77,7 +77,7 @@
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",
@@ -87,7 +87,7 @@
       }
     },
     "taiwan-detroit-tensions": {
-      "changedAt": "2026-12-27T14:04:12.283976+00:00",
+      "changedAt": "2026-12-28T17:19:29.347994+00:00",
       "items": [
         {
           "title": "Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial",
@@ -112,19 +112,11 @@
           "sourceType": "Presse spécialisée",
           "publishedAt": "2026-12-18T14:30:09+00:00",
           "language": "en"
-        },
-        {
-          "title": "Taïwan, un poisson rouge en mer de Chine ?",
-          "url": "https://www.revueconflits.com/taiwan-un-poisson-rouge-en-mer-de-chine/",
-          "source": "Revue Conflits",
-          "sourceType": "Presse spécialisée",
-          "publishedAt": "2026-12-14T03:29:16+00:00",
-          "language": "fr"
         }
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-27T21:08:50.758338+00:00",
+        "checkedAt": "2026-12-28T17:19:49.977462+00:00",
         "updatedAt": "2026-12-26T20:32:40.965957+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -195,31 +187,39 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-27T21:08:50.758338+00:00",
-        "updatedAt": "2026-12-27T21:08:50.758338+00:00",
+        "checkedAt": "2026-12-28T17:19:49.977462+00:00",
+        "updatedAt": "2026-12-28T17:19:49.977462+00:00",
         "status": "updated",
         "paragraphs": [
           {
-            "title": "Israël frappe un village de l'est du Liban après un ordre d'évacuation",
-            "text": "L'armée israélienne a frappé dimanche un secteur dans l'est du Liban, selon l'Agence nationale d'information (ANI), après avoir appelé les habitants à évacuer la zone dans son premier avertissement de ce type depuis septembre. Serge Berberi, notre correspondant à Beyrouth, décrypte la situation.",
+            "title": "L'armée libanaise ouvre une enquête après de puissantes explosions à Beyrouth",
+            "text": "Les puissantes explosions qui ont secoué, tôt lundi matin, la banlieue sud de Beyrouth, fief du mouvement pro-iranien Hezbollah, ont été provoquées par un incendie, selon l'armée libanaise. Une enquête a été ouverte.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-frappe-un-village-de-l-est-du-liban-apr%C3%A8s-un-ordre-d-%C3%A9vacuation",
-            "publishedAt": "2026-12-27T10:11:49+00:00"
+            "url": "https://www.france24.com/fr/moyen-orient/20261228-armee-libanaise-enquete-explosions-beyrouth-hezbollah",
+            "publishedAt": "2026-12-28T13:16:04+00:00"
           },
           {
-            "title": "Le Hezbollah annonce la levée du blocage de l'aéroport de Beyrouth",
-            "text": "Le Hezbollah, mobilisé depuis plusieurs semaines contre le gouvernement libanais, a suspendu son blocage des axes menant à l'aéroport de Beyrouth, pour les funérailles dimanche de son chef militaire tué dans une frappe israélienne.",
+            "title": "Liban : explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel",
+            "text": "Trois explosions ont secoué lundi matin la banlieue sud de Beyrouth, bastion du Hezbollah. Le mouvement pro-iranien évoque un accident industriel dans une usine de chaussures, tandis qu'Israël dément toute frappe dans le secteur. Ces explosions surviennent deux jours après une attaque israélienne qui a tué un chef militaire du Hezbollah.",
             "truncated": false,
             "source": "France 24",
-            "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-le-hezbollah-annonce-la-lev%C3%A9e-du-blocage-de-l-a%C3%A9roport-de-beyrouth",
-            "publishedAt": "2026-12-27T10:09:11+00:00"
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-liban-explosions-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel",
+            "publishedAt": "2026-12-28T10:31:36+00:00"
+          },
+          {
+            "title": "Au Yémen, des femmes contraintes d’accoucher sur le bord de la route",
+            "text": "Alors que la reprise des combats au Yémen a jeté sur les routes plus de 400 000 personnes et que l’accès humanitaire se restreint, des femmes enceintes accouchent sans assistance médicale. Faute de financements, les structures d’accueil des victimes de violences sexistes et sexuelles sont, elles aussi, menacées de fermeture.",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160072",
+            "publishedAt": "2026-12-27T12:00:00+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",
