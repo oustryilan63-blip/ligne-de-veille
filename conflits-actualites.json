@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-29T15:29:26.636642+00:00",
+  "checkedAt": "2026-12-29T22:29:40.168334+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -53,7 +53,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-29T15:29:35.185856+00:00",
+        "checkedAt": "2026-12-29T22:30:00.797468+00:00",
         "updatedAt": "2026-12-25T21:46:06.648925+00:00",
         "status": "retained",
         "paragraphs": [
@@ -116,7 +116,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-29T15:29:35.185856+00:00",
+        "checkedAt": "2026-12-29T22:30:00.797468+00:00",
         "updatedAt": "2026-12-26T20:32:40.965957+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -187,9 +187,9 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-29T15:29:35.185856+00:00",
+        "checkedAt": "2026-12-29T22:30:00.797468+00:00",
         "updatedAt": "2026-12-29T15:29:35.185856+00:00",
-        "status": "updated",
+        "status": "unchanged",
         "paragraphs": [
           {
             "title": "À Gaza, la guerre a fait plus de 75 000 morts, selon le ministère de la Santé",

@@ -4,6 +4,306 @@ window.LDV_NEWS = {
   "items": [
     {
       "date": "2026-12-29",
+      "publishedAt": "2026-12-29T19:50:53+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Certain conflict — The United States attacks Cuba (5/5): exile, and the hypothesis of return",
+      "url": "https://www.revueconflits.com/certain-conflict-the-united-states-attacks-cuba-5-5-exile-and-the-hypothesis-of-return/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Conflits in English",
+        "Abonné",
+        "Cuba"
+      ],
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/Cuba-petrole-origine.png",
+        "kind": "article",
+        "alt": "Certain conflict — The United States attacks Cuba (5/5): exile, and the hypothesis of return",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/certain-conflict-the-united-states-attacks-cuba-5-5-exile-and-the-hypothesis-of-return/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/certain-conflict-the-united-states-attacks-cuba-5-5-exile-and-the-hypothesis-of-return/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-29",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/Cuba-petrole-origine.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-29T19:47:28+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Certain conflict — The United States attacks Cuba (4/5): the scenarios, the decisions and the day after",
+      "url": "https://www.revueconflits.com/certain-conflict-the-united-states-attacks-cuba-4-5-the-scenarios-the-decisions-and-the-day-after/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Conflits in English",
+        "Abonné",
+        "Cuba"
+      ],
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/Cuba-floride-ecoutes.png",
+        "kind": "article",
+        "alt": "Certain conflict — The United States attacks Cuba (4/5): the scenarios, the decisions and the day after",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/certain-conflict-the-united-states-attacks-cuba-4-5-the-scenarios-the-decisions-and-the-day-after/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/certain-conflict-the-united-states-attacks-cuba-4-5-the-scenarios-the-decisions-and-the-day-after/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-29",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/Cuba-floride-ecoutes.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-29T19:42:26+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "What Cuba was before 1959: a prosperity the revolution broke",
+      "url": "https://www.revueconflits.com/what-cuba-was-before-1959-a-prosperity-the-revolution-broke/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Conflits in English",
+        "Abonné",
+        "Cuba"
+      ],
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/Cuba-naissances-deces.png",
+        "kind": "article",
+        "alt": "What Cuba was before 1959: a prosperity the revolution broke",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/what-cuba-was-before-1959-a-prosperity-the-revolution-broke/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/what-cuba-was-before-1959-a-prosperity-the-revolution-broke/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-29",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/Cuba-naissances-deces.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-29T18:20:27+00:00",
+      "source": "Blablachars",
+      "sourceType": "Presse spécialisée",
+      "title": "OFFRE PAKISTANAISE",
+      "url": "https://blablachars.blogspot.com/2026/12/offre-pakistanaise.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Blablachars. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Al Khalid",
+        "Bangladesh",
+        "chars",
+        "Haider",
+        "Pakistan"
+      ],
+      "sourceExcerpt": {
+        "text": "Le Bangladesh dont la flotte blindée majoritairement constituée de chars d'origine chinoise Type 59 G affiche une ancienneté plutôt respectable,…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00",
+      "image": {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhA_Zhk0mSGgGtnzYsR_5S1oqsHubV7QJ2_ZtPkAaPXPUR9Oh-dtfArOSQ5Ba0tZgp5ou4tuvvKWmRliu4oH6nmO1TfHJFVVQkI2dK8Z4_EGma7V8zYU1EIQDtqtKyDSR8Y3nbVD84mU2x7qCJviPKUPcD5k7d_rbJKllM9mXT0ZZ-9qXmbUGwgf_2pgAA/w1200-h630-p-k-no-nu/AlKhalid.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « OFFRE PAKISTANAISE ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://blablachars.blogspot.com/2026/12/offre-pakistanaise.html",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://blablachars.blogspot.com/2026/12/offre-pakistanaise.html",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-29",
+        "assetUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhA_Zhk0mSGgGtnzYsR_5S1oqsHubV7QJ2_ZtPkAaPXPUR9Oh-dtfArOSQ5Ba0tZgp5ou4tuvvKWmRliu4oH6nmO1TfHJFVVQkI2dK8Z4_EGma7V8zYU1EIQDtqtKyDSR8Y3nbVD84mU2x7qCJviPKUPcD5k7d_rbJKllM9mXT0ZZ-9qXmbUGwgf_2pgAA/w1200-h630-p-k-no-nu/AlKhalid.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-29T18:18:32+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le ministère danois de la Défense va créer une unité de «Rangers» au Groenland à titre expérimental",
+      "url": "https://www.opex360.com/2026/12/29/le-ministere-danois-de-la-defense-va-creer-une-unite-de-rangers-au-groenland-a-titre-experimental/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "armée danoise",
+        "canada",
+        "Danemark",
+        "défense",
+        "Groenland",
+        "rangers",
+        "réservistes"
+      ],
+      "sourceExcerpt": {
+        "text": "Aux États-Unis, le 75e régiment de rangers est une unité d’infanterie légère rattachée au commandement des opérations spéciales de l’US…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/groenland-20261229.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le ministère danois de la Défense va créer une unité de «Rangers» au Groenland à titre expérimental ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/29/le-ministere-danois-de-la-defense-va-creer-une-unite-de-rangers-au-groenland-a-titre-experimental/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/29/le-ministere-danois-de-la-defense-va-creer-une-unite-de-rangers-au-groenland-a-titre-experimental/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-29",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/groenland-20261229.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-29T17:20:08+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le système AEGIS et le radar SPY-7 du futur destroyer canadien seraient trop lourds pour sa coque",
+      "url": "https://www.opex360.com/2026/12/29/le-systeme-aegis-et-le-radar-spy-7-du-futur-destroyer-canadien-seraient-trop-lourds-pour-sa-coque/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Amériques",
+        "Forces navales",
+        "aegis",
+        "canada",
+        "classe Fleuves et rivières",
+        "conception",
+        "destroyer",
+        "Marine Royale Canadienne",
+        "type 26"
+      ],
+      "sourceExcerpt": {
+        "text": "Lancé dans le cadre de la Stratégie de construction navale, publiée en 2011, le programme «Navires de combat canadiens» doit…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/destroyer-river-20261229.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le système AEGIS et le radar SPY-7 du futur destroyer canadien seraient trop lourds pour sa coque ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/29/le-systeme-aegis-et-le-radar-spy-7-du-futur-destroyer-canadien-seraient-trop-lourds-pour-sa-coque/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/29/le-systeme-aegis-et-le-radar-spy-7-du-futur-destroyer-canadien-seraient-trop-lourds-pour-sa-coque/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-29",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/destroyer-river-20261229.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-29T16:29:12+00:00",
+      "source": "Forces Operations Blog",
+      "sourceType": "Presse spécialisée",
+      "title": "En Croatie, un contrat MISTRAL peut en cacher un autre",
+      "url": "https://forcesoperations.com/en-croatie-un-contrat-mistral-peut-en-cacher-un-autre/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forces Operations Blog. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualités",
+        "Croatie",
+        "défense sol-air",
+        "MBDA",
+        "MISTRAL 3"
+      ],
+      "sourceExcerpt": {
+        "text": "Un contrat MISTRAL succède à un autre en Croatie. Après les missiles et leurs lanceurs, MBDA sera cette fois mis…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00",
+      "image": {
+        "src": "https://forcesoperations.com/wp-content/uploads/2026/12/En-Croatie-un-contrat-MISTRAL-peut-en-cacher-un-autre_001-394x218.png",
+        "kind": "article",
+        "alt": "Image principale de l’article « En Croatie, un contrat MISTRAL peut en cacher un autre ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://forcesoperations.com/en-croatie-un-contrat-mistral-peut-en-cacher-un-autre/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://forcesoperations.com/en-croatie-un-contrat-mistral-peut-en-cacher-un-autre/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-29",
+        "assetUrl": "https://forcesoperations.com/wp-content/uploads/2026/12/En-Croatie-un-contrat-MISTRAL-peut-en-cacher-un-autre_001-394x218.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-29T15:39:58+00:00",
+      "source": "Blablachars",
+      "sourceType": "Presse spécialisée",
+      "title": "RETOUR VERS LE FUTUR",
+      "url": "https://blablachars.blogspot.com/2026/12/retour-vers-le-futur.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Blablachars. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Corée du Sud",
+        "Hanwha",
+        "Hyundai Rotem",
+        "K-DEX"
+      ],
+      "sourceExcerpt": {
+        "text": "Comme son titre l'indique, ce post permettra aux blindonautes de se pencher sur un événement qui s'est déroulé du 8…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00",
+      "image": {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNG4dduUWU6RZW00bQQZ2qseQkqrmJmLyhcKLQHCxldlj3moeaCyyOAvMOdLHsQKACGnR-9a1ga9VG37qJUEviJnOCXukNQYLLW9NIfhpOZtSN8D7PPqv1Rcf552Zzbeefl92xqD19IrLb7T4WtVjV1MSHHEhmbDy2m0HSKBV6W6bNtujrb0kGqw253pk/w1200-h630-p-k-no-nu/IMG-20261208-WA0008.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « RETOUR VERS LE FUTUR ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://blablachars.blogspot.com/2026/12/retour-vers-le-futur.html",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://blablachars.blogspot.com/2026/12/retour-vers-le-futur.html",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-29",
+        "assetUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNG4dduUWU6RZW00bQQZ2qseQkqrmJmLyhcKLQHCxldlj3moeaCyyOAvMOdLHsQKACGnR-9a1ga9VG37qJUEviJnOCXukNQYLLW9NIfhpOZtSN8D7PPqv1Rcf552Zzbeefl92xqD19IrLb7T4WtVjV1MSHHEhmbDy2m0HSKBV6W6bNtujrb0kGqw253pk/w1200-h630-p-k-no-nu/IMG-20261208-WA0008.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-29",
       "publishedAt": "2026-12-29T14:15:44+00:00",
       "source": "Forum Militaire",
       "sourceType": "Presse spécialisée",
@@ -596,6 +896,27 @@ window.LDV_NEWS = {
         "checkedAt": "2026-12-28",
         "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/03/2jTAW-la-cote-ouest-de-cuba-controle-l-acces-au-golfe-du-mexique-.png",
         "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "publishedAt": "2026-12-28T09:42:44+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Un nouvel engin russe s’est écrasé en Pologne et les enquêteurs soupçonnent un Geran-5, à mi-chemin entre le drone kamikaze et le missile…",
+      "url": "https://www.forum-militaire.fr/un-nouvel-engin-russe-sest-ecrase-en-pologne-et-les-enqueteurs-soupconnent-un-geran-5-a-mi-chemin-entre-le-drone-kamikaze-et-le-missile-de-croisiere/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "drone",
+        "missile"
+      ],
+      "sourceExcerpt": {
+        "text": "Un engin volant d’origine présumée russe s’est écrasé dans l’est de la Pologne dans la soirée du 26 décembre 2026,…",
+        "kind": "feed-excerpt"
       }
     },
     {
@@ -2211,7 +2532,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-28T17:19:35.818036+00:00"
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
     },
     {
       "date": "2026-12-23",
@@ -6831,7 +7152,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-28T17:19:35.818036+00:00"
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
     },
     {
       "date": "2026-12-16",
@@ -6844,7 +7165,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-28T17:19:35.818036+00:00"
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
     },
     {
       "date": "2026-12-15",
@@ -9098,7 +9419,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-28T17:19:35.818036+00:00"
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
     },
     {
       "date": "2026-12-10",
@@ -9111,7 +9432,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-28T17:19:35.818036+00:00"
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
     },
     {
       "date": "2026-12-09",
@@ -9578,7 +9899,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-28T17:19:35.818036+00:00"
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
     },
     {
       "date": "2026-12-09",
@@ -9591,7 +9912,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-28T17:19:35.818036+00:00"
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
     },
     {
       "date": "2026-12-08",
@@ -12657,7 +12978,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-28T17:19:35.818036+00:00"
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
     },
     {
       "date": "2026-12-02",
@@ -12670,7 +12991,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-28T17:19:35.818036+00:00"
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
     },
     {
       "date": "2026-12-01",
@@ -16136,7 +16457,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-28T17:19:35.818036+00:00"
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
     },
     {
       "date": "2026-11-23",
@@ -17504,7 +17825,7 @@ window.LDV_NEWS = {
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-12-28T17:19:35.818036+00:00"
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
     },
     {
       "date": "2026-11-20",
@@ -32628,7 +32949,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-28T17:19:35.818036+00:00"
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
     },
     {
       "date": "2026-10-23",
@@ -32641,7 +32962,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-28T17:19:35.818036+00:00"
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
     },
     {
       "date": "2026-10-22",
@@ -33265,7 +33586,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-28T17:19:35.818036+00:00"
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
     },
     {
       "date": "2026-10-21",
@@ -40368,7 +40689,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-28T17:19:35.818036+00:00"
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
     },
     {
       "date": "2026-10-07",
@@ -40582,10 +40903,10 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-28T17:19:35.818036+00:00"
+      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
     }
   ],
-  "checkedAt": "2026-12-29T15:29:26.636642+00:00",
+  "checkedAt": "2026-12-29T22:29:40.168334+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -40634,13 +40955,13 @@ window.LDV_NEWS = {
       {
         "source": "Blablachars",
         "ok": true,
-        "recentItems": 1,
+        "recentItems": 3,
         "error": null
       },
       {
         "source": "Forces Operations Blog",
         "ok": true,
-        "recentItems": 4,
+        "recentItems": 5,
         "error": null
       },
       {
@@ -40652,7 +40973,7 @@ window.LDV_NEWS = {
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 5,
+        "recentItems": 4,
         "error": null
       },
       {
@@ -40662,8 +40983,8 @@ window.LDV_NEWS = {
         "error": null
       }
     ],
-    "newItems": 10,
-    "articleImages": 976,
-    "duplicateHeadlinesSkipped": 1
+    "newItems": 9,
+    "articleImages": 984,
+    "duplicateHeadlinesSkipped": 0
   }
 };
