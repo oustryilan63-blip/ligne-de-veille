@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-28T17:19:29.347994+00:00",
+  "checkedAt": "2026-12-29T15:29:26.636642+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -53,9 +53,9 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-28T17:19:49.977462+00:00",
+        "checkedAt": "2026-12-29T15:29:35.185856+00:00",
         "updatedAt": "2026-12-25T21:46:06.648925+00:00",
-        "status": "unchanged",
+        "status": "retained",
         "paragraphs": [
           {
             "title": "Ukraine : Guterres appelle à transformer la trêve de Noël en cessez-le-feu",
@@ -77,7 +77,7 @@
         "sources": [
           {
             "source": "ONU Info",
-            "ok": true
+            "ok": false
           },
           {
             "source": "France 24",
@@ -116,7 +116,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-28T17:19:49.977462+00:00",
+        "checkedAt": "2026-12-29T15:29:35.185856+00:00",
         "updatedAt": "2026-12-26T20:32:40.965957+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -187,10 +187,18 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-28T17:19:49.977462+00:00",
-        "updatedAt": "2026-12-28T17:19:49.977462+00:00",
+        "checkedAt": "2026-12-29T15:29:35.185856+00:00",
+        "updatedAt": "2026-12-29T15:29:35.185856+00:00",
         "status": "updated",
         "paragraphs": [
+          {
+            "title": "À Gaza, la guerre a fait plus de 75 000 morts, selon le ministère de la Santé",
+            "text": "Le ministère de la Santé de Gaza, placé sous l'autorité du Hamas, a annoncé, lundi, que 75 000 personnes avaient été tuées dans le territoire palestinien depuis le début de la guerre déclenchée par l'attaque du 7 octobre 2023. Selon la Défense civile, \"des milliers de personnes sont toujours portées disparues\".",
+            "truncated": false,
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
+            "publishedAt": "2026-12-28T20:49:51+00:00"
+          },
           {
             "title": "L'armée libanaise ouvre une enquête après de puissantes explosions à Beyrouth",
             "text": "Les puissantes explosions qui ont secoué, tôt lundi matin, la banlieue sud de Beyrouth, fief du mouvement pro-iranien Hezbollah, ont été provoquées par un incendie, selon l'armée libanaise. Une enquête a été ouverte.",
@@ -198,28 +206,12 @@
             "source": "France 24",
             "url": "https://www.france24.com/fr/moyen-orient/20261228-armee-libanaise-enquete-explosions-beyrouth-hezbollah",
             "publishedAt": "2026-12-28T13:16:04+00:00"
-          },
-          {
-            "title": "Liban : explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel",
-            "text": "Trois explosions ont secoué lundi matin la banlieue sud de Beyrouth, bastion du Hezbollah. Le mouvement pro-iranien évoque un accident industriel dans une usine de chaussures, tandis qu'Israël dément toute frappe dans le secteur. Ces explosions surviennent deux jours après une attaque israélienne qui a tué un chef militaire du Hezbollah.",
-            "truncated": false,
-            "source": "France 24",
-            "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-liban-explosions-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel",
-            "publishedAt": "2026-12-28T10:31:36+00:00"
-          },
-          {
-            "title": "Au Yémen, des femmes contraintes d’accoucher sur le bord de la route",
-            "text": "Alors que la reprise des combats au Yémen a jeté sur les routes plus de 400 000 personnes et que l’accès humanitaire se restreint, des femmes enceintes accouchent sans assistance médicale. Faute de financements, les structures d’accueil des victimes de violences sexistes et sexuelles sont, elles aussi, menacées de fermeture.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160072",
-            "publishedAt": "2026-12-27T12:00:00+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": true
+            "ok": false
           },
           {
             "source": "France 24",

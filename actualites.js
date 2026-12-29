@@ -1,7 +1,360 @@
 window.LDV_NEWS = {
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-29T14:15:44+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "La Suède rejoint l’Allemagne et l’Espagne autour d’un missile de croisière de plus de 700 km, la France reste à l’écart avec son missile…",
+      "url": "https://www.forum-militaire.fr/la-suede-rejoint-lallemagne-et-lespagne-autour-dun-missile-de-croisiere-de-plus-de-700-km-la-france-reste-a-lecart-avec-son-missile-naval-de-1-000-km/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Armées de l'air",
+        "Industrie",
+        "avion",
+        "contrat",
+        "missile"
+      ],
+      "sourceExcerpt": {
+        "text": "La Suède veut le missile de croisière Taurus Neo et ses 700 km de portée, elle le fera avec l’Allemagne.…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-29T13:33:32+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Missile russe abattu en Finlande : Poutine reconnaît une « défaillance technique »",
+      "url": "https://www.revueconflits.com/missile-russe-abattu-en-finlande-poutine-reconnait-une-defaillance-technique/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Guerre en Ukraine",
+        "Abonné",
+        "Finlande"
+      ],
+      "imageCheckedAt": "2026-12-29T15:29:33.227244+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2022/06/01-Carte-Mer_Baltique-175x100-1.png",
+        "kind": "article",
+        "alt": "Missile russe abattu en Finlande : Poutine reconnaît une « défaillance technique »",
+        "credit": "(c) Conflits",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/missile-russe-abattu-en-finlande-poutine-reconnait-une-defaillance-technique/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/missile-russe-abattu-en-finlande-poutine-reconnait-une-defaillance-technique/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-29",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2022/06/01-Carte-Mer_Baltique-175x100-1.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-29T13:20:37+00:00",
+      "source": "Areion — Géopolitique",
+      "sourceType": "Presse spécialisée",
+      "title": "L’aide publique au développement à l’épreuve d’un monde multipolaire : entre déclin et besoin de renouvellement",
+      "url": "https://www.areion24.news/2026/12/29/laide-publique-au-developpement-a-lepreuve-dun-monde-multipolaire-entre-declin-et-besoin-de-renouvellement/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Areion — Géopolitique. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Magazine Diplomatie"
+      ],
+      "themes": [
+        "Géopolitique"
+      ],
+      "sourceExcerpt": {
+        "text": "Lors de votre intervention à la World Policy Conference de Chantilly, le 24 avril 2026, vous avez souligné les tensions…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-29T15:29:33.227244+00:00",
+      "image": {
+        "src": "https://www.areion24.news/wp-content/uploads/2026/12/UNICEF-Ethiopia.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « L’aide publique au développement à l’épreuve d’un monde multipolaire : entre déclin et besoin de renouvellement ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.areion24.news/2026/12/29/laide-publique-au-developpement-a-lepreuve-dun-monde-multipolaire-entre-declin-et-besoin-de-renouvellement/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.areion24.news/2026/12/29/laide-publique-au-developpement-a-lepreuve-dun-monde-multipolaire-entre-declin-et-besoin-de-renouvellement/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-29",
+        "assetUrl": "https://www.areion24.news/wp-content/uploads/2026/12/UNICEF-Ethiopia.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-29T11:58:21+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Saab aurait proposé à la Grèce d’échanger ses avions de détection aéroportée EMB-145H contre trois GlobalEye",
+      "url": "https://www.opex360.com/2026/12/29/saab-aurait-propose-a-la-grece-dechanger-ses-avions-de-detection-aeroportee-emb-145h-contre-trois-globaleye/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Forces aériennes",
+        "",
+        "détection aéroportée",
+        "EMB-145H",
+        "Embraer",
+        "Erieye",
+        "GlobalEye",
+        "Grèce",
+        "SAAB"
+      ],
+      "sourceExcerpt": {
+        "text": "Conçu par Saab à partir d’un Bombardier Global 6000 ou 6500, l’avion de détection et de commandement aéroportés [AEW&C] GlobalEye…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-29T15:29:33.227244+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/globaleye-20240710.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Saab aurait proposé à la Grèce d’échanger ses avions de détection aéroportée EMB-145H contre trois GlobalEye ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/29/saab-aurait-propose-a-la-grece-dechanger-ses-avions-de-detection-aeroportee-emb-145h-contre-trois-globaleye/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/29/saab-aurait-propose-a-la-grece-dechanger-ses-avions-de-detection-aeroportee-emb-145h-contre-trois-globaleye/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-29",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/globaleye-20240710.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-29T09:50:00+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Les Japonais réalisent un reportage de 36 minutes sur le Rafale et affichent leur rapprochement avec la France à l’occasion de l’exercice…",
+      "url": "https://www.forum-militaire.fr/les-japonais-realisent-un-reportage-de-36-minutes-sur-le-rafale-et-affichent-leur-rapprochement-avec-la-france-a-loccasion-de-lexercice-pegase/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées de l'air",
+        "Industrie",
+        "avion",
+        "exercice",
+        "France"
+      ],
+      "sourceExcerpt": {
+        "text": "Le département photo du quotidien japonais Yomiuri Shimbun a diffusé le 25 décembre 2026 sur sa chaîne YouTube un reportage…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-29T09:00:00+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Denmark Orders Two ReconCraft Combatant Craft Medium Boats",
+      "url": "https://www.navalnews.com/naval-news/2026/12/denmark-reconcraft-combatant-craft-medium/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "Denmark",
+        "Reconcraft",
+        "Royal Danish Navy"
+      ],
+      "sourceExcerpt": {
+        "text": "U.S. shipbuilder ReconCraft has been awarded a $38.87 million contract modification to deliver two Combatant Craft Medium (CCM) vessels to…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-29T15:29:33.227244+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2023/05/CCM-768x431.jpg",
+        "kind": "article",
+        "alt": "Denmark Orders Two ReconCraft Combatant Craft Medium Boats",
+        "credit": "Combatant Craft Medium (Vigor photo)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/denmark-reconcraft-combatant-craft-medium/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/denmark-reconcraft-combatant-craft-medium/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-29",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2023/05/CCM-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-29T07:31:43+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Avant 1959 Cuba était l’un des pays les plus développés d’Amérique latine",
+      "url": "https://www.revueconflits.com/avant-1959-cuba-etait-lun-des-pays-les-plus-developpes-damerique-latine/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Amérique latine",
+        "Économie, énergies et entreprises",
+        "Histoire",
+        "Cuba"
+      ],
+      "imageCheckedAt": "2026-12-29T15:29:33.227244+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/Cuba-population.png",
+        "kind": "article",
+        "alt": "Avant 1959 Cuba était l’un des pays les plus développés d’Amérique latine",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/avant-1959-cuba-etait-lun-des-pays-les-plus-developpes-damerique-latine/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/avant-1959-cuba-etait-lun-des-pays-les-plus-developpes-damerique-latine/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-29",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/Cuba-population.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-29T02:39:44+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Podcast – Aéroports : les lieux de la géopolitique",
+      "url": "https://www.revueconflits.com/podcast-aeroports-les-lieux-de-la-geopolitique/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Podcasts",
+        "Podcasts Géostratégie",
+        "Podcasts Moyen-Orient",
+        "Transport"
+      ],
+      "imageCheckedAt": "2026-12-29T15:29:33.227244+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/vignette-youtube_aeroports.png",
+        "kind": "article",
+        "alt": "Podcast – Aéroports : les lieux de la géopolitique",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/podcast-aeroports-les-lieux-de-la-geopolitique/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/podcast-aeroports-les-lieux-de-la-geopolitique/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-29",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/vignette-youtube_aeroports.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "publishedAt": "2026-12-28T19:03:12+00:00",
+      "source": "Areion — Géopolitique",
+      "sourceType": "Presse spécialisée",
+      "title": "Russie-Cuba : des relations conjoncturelles mais mutuellement essentielles",
+      "url": "https://www.areion24.news/2026/12/28/russie-cuba-des-relations-conjoncturelles-mais-mutuellement-essentielles/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Areion — Géopolitique. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Magazine Les Grands Dossiers de Diplomatie"
+      ],
+      "themes": [
+        "Géopolitique"
+      ],
+      "sourceExcerpt": {
+        "text": "Les relations entre Moscou et La Havane se sont développées en trois phases : une dynamique ascendante, de la révolution…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-29T15:29:33.227244+00:00",
+      "image": {
+        "src": "https://www.areion24.news/wp-content/uploads/2026/12/shutterstock_2737318263.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Russie-Cuba : des relations conjoncturelles mais mutuellement essentielles ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.areion24.news/2026/12/28/russie-cuba-des-relations-conjoncturelles-mais-mutuellement-essentielles/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.areion24.news/2026/12/28/russie-cuba-des-relations-conjoncturelles-mais-mutuellement-essentielles/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-29",
+        "assetUrl": "https://www.areion24.news/wp-content/uploads/2026/12/shutterstock_2737318263.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "publishedAt": "2026-12-28T18:32:02+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le Bangladesh commande vingt avions de combat J-10CE auprès de la Chine, aux dépens de l’Eurofighter",
+      "url": "https://www.opex360.com/2026/12/28/le-bangladesh-commande-vingt-avions-de-combat-j-10ce-aupres-de-la-chine-aux-depens-de-leurofighter/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Asie-Pacifique",
+        "Forces aériennes",
+        "Bangladesh",
+        "Chengdu",
+        "Chine",
+        "commande",
+        "Eurofighter",
+        "Indopacifique",
+        "J-10CE"
+      ],
+      "sourceExcerpt": {
+        "text": "Encore récemment, le Bangladesh envisageait de se procurer des avions de combat de facture européenne pour remplacer la trentaine de…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-29T15:29:33.227244+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/chengdu-j10-20211230.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le Bangladesh commande vingt avions de combat J-10CE auprès de la Chine, aux dépens de l’Eurofighter ».",
+        "credit": "Chengdu J-10",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/28/le-bangladesh-commande-vingt-avions-de-combat-j-10ce-aupres-de-la-chine-aux-depens-de-leurofighter/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/28/le-bangladesh-commande-vingt-avions-de-combat-j-10ce-aupres-de-la-chine-aux-depens-de-leurofighter/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-29",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/chengdu-j10-20211230.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-12-28",
       "publishedAt": "2026-12-28T16:30:47+00:00",
@@ -40232,7 +40585,7 @@ window.LDV_NEWS = {
       "imageCheckedAt": "2026-12-28T17:19:35.818036+00:00"
     }
   ],
-  "checkedAt": "2026-12-28T17:19:29.347994+00:00",
+  "checkedAt": "2026-12-29T15:29:26.636642+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -40281,7 +40634,7 @@ window.LDV_NEWS = {
       {
         "source": "Blablachars",
         "ok": true,
-        "recentItems": 2,
+        "recentItems": 1,
         "error": null
       },
       {
@@ -40299,18 +40652,18 @@ window.LDV_NEWS = {
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 6,
+        "recentItems": 5,
         "error": null
       },
       {
         "source": "Areion — Géopolitique",
         "ok": true,
-        "recentItems": 2,
+        "recentItems": 4,
         "error": null
       }
     ],
-    "newItems": 9,
-    "articleImages": 968,
+    "newItems": 10,
+    "articleImages": 976,
     "duplicateHeadlinesSkipped": 1
   }
 };
