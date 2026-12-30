@@ -1,7 +1,239 @@
 window.LDV_NEWS = {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T14:06:30+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Australie achètera aux États-Unis plus de 200 missiles Tomahawk de 2 500 km de portée sans les fabriquer, cinq ans après avoir rompu le…",
+      "url": "https://www.forum-militaire.fr/laustralie-achetera-aux-etats-unis-plus-de-200-missiles-tomahawk-de-2-500-km-de-portee-sans-les-fabriquer-cinq-ans-apres-avoir-rompu-le-contrat-des-sous-marins-francais/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Industrie",
+        "Marines militaires",
+        "contrat",
+        "marine",
+        "missile",
+        "navire"
+      ],
+      "sourceExcerpt": {
+        "text": "L’Australie veut fabriquer ses missiles chez elle, sauf le Tomahawk, qu’elle continuera d’acheter aux États-Unis. Canberra a publié son nouveau…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T13:58:48+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Des secrets de l’IA de Google copiés par un pirate, l’ampleur du vol reste inconnue",
+      "url": "https://www.revueconflits.com/des-secrets-de-lia-de-google-copies-par-un-pirate-lampleur-du-vol-reste-inconnue/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Économie, énergies et entreprises",
+        "Revue Conflits",
+        "Abonné",
+        "Numérique"
+      ],
+      "imageCheckedAt": "2026-12-30T14:45:48.866236+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2024/11/SIPA_00949844_000001-scaled.jpg",
+        "kind": "article",
+        "alt": "Des secrets de l’IA de Google copiés par un pirate, l’ampleur du vol reste inconnue",
+        "credit": "Atterissement du cable sous-marin de Google sur la cote francaise.//Credit:Mario FOURMY/SIPA/2003141303",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/des-secrets-de-lia-de-google-copies-par-un-pirate-lampleur-du-vol-reste-inconnue/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/des-secrets-de-lia-de-google-copies-par-un-pirate-lampleur-du-vol-reste-inconnue/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-30",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2024/11/SIPA_00949844_000001-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T11:31:16+00:00",
+      "source": "Areion — Géopolitique",
+      "sourceType": "Presse spécialisée",
+      "title": "L’élevage, secteur stratégique pour la sécurité alimentaire du Maghreb",
+      "url": "https://www.areion24.news/2026/12/30/lelevage-secteur-strategique-pour-la-securite-alimentaire-du-maghreb/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Areion — Géopolitique. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Magazine Moyen-Orient"
+      ],
+      "themes": [
+        "Géopolitique"
+      ],
+      "sourceExcerpt": {
+        "text": "Le Maroc, l’Algérie et la Tunisie connaissent des mutations importantes. Depuis le début des années 2000, leurs populations ont continué…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-30T14:45:48.866236+00:00",
+      "image": {
+        "src": "https://www.areion24.news/wp-content/uploads/2026/12/shutterstock_1311263549.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « L’élevage, secteur stratégique pour la sécurité alimentaire du Maghreb ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.areion24.news/2026/12/30/lelevage-secteur-strategique-pour-la-securite-alimentaire-du-maghreb/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.areion24.news/2026/12/30/lelevage-secteur-strategique-pour-la-securite-alimentaire-du-maghreb/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-30",
+        "assetUrl": "https://www.areion24.news/wp-content/uploads/2026/12/shutterstock_1311263549.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T11:27:01+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Deux F-16 taïwanais sont entrés en collision au sol à l’aéroport de Tucson, dans l’Arizona",
+      "url": "https://www.opex360.com/2026/12/30/deux-f-16-taiwanais-sont-entres-en-collision-au-sol-a-laeroport-de-tucson-dans-larizona/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Amériques",
+        "Forces aériennes",
+        "162e Escadre",
+        "aéroport de Tucson",
+        "ANG",
+        "Arizona",
+        "collision",
+        "F-16",
+        "Force aérienne taïwanaise",
+        "Taïwan"
+      ],
+      "sourceExcerpt": {
+        "text": "Dans le jargon aéronautique militaire, «casser du bois» signifie endommager, voire détruire, un avion, le plus souvent lors de l’atterrissage.…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-30T14:45:48.866236+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/f16-taiwan-tucson-20261230.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Deux F-16 taïwanais sont entrés en collision au sol à l’aéroport de Tucson, dans l’Arizona ».",
+        "credit": "Capture d’écran",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/30/deux-f-16-taiwanais-sont-entres-en-collision-au-sol-a-laeroport-de-tucson-dans-larizona/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/30/deux-f-16-taiwanais-sont-entres-en-collision-au-sol-a-laeroport-de-tucson-dans-larizona/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-30",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/f16-taiwan-tucson-20261230.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T09:34:41+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "La Pologne est en train d’inverser le rapport de force industriel avec le Royaume-Uni et pourrait s’appuyer sur BAE Systems pour exporter…",
+      "url": "https://www.forum-militaire.fr/la-pologne-est-en-train-dinverser-le-rapport-de-force-industriel-avec-le-royaume-uni-et-pourrait-sappuyer-sur-bae-systems-pour-exporter-son-borsuk/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées de terre",
+        "Blindé",
+        "contrat"
+      ],
+      "sourceExcerpt": {
+        "text": "Huta Stalowa Wola (HSW) a confirmé fin décembre 2026 avoir livré 18 véhicules de combat d’infanterie Borsuk supplémentaires à l’armée…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T08:35:12+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Le Bangladesh s’« inquiète » d’un possible rôle de l’Inde dans le retour avorté de Hasina",
+      "url": "https://www.revueconflits.com/le-bangladesh-s-inquiete-dun-possible-role-de-linde-dans-le-retour-avorte-de-hasina/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Asie",
+        "Abonné",
+        "Bangladesh"
+      ],
+      "imageCheckedAt": "2026-12-30T14:45:48.866236+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2020/06/SIPA_AP22455681_000001-scaled.jpg",
+        "kind": "article",
+        "alt": "Le Bangladesh s’« inquiète » d’un possible rôle de l’Inde dans le retour avorté de Hasina",
+        "credit": "Des réfugiés Rohingya, symboles de cet affrontement entre bouddhisme et islam © Shafiqur Rahman/AP/SIPA. Numéro de reportage : AP22455681_000001",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/le-bangladesh-s-inquiete-dun-possible-role-de-linde-dans-le-retour-avorte-de-hasina/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/le-bangladesh-s-inquiete-dun-possible-role-de-linde-dans-le-retour-avorte-de-hasina/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-30",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2020/06/SIPA_AP22455681_000001-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T06:51:26+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Les États-Unis en pourparlers avec Cuba après les frappes, affirme Trump",
+      "url": "https://www.revueconflits.com/les-etats-unis-en-pourparlers-avec-cuba-apres-les-frappes-affirme-trump/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Amérique latine",
+        "Abonné",
+        "Cuba"
+      ],
+      "imageCheckedAt": "2026-12-30T14:45:48.866236+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/Cuba-canaux.png",
+        "kind": "article",
+        "alt": "Les États-Unis en pourparlers avec Cuba après les frappes, affirme Trump",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/les-etats-unis-en-pourparlers-avec-cuba-apres-les-frappes-affirme-trump/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/les-etats-unis-en-pourparlers-avec-cuba-apres-les-frappes-affirme-trump/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-30",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/Cuba-canaux.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-12-29",
       "publishedAt": "2026-12-29T19:50:53+00:00",
@@ -261,6 +493,50 @@ window.LDV_NEWS = {
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-29",
         "assetUrl": "https://forcesoperations.com/wp-content/uploads/2026/12/En-Croatie-un-contrat-MISTRAL-peut-en-cacher-un-autre_001-394x218.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-29T15:50:34+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Artillerie : La Section technique de l’armée de Terre a finalisé l’évaluation du CAESAr MK2",
+      "url": "https://www.opex360.com/2026/12/29/artillerie-la-section-technique-de-larmee-de-terre-a-finalise-levaluation-du-caesar-mk2/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces terrestres",
+        "11e RAMa",
+        "armée de terre",
+        "artillerie",
+        "Caesar",
+        "CAESAr MK2",
+        "évaluation",
+        "KNDS France",
+        "Kurun 26",
+        "Section technique de l'armée de Terre"
+      ],
+      "sourceExcerpt": {
+        "text": "Lors d’une audition parlementaire, en octobre 2025, le général Pierre Schill, alors chef d’état-major de l’armée de Terre [CEMAT], avait…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-30T14:45:48.866236+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/caesar-2-20261229.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Artillerie : La Section technique de l’armée de Terre a finalisé l’évaluation du CAESAr MK2 ».",
+        "credit": "Antoine Siffroi / STAT – armée de Terre",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/29/artillerie-la-section-technique-de-larmee-de-terre-a-finalise-levaluation-du-caesar-mk2/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/29/artillerie-la-section-technique-de-larmee-de-terre-a-finalise-levaluation-du-caesar-mk2/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-30",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/caesar-2-20261229.jpg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -40906,7 +41182,7 @@ window.LDV_NEWS = {
       "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
     }
   ],
-  "checkedAt": "2026-12-29T22:29:40.168334+00:00",
+  "checkedAt": "2026-12-30T14:45:44.730738+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -40925,7 +41201,7 @@ window.LDV_NEWS = {
       {
         "source": "Ministère britannique de la Défense",
         "ok": true,
-        "recentItems": 2,
+        "recentItems": 1,
         "error": null
       },
       {
@@ -40961,19 +41237,19 @@ window.LDV_NEWS = {
       {
         "source": "Forces Operations Blog",
         "ok": true,
-        "recentItems": 5,
+        "recentItems": 4,
         "error": null
       },
       {
         "source": "Naval News",
         "ok": true,
-        "recentItems": 10,
+        "recentItems": 6,
         "error": null
       },
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 4,
+        "recentItems": 1,
         "error": null
       },
       {
@@ -40983,8 +41259,8 @@ window.LDV_NEWS = {
         "error": null
       }
     ],
-    "newItems": 9,
-    "articleImages": 984,
-    "duplicateHeadlinesSkipped": 0
+    "newItems": 8,
+    "articleImages": 990,
+    "duplicateHeadlinesSkipped": 1
   }
 };

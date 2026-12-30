@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-29T22:29:40.168334+00:00",
+  "checkedAt": "2026-12-30T14:45:44.730738+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -53,7 +53,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-29T22:30:00.797468+00:00",
+        "checkedAt": "2026-12-30T14:45:50.631968+00:00",
         "updatedAt": "2026-12-25T21:46:06.648925+00:00",
         "status": "retained",
         "paragraphs": [
@@ -87,8 +87,16 @@
       }
     },
     "taiwan-detroit-tensions": {
-      "changedAt": "2026-12-28T17:19:29.347994+00:00",
+      "changedAt": "2026-12-30T14:45:44.730738+00:00",
       "items": [
+        {
+          "title": "Deux F-16 taïwanais sont entrés en collision au sol à l’aéroport de Tucson, dans l’Arizona",
+          "url": "https://www.opex360.com/2026/12/30/deux-f-16-taiwanais-sont-entres-en-collision-au-sol-a-laeroport-de-tucson-dans-larizona/",
+          "source": "Zone Militaire — Opex360",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-12-30T11:27:01+00:00",
+          "language": "fr"
+        },
         {
           "title": "Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial",
           "url": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/",
@@ -116,9 +124,9 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-29T22:30:00.797468+00:00",
-        "updatedAt": "2026-12-26T20:32:40.965957+00:00",
-        "status": "unchanged",
+        "checkedAt": "2026-12-30T14:45:50.631968+00:00",
+        "updatedAt": "2026-12-30T14:45:50.631968+00:00",
+        "status": "updated",
         "paragraphs": [
           {
             "title": "«Taïwan agite le risque d’une guerre longue pour dissuader la Chine de l’envahir», explique Mathieu Duchâtel",
@@ -127,14 +135,6 @@
             "source": "RFI",
             "url": "https://www.rfi.fr/fr/podcasts/livre-international/20261226-ta%C3%AFwan-agite-le-risque-d-une-guerre-longue-pour-dissuader-la-chine-de-l-envahir-explique-mathieu-duch%C3%A2tel",
             "publishedAt": "2026-12-26T15:21:09+00:00"
-          },
-          {
-            "title": "Une délégation chinoise effectue une rare visite à Taïwan «pour parvenir à un consensus»",
-            "text": "Un forum annuel a eu lieu ce mercredi 16 décembre entre les autorités des villes de Taipei et de Shanghai. Malgré une coopération superficielle, c'est l'un des derniers canaux de communication entre Taïwan et la Chine, qui a officiellement coupé le contact en 2016, avec l’arrivée au pouvoir du Parti démocrate. Cette année le forum s'est tenu à Taipei : une image forte pour le maire fraîchement réélu du Kuomintang, dont le parti d'opposition majoritaire au Parlement prône le dialogue avec Pékin.",
-            "truncated": false,
-            "source": "RFI",
-            "url": "https://www.rfi.fr/fr/asie-pacifique/20261216-une-d%C3%A9l%C3%A9gation-chinoise-effectue-une-rare-visite-%C3%A0-ta%C3%AFwan-pour-parvenir-%C3%A0-un-consensus",
-            "publishedAt": "2026-12-16T13:50:59+00:00"
           }
         ],
         "sources": [
@@ -187,7 +187,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-29T22:30:00.797468+00:00",
+        "checkedAt": "2026-12-30T14:45:50.631968+00:00",
         "updatedAt": "2026-12-29T15:29:35.185856+00:00",
         "status": "unchanged",
         "paragraphs": [
