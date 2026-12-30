@@ -1,7 +1,163 @@
 {
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T22:30:00+00:00",
+      "source": "Ministère britannique de la Défense",
+      "sourceType": "Source officielle",
+      "title": "The Military and Civilian Divisions of the New Year Honours 2027",
+      "url": "https://www.gov.uk/government/news/the-military-and-civilian-divisions-of-the-new-year-honours-2027",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Ministère britannique de la Défense. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "sourceExcerpt": {
+        "text": "Armed forces personnel and civilians have been granted state honours, including operational awards, by His Majesty The King in the…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00",
+      "image": {
+        "src": "https://assets.publishing.service.gov.uk/media/63495d468fa8f5346732690e/s300_ministry-of-defence-building.jpg",
+        "kind": "article",
+        "alt": "Image fournie avec cette publication par le ministère britannique de la Défense.",
+        "credit": "Ministry of Defence / Crown copyright",
+        "license": "OGL v3",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "sourceUrl": "https://www.gov.uk/government/news/the-military-and-civilian-divisions-of-the-new-year-honours-2027",
+        "provider": "gov-uk",
+        "rightsUrl": "https://www.gov.uk/government/news/the-military-and-civilian-divisions-of-the-new-year-honours-2027",
+        "evidence": "official-editorial-lead",
+        "checkedAt": "2026-12-30"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T18:15:01+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le Bangladesh commande six hélicoptères d’attaque T129 Atak auprès de la Turquie",
+      "url": "https://www.opex360.com/2026/12/30/le-bangladesh-commande-six-helicopteres-dattaque-t129-atak-aupres-de-la-turquie/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Asie-Pacifique",
+        "Forces aériennes",
+        "Industrie",
+        "Atak",
+        "BAF",
+        "Bangladesh",
+        "contrat",
+        "hélicoptère d'attaque",
+        "Indopacifique",
+        "T-129",
+        "Turquie"
+      ],
+      "sourceExcerpt": {
+        "text": "Quelques jours après avoir confirmé la commande de vingt avions de combat Chengdu J-10CE auprès de la Chine, le Bangladesh…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/atak-20210519.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le Bangladesh commande six hélicoptères d’attaque T129 Atak auprès de la Turquie ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/30/le-bangladesh-commande-six-helicopteres-dattaque-t129-atak-aupres-de-la-turquie/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/30/le-bangladesh-commande-six-helicopteres-dattaque-t129-atak-aupres-de-la-turquie/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-30",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/atak-20210519.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T17:07:21+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "L’US Army a pris possession du premier prototype de son futur char M1E3 Abrams, conçu par GDLS",
+      "url": "https://www.opex360.com/2026/12/30/lus-army-a-pris-possession-du-premier-prototype-de-son-futur-char-m1e3-abrams-concu-par-gdls/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces terrestres",
+        "Abrams",
+        "char",
+        "essais",
+        "General Dynamics Land System",
+        "M1E3",
+        "M1E3 Abrams",
+        "prototype",
+        "US Army"
+      ],
+      "sourceExcerpt": {
+        "text": "En 2023, sur la base des retours d’expérience de la guerre en Ukraine, l’US Army décida d’abandonner son projet de…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/31e3-abrams-20261230.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « L’US Army a pris possession du premier prototype de son futur char M1E3 Abrams, conçu par GDLS ».",
+        "credit": "US Army",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/30/lus-army-a-pris-possession-du-premier-prototype-de-son-futur-char-m1e3-abrams-concu-par-gdls/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/30/lus-army-a-pris-possession-du-premier-prototype-de-son-futur-char-m1e3-abrams-concu-par-gdls/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-30",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/31e3-abrams-20261230.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T15:59:38+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery",
+      "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "ASW",
+        "Silent Anvil",
+        "US Navy"
+      ],
+      "sourceExcerpt": {
+        "text": "The US Navy has sought industry input on Silent Anvil (SAA-LT), a 250 lb-class air-launched standoff ASW glide weapon for…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/09/GBU-39-SDB-768x319.jpg",
+        "kind": "article",
+        "alt": "US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery",
+        "credit": "GBU-39 SDB, indicative of the size/’form factor’ that Silent Anvil is designed to fit within. (Boeing image)",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-30",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/09/GBU-39-SDB.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-12-30",
       "publishedAt": "2026-12-30T14:06:30+00:00",
@@ -231,6 +387,107 @@
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-30",
         "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/Cuba-canaux.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T03:14:22+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Au Sahara, le Polisario face à l’épuisement de son modèle",
+      "url": "https://www.revueconflits.com/au-sahara-le-polisario-face-a-lepuisement-de-son-modele/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Afrique",
+        "Maroc"
+      ],
+      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/Polisario-tindouf.png",
+        "kind": "article",
+        "alt": "Au Sahara, le Polisario face à l’épuisement de son modèle",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/au-sahara-le-polisario-face-a-lepuisement-de-son-modele/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/au-sahara-le-polisario-face-a-lepuisement-de-son-modele/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-30",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/Polisario-tindouf.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T03:01:15+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Dans l’Extrême-Nord du Cameroun, la recrudescence des enlèvements contre rançon",
+      "url": "https://www.revueconflits.com/dans-lextreme-nord-du-cameroun-la-recrudescence-des-enlevements-contre-rancon/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Afrique",
+        "Abonné",
+        "Cameroun",
+        "Reportage"
+      ],
+      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2020/07/SIPA_00890187_000016-scaled.jpg",
+        "kind": "article",
+        "alt": "Dans l’Extrême-Nord du Cameroun, la recrudescence des enlèvements contre rançon",
+        "credit": "© Mario FOURMY/SIPA Numéro de reportage : 00890187_000016",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/dans-lextreme-nord-du-cameroun-la-recrudescence-des-enlevements-contre-rancon/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/dans-lextreme-nord-du-cameroun-la-recrudescence-des-enlevements-contre-rancon/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-30",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2020/07/SIPA_00890187_000016-scaled.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T03:00:00+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Mao stratège : l’invention de la guerre révolutionnaire",
+      "url": "https://www.revueconflits.com/mao-stratege-linvention-de-la-guerre-revolutionnaire/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Asie de l'Est",
+        "Histoire",
+        "Revue Conflits",
+        "Abonné",
+        "Chine"
+      ],
+      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/07/42-SIPA_ap22941624_000081-scaled.jpg",
+        "kind": "article",
+        "alt": "Mao stratège : l’invention de la guerre révolutionnaire",
+        "credit": "Bus ushers react as they pose for a selfie in front of a portrait of former Chinese leader Mao Zedong at Tiananmen Square during the opening session of the National People's Congress (NPC) at the Great Hall of the People in Beijing, China, Wednesday, March 5, 2025. (AP Photo/Vincent Thian)/XVT111/25064172487263//2503050555",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/mao-stratege-linvention-de-la-guerre-revolutionnaire/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/mao-stratege-linvention-de-la-guerre-revolutionnaire/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-30",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/07/42-SIPA_ap22941624_000081-scaled.jpg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -2808,7 +3065,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
+      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
     },
     {
       "date": "2026-12-23",
@@ -7428,7 +7685,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
+      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
     },
     {
       "date": "2026-12-16",
@@ -7441,7 +7698,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
+      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
     },
     {
       "date": "2026-12-15",
@@ -9695,7 +9952,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
+      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
     },
     {
       "date": "2026-12-10",
@@ -9708,7 +9965,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
+      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
     },
     {
       "date": "2026-12-09",
@@ -10175,7 +10432,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
+      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
     },
     {
       "date": "2026-12-09",
@@ -10188,7 +10445,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
+      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
     },
     {
       "date": "2026-12-08",
@@ -13254,7 +13511,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
+      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
     },
     {
       "date": "2026-12-02",
@@ -13267,7 +13524,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
+      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
     },
     {
       "date": "2026-12-01",
@@ -16733,7 +16990,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
+      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
     },
     {
       "date": "2026-11-23",
@@ -18101,7 +18358,7 @@
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
+      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
     },
     {
       "date": "2026-11-20",
@@ -33225,7 +33482,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
+      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
     },
     {
       "date": "2026-10-23",
@@ -33238,7 +33495,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
+      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
     },
     {
       "date": "2026-10-22",
@@ -33862,7 +34119,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
+      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
     },
     {
       "date": "2026-10-21",
@@ -40965,7 +41222,7 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
+      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
     },
     {
       "date": "2026-10-07",
@@ -41179,10 +41436,10 @@
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-29T22:29:46.236132+00:00"
+      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
     }
   ],
-  "checkedAt": "2026-12-30T14:45:44.730738+00:00",
+  "checkedAt": "2026-12-30T23:46:11.274222+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -41195,13 +41452,13 @@
       {
         "source": "Sénat — Défense",
         "ok": true,
-        "recentItems": 1,
+        "recentItems": 0,
         "error": null
       },
       {
         "source": "Ministère britannique de la Défense",
         "ok": true,
-        "recentItems": 1,
+        "recentItems": 2,
         "error": null
       },
       {
@@ -41259,8 +41516,8 @@
         "error": null
       }
     ],
-    "newItems": 8,
-    "articleImages": 990,
+    "newItems": 7,
+    "articleImages": 997,
     "duplicateHeadlinesSkipped": 1
   }
 }

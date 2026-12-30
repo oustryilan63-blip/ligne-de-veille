@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-30T14:45:44.730738+00:00",
+  "checkedAt": "2026-12-30T23:46:11.274222+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -53,10 +53,18 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-30T14:45:50.631968+00:00",
-        "updatedAt": "2026-12-25T21:46:06.648925+00:00",
-        "status": "retained",
+        "checkedAt": "2026-12-30T23:46:31.314979+00:00",
+        "updatedAt": "2026-12-30T23:46:31.314979+00:00",
+        "status": "updated",
         "paragraphs": [
+          {
+            "title": "Enfants dans les guerres : 30 ans d’efforts, des violations toujours plus massives",
+            "text": "Du Soudan à Gaza, en passant par Haïti et l’Ukraine, les enfants continuent de payer un lourd tribut aux conflits armés. Trente ans après la publication d’un rapport fondateur sur leur sort en temps de guerre, l’ONU dénonce une nouvelle année dévastatrice et presse les États de faire de la protection de l’enfance une priorité politique et financière.",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160075",
+            "publishedAt": "2026-12-28T12:00:00+00:00"
+          },
           {
             "title": "Ukraine : Guterres appelle à transformer la trêve de Noël en cessez-le-feu",
             "text": "À quelques jours de la fin de son mandat, le chef de l’ONU exhorte Kiev et Moscou à mettre à profit les pauses annoncées pour Noël et le Nouvel An afin de négocier un véritable cessez-le-feu. Il presse aussi les donateurs de financer davantage l’aide humanitaire en 2027, alors que 31 millions de personnes dans le besoin sont restées sans assistance cette année.",
@@ -64,20 +72,12 @@
             "source": "ONU Info",
             "url": "https://news.un.org/feed/view/fr/story/2026/12/1160060",
             "publishedAt": "2026-12-23T12:00:00+00:00"
-          },
-          {
-            "title": "Ukraine : des centaines de milliers d’enfants contraints de vivre leur enfance sous terre",
-            "text": "Les attaques incessantes contraignent des centaines de milliers d’enfants à travers l’Ukraine à passer une part toujours plus importante de leur enfance sous terre, a alerté mardi le Fonds des Nations Unies pour l’enfance (UNICEF).",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160052",
-            "publishedAt": "2026-12-22T12:00:00+00:00"
           }
         ],
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",
@@ -124,9 +124,9 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-30T14:45:50.631968+00:00",
+        "checkedAt": "2026-12-30T23:46:31.314979+00:00",
         "updatedAt": "2026-12-30T14:45:50.631968+00:00",
-        "status": "updated",
+        "status": "unchanged",
         "paragraphs": [
           {
             "title": "«Taïwan agite le risque d’une guerre longue pour dissuader la Chine de l’envahir», explique Mathieu Duchâtel",
@@ -187,10 +187,18 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-30T14:45:50.631968+00:00",
-        "updatedAt": "2026-12-29T15:29:35.185856+00:00",
-        "status": "unchanged",
+        "checkedAt": "2026-12-30T23:46:31.314979+00:00",
+        "updatedAt": "2026-12-30T23:46:31.314979+00:00",
+        "status": "updated",
         "paragraphs": [
+          {
+            "title": "Moyen-Orient : faute de financements, des millions de personnes privées de soins",
+            "text": "De l’Afghanistan au Soudan, en passant par la Syrie et le Yémen, le manque de financements humanitaires fragilise les systèmes de santé et menace directement des vies dans la région de la Méditerranée orientale. À l’approche de 2027, l’Organisation mondiale de la Santé (OMS) alerte sur la fermeture de structures médicales, la réduction des équipes soignantes et l’interruption de soins essentiels.",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160084",
+            "publishedAt": "2026-12-29T12:00:00+00:00"
+          },
           {
             "title": "À Gaza, la guerre a fait plus de 75 000 morts, selon le ministère de la Santé",
             "text": "Le ministère de la Santé de Gaza, placé sous l'autorité du Hamas, a annoncé, lundi, que 75 000 personnes avaient été tuées dans le territoire palestinien depuis le début de la guerre déclenchée par l'attaque du 7 octobre 2023. Selon la Défense civile, \"des milliers de personnes sont toujours portées disparues\".",
@@ -211,7 +219,7 @@
         "sources": [
           {
             "source": "ONU Info",
-            "ok": false
+            "ok": true
           },
           {
             "source": "France 24",
