@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-30T23:46:11.274222+00:00",
+  "checkedAt": "2026-12-31T14:57:23.595218+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -16,8 +16,16 @@
   },
   "topics": {
     "ukraine-guerre-enjeux": {
-      "changedAt": "2026-12-26T13:50:07.593922+00:00",
+      "changedAt": "2026-12-31T14:57:23.595218+00:00",
       "items": [
+        {
+          "title": "Pour protéger l’Otan, le général Bellanger plaide pour l’interception des missiles russes au-dessus de l’Ukraine",
+          "url": "https://www.opex360.com/2026/12/30/pour-proteger-lotan-le-general-bellanger-plaide-pour-linterception-des-missiles-russes-au-dessus-de-lukraine/",
+          "source": "Zone Militaire — Opex360",
+          "sourceType": "Presse spécialisée",
+          "publishedAt": "2026-12-30T15:02:35+00:00",
+          "language": "fr"
+        },
         {
           "title": "« I pray for the man across from me »: a French volunteer’s account from Ukraine",
           "url": "https://www.revueconflits.com/i-pray-for-the-man-across-from-me-a-french-volunteers-account-from-ukraine/",
@@ -41,20 +49,12 @@
           "sourceType": "Presse spécialisée",
           "publishedAt": "2026-12-23T11:52:36+00:00",
           "language": "fr"
-        },
-        {
-          "title": "UK invests in sovereign AI infrastructure to accelerate military innovation with Ukraine",
-          "url": "https://www.gov.uk/government/news/uk-invests-in-sovereign-ai-infrastructure-to-accelerate-military-innovation-with-ukraine",
-          "source": "Ministère britannique de la Défense",
-          "sourceType": "Source officielle",
-          "publishedAt": "2026-12-20T18:57:55+00:00",
-          "language": "en"
         }
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-30T23:46:31.314979+00:00",
-        "updatedAt": "2026-12-30T23:46:31.314979+00:00",
+        "checkedAt": "2026-12-31T14:57:31.857571+00:00",
+        "updatedAt": "2026-12-31T14:57:31.857571+00:00",
         "status": "updated",
         "paragraphs": [
           {
@@ -64,14 +64,6 @@
             "source": "ONU Info",
             "url": "https://news.un.org/feed/view/fr/story/2026/12/1160075",
             "publishedAt": "2026-12-28T12:00:00+00:00"
-          },
-          {
-            "title": "Ukraine : Guterres appelle à transformer la trêve de Noël en cessez-le-feu",
-            "text": "À quelques jours de la fin de son mandat, le chef de l’ONU exhorte Kiev et Moscou à mettre à profit les pauses annoncées pour Noël et le Nouvel An afin de négocier un véritable cessez-le-feu. Il presse aussi les donateurs de financer davantage l’aide humanitaire en 2027, alors que 31 millions de personnes dans le besoin sont restées sans assistance cette année.",
-            "truncated": false,
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160060",
-            "publishedAt": "2026-12-23T12:00:00+00:00"
           }
         ],
         "sources": [
@@ -124,7 +116,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-30T23:46:31.314979+00:00",
+        "checkedAt": "2026-12-31T14:57:31.857571+00:00",
         "updatedAt": "2026-12-30T14:45:50.631968+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -187,33 +179,33 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-30T23:46:31.314979+00:00",
-        "updatedAt": "2026-12-30T23:46:31.314979+00:00",
+        "checkedAt": "2026-12-31T14:57:31.857571+00:00",
+        "updatedAt": "2026-12-31T14:57:31.857571+00:00",
         "status": "updated",
         "paragraphs": [
           {
-            "title": "Moyen-Orient : faute de financements, des millions de personnes privées de soins",
-            "text": "De l’Afghanistan au Soudan, en passant par la Syrie et le Yémen, le manque de financements humanitaires fragilise les systèmes de santé et menace directement des vies dans la région de la Méditerranée orientale. À l’approche de 2027, l’Organisation mondiale de la Santé (OMS) alerte sur la fermeture de structures médicales, la réduction des équipes soignantes et l’interruption de soins essentiels.",
+            "title": "La Finul au Liban (1978-2026) : près de cinquante ans de maintien de la paix controversé",
+            "text": "Le mandat de la Force intérimaire des Nations unies au Liban (Finul) s'achève ce 31 décembre. Établie en 1978 par le Conseil de sécurité pour obtenir un retrait des troupes israéliennes du sud du Liban et rétablir la paix et la sécurité internationales, la Finul a payé un prix élevé pour tenter de contenir les escalades militaires. Malmenée et ignorée tant par les factions libanaises que par l'Etat hébreu, son bilan est très critiqué.",
+            "truncated": false,
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/moyen-orient/20261231-finul-liban-bilan-mandat-israel-casques-bleus-maintien-paix-onu",
+            "publishedAt": "2026-12-31T13:52:11+00:00"
+          },
+          {
+            "title": "Retrait des Casques bleus du Sud-Liban : quelle solution après la Finul ?",
+            "text": "La Finul, ce sont les yeux et les oreilles des Nations unies au sud du Liban. Mais les autorités libanaises redoutent le départ de cette mission de maintien de la paix de l’ONU après 48 ans de présence. Cela signifie qu’il n’y aurait plus d’acteur extérieur, témoins aux premières loges de la guerre entre Israël et le Hezbollah et maintenant de l’occupation israélienne du sud du Liban, qui s’étend sur 6 % du territoire.",
+            "truncated": false,
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/%C3%A9missions/focus/20261231-retrait-des-casques-bleus-du-sud-liban-quelle-solution-apr%C3%A8s-la-finul",
+            "publishedAt": "2026-12-31T08:59:27+00:00"
+          },
+          {
+            "title": "Yémen : Guterres exige la libération immédiate des humanitaires et employés de l’ONU détenus par les Houthis",
+            "text": "Avant de quitter ses fonctions de Secrétaire général de l’ONU, António Guterres a lancé un nouvel appel aux rebelles houthistes au Yémen pour obtenir la libération immédiate et sans condition des employés des Nations Unies et des organisations humanitaires détenus arbitrairement.",
             "truncated": false,
             "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160084",
-            "publishedAt": "2026-12-29T12:00:00+00:00"
-          },
-          {
-            "title": "À Gaza, la guerre a fait plus de 75 000 morts, selon le ministère de la Santé",
-            "text": "Le ministère de la Santé de Gaza, placé sous l'autorité du Hamas, a annoncé, lundi, que 75 000 personnes avaient été tuées dans le territoire palestinien depuis le début de la guerre déclenchée par l'attaque du 7 octobre 2023. Selon la Défense civile, \"des milliers de personnes sont toujours portées disparues\".",
-            "truncated": false,
-            "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
-            "publishedAt": "2026-12-28T20:49:51+00:00"
-          },
-          {
-            "title": "L'armée libanaise ouvre une enquête après de puissantes explosions à Beyrouth",
-            "text": "Les puissantes explosions qui ont secoué, tôt lundi matin, la banlieue sud de Beyrouth, fief du mouvement pro-iranien Hezbollah, ont été provoquées par un incendie, selon l'armée libanaise. Une enquête a été ouverte.",
-            "truncated": false,
-            "source": "France 24",
-            "url": "https://www.france24.com/fr/moyen-orient/20261228-armee-libanaise-enquete-explosions-beyrouth-hezbollah",
-            "publishedAt": "2026-12-28T13:16:04+00:00"
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160089",
+            "publishedAt": "2026-12-30T12:00:00+00:00"
           }
         ],
         "sources": [
