@@ -4,6 +4,127 @@ window.LDV_NEWS = {
   "items": [
     {
       "date": "2026-12-31",
+      "publishedAt": "2026-12-31T19:03:56+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Les escadrons d’A400M de l’armée de l’Air & de l’Espace vont tous suivre une instruction «grand froid»",
+      "url": "https://www.opex360.com/2026/12/31/les-escadrons-da400m-de-larmee-de-lair-de-lespace-vont-tous-suivre-une-instruction-grand-froid/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces aériennes",
+        "1/61 Touraine",
+        "A400M",
+        "aAE",
+        "Arctique",
+        "armée de l'Air & de l'Espace",
+        "CEAM",
+        "EMAAT",
+        "escadron de transport",
+        "grand froid"
+      ],
+      "sourceExcerpt": {
+        "text": "En janvier 2025, l’Équipe de marque «avion de transport tactique» [EMATT] du Centre d’expertise aérienne militaire [CEAM] évalua la capacité…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-31T22:21:57.106556+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/a4000m-groenland-20261231.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Les escadrons d’A400M de l’armée de l’Air & de l’Espace vont tous suivre une instruction «grand froid» ».",
+        "credit": "armée de l’Air & de l’Espace",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/31/les-escadrons-da400m-de-larmee-de-lair-de-lespace-vont-tous-suivre-une-instruction-grand-froid/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/31/les-escadrons-da400m-de-larmee-de-lair-de-lespace-vont-tous-suivre-une-instruction-grand-froid/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-31",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/a4000m-groenland-20261231.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T17:39:06+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Renault Trucks fournira les futurs Ensembles porte-blindés de nouvelle génération de l’armée de Terre",
+      "url": "https://www.opex360.com/2026/12/31/renault-trucks-fournira-les-futurs-ensemble-porte-blindes-de-nouvelle-generation-a-larmee-de-terre/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Forces terrestres",
+        "appel d'offres",
+        "armée de terre",
+        "DGA",
+        "Ensemble porte-blindés de nouvelle génération",
+        "EPBNG",
+        "Essonne Sécurité",
+        "Louault",
+        "porte-chars",
+        "Renault Trucks",
+        "Train"
+      ],
+      "sourceExcerpt": {
+        "text": "Il y a des programmes d’armement qui, bien qu’essentiels, ne sont jamais sous le feu des projecteurs. L’EPBNG, pour «Ensemble…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-31T22:21:57.106556+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/epbng-20261231.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Renault Trucks fournira les futurs Ensembles porte-blindés de nouvelle génération de l’armée de Terre ».",
+        "credit": "Renault Trucks",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/31/renault-trucks-fournira-les-futurs-ensemble-porte-blindes-de-nouvelle-generation-a-larmee-de-terre/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/31/renault-trucks-fournira-les-futurs-ensemble-porte-blindes-de-nouvelle-generation-a-larmee-de-terre/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-31",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/epbng-20261231.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T17:32:30+00:00",
+      "source": "Blablachars",
+      "sourceType": "Presse spécialisée",
+      "title": "BONNE ANNEE 2027",
+      "url": "https://blablachars.blogspot.com/2026/12/bonne-annee-2027.html",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Blablachars. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "sourceExcerpt": {
+        "text": "Blablachars souhaite à tous les blindonautes une excellente année 2027. En ce début d'année, le blog complétement blindé pense tout…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2026-12-31T22:21:57.106556+00:00",
+      "image": {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFEz09cRG7-6Yyiz1m32HbTsVUSiZ_DTkHxCdh4mCVaGWxP11EpXUfknUXstjQLjlPTjRY4QIBWgmbPVNBjPzhW_37pZNDiK6se_-sjCIRcA_UQlkmCf5laXFTge69ksLjelyHga4mvede7M57FIlWBDCHR0ft0eS2KX_xAthQUMsqHGkUuQJKbf-VFqc/w1200-h630-p-k-no-nu/Voeux%202026.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « BONNE ANNEE 2027 ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://blablachars.blogspot.com/2026/12/bonne-annee-2027.html",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://blablachars.blogspot.com/2026/12/bonne-annee-2027.html",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-31",
+        "assetUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFEz09cRG7-6Yyiz1m32HbTsVUSiZ_DTkHxCdh4mCVaGWxP11EpXUfknUXstjQLjlPTjRY4QIBWgmbPVNBjPzhW_37pZNDiK6se_-sjCIRcA_UQlkmCf5laXFTge69ksLjelyHga4mvede7M57FIlWBDCHR0ft0eS2KX_xAthQUMsqHGkUuQJKbf-VFqc/w1200-h630-p-k-no-nu/Voeux%202026.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-31",
       "publishedAt": "2026-12-31T14:30:44+00:00",
       "source": "Forum Militaire",
       "sourceType": "Presse spécialisée",
@@ -275,6 +396,38 @@ window.LDV_NEWS = {
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-31",
         "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/Cuba-pib.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T02:11:21+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Comment les branches des Frères musulmans infiltrent-elles le secteur caritatif en Australie ?",
+      "url": "https://www.revueconflits.com/comment-les-branches-des-freres-musulmans-infiltrent-elles-le-secteur-caritatif-en-australie/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Moyen-Orient",
+        "Australie"
+      ],
+      "imageCheckedAt": "2026-12-31T22:21:57.106556+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2025/09/Capture-decran-2025-09-10-a-11.39.30-1.png",
+        "kind": "article",
+        "alt": "Comment les branches des Frères musulmans infiltrent-elles le secteur caritatif en Australie ?",
+        "credit": "Les courants de l'islam (c) Conflits",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/comment-les-branches-des-freres-musulmans-infiltrent-elles-le-secteur-caritatif-en-australie/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/comment-les-branches-des-freres-musulmans-infiltrent-elles-le-secteur-caritatif-en-australie/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2026-12-31",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2025/09/Capture-decran-2025-09-10-a-11.39.30-1.png",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -41758,7 +41911,7 @@ window.LDV_NEWS = {
       "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
     }
   ],
-  "checkedAt": "2026-12-31T14:57:23.595218+00:00",
+  "checkedAt": "2026-12-31T22:21:29.137317+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -41770,9 +41923,9 @@ window.LDV_NEWS = {
     "sources": [
       {
         "source": "Sénat — Défense",
-        "ok": true,
+        "ok": false,
         "recentItems": 0,
-        "error": null
+        "error": "<urlopen error [Errno 101] Network is unreachable>"
       },
       {
         "source": "Ministère britannique de la Défense",
@@ -41835,8 +41988,8 @@ window.LDV_NEWS = {
         "error": null
       }
     ],
-    "newItems": 9,
-    "articleImages": 1004,
-    "duplicateHeadlinesSkipped": 1
+    "newItems": 4,
+    "articleImages": 1008,
+    "duplicateHeadlinesSkipped": 0
   }
 };

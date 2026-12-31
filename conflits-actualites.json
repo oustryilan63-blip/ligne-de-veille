@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-31T14:57:23.595218+00:00",
+  "checkedAt": "2026-12-31T22:21:29.137317+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -10,9 +10,11 @@
     "timezone": "Europe/Paris"
   },
   "coverage": {
-    "ok": 11,
+    "ok": 10,
     "total": 11,
-    "unavailable": []
+    "unavailable": [
+      "Sénat — Défense"
+    ]
   },
   "topics": {
     "ukraine-guerre-enjeux": {
@@ -53,10 +55,18 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-31T14:57:31.857571+00:00",
-        "updatedAt": "2026-12-31T14:57:31.857571+00:00",
+        "checkedAt": "2026-12-31T22:21:58.397338+00:00",
+        "updatedAt": "2026-12-31T22:21:58.397338+00:00",
         "status": "updated",
         "paragraphs": [
+          {
+            "title": "Ukraine : l’ONU appelle à respecter la trêve du Nouvel An",
+            "text": "À l’occasion de la trêve du Nouvel An entrée en vigueur dans la nuit de mercredi à jeudi, le chef des droits de l’homme de l’ONU, Volker Türk, a appelé la Russie et l’Ukraine à respecter pleinement le cessez-le-feu afin d’offrir un répit indispensable aux populations civiles, durement éprouvées par près de cinq années de guerre.",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160097",
+            "publishedAt": "2026-12-31T12:00:00+00:00"
+          },
           {
             "title": "Enfants dans les guerres : 30 ans d’efforts, des violations toujours plus massives",
             "text": "Du Soudan à Gaza, en passant par Haïti et l’Ukraine, les enfants continuent de payer un lourd tribut aux conflits armés. Trente ans après la publication d’un rapport fondateur sur leur sort en temps de guerre, l’ONU dénonce une nouvelle année dévastatrice et presse les États de faire de la protection de l’enfance une priorité politique et financière.",
@@ -116,7 +126,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-31T14:57:31.857571+00:00",
+        "checkedAt": "2026-12-31T22:21:58.397338+00:00",
         "updatedAt": "2026-12-30T14:45:50.631968+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -142,7 +152,7 @@
       }
     },
     "moyen-orient-conflits": {
-      "changedAt": "2026-12-26T13:50:07.593922+00:00",
+      "changedAt": "2026-12-31T22:21:29.137317+00:00",
       "items": [
         {
           "title": "The Strait of Hormuz: not closed, but emptied",
@@ -167,20 +177,12 @@
           "sourceType": "Presse spécialisée",
           "publishedAt": "2026-12-18T11:46:52+00:00",
           "language": "fr"
-        },
-        {
-          "title": "L’Allemagne passe une grosse commande de missiles israéliens Extra pour le système d’artillerie EuroPULS",
-          "url": "https://www.opex360.com/2026/12/17/lallemagne-passe-une-grosse-commande-de-missiles-israeliens-extra-pour-le-systeme-dartillerie-europuls/",
-          "source": "Zone Militaire — Opex360",
-          "sourceType": "Presse spécialisée",
-          "publishedAt": "2026-12-17T17:42:01+00:00",
-          "language": "fr"
         }
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2026-12-31T14:57:31.857571+00:00",
-        "updatedAt": "2026-12-31T14:57:31.857571+00:00",
+        "checkedAt": "2026-12-31T22:21:58.397338+00:00",
+        "updatedAt": "2026-12-31T22:21:58.397338+00:00",
         "status": "updated",
         "paragraphs": [
           {
@@ -192,20 +194,20 @@
             "publishedAt": "2026-12-31T13:52:11+00:00"
           },
           {
-            "title": "Retrait des Casques bleus du Sud-Liban : quelle solution après la Finul ?",
-            "text": "La Finul, ce sont les yeux et les oreilles des Nations unies au sud du Liban. Mais les autorités libanaises redoutent le départ de cette mission de maintien de la paix de l’ONU après 48 ans de présence. Cela signifie qu’il n’y aurait plus d’acteur extérieur, témoins aux premières loges de la guerre entre Israël et le Hezbollah et maintenant de l’occupation israélienne du sud du Liban, qui s’étend sur 6 % du territoire.",
-            "truncated": false,
-            "source": "France 24",
-            "url": "https://www.france24.com/fr/%C3%A9missions/focus/20261231-retrait-des-casques-bleus-du-sud-liban-quelle-solution-apr%C3%A8s-la-finul",
-            "publishedAt": "2026-12-31T08:59:27+00:00"
-          },
-          {
-            "title": "Yémen : Guterres exige la libération immédiate des humanitaires et employés de l’ONU détenus par les Houthis",
-            "text": "Avant de quitter ses fonctions de Secrétaire général de l’ONU, António Guterres a lancé un nouvel appel aux rebelles houthistes au Yémen pour obtenir la libération immédiate et sans condition des employés des Nations Unies et des organisations humanitaires détenus arbitrairement.",
+            "title": "Agriculture à Gaza : premiers signes d’une reprise sur des terres ravagées",
+            "text": "Dans la bande de Gaza, des agriculteurs recommencent à cultiver malgré l'ampleur des destructions causées par le conflit. Une évaluation des Nations Unies recense 221 hectares mis ou remis en culture. Un sursaut fragile, alors que seuls 3,2 % des terres agricoles sont disponibles pour la culture et que l'accès aux parcelles demeure entravé.",
             "truncated": false,
             "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160089",
-            "publishedAt": "2026-12-30T12:00:00+00:00"
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160093",
+            "publishedAt": "2026-12-31T12:00:00+00:00"
+          },
+          {
+            "title": "Gaza et Cisjordanie : les violences et les morts se poursuivent malgré le cessez-le-feu",
+            "text": "Depuis octobre 2023, 75.000 Palestiniens ont été tués dans la bande de Gaza, dont plus de 1.800 depuis l’entrée en vigueur du cessez-le-feu en octobre 2025. En Cisjordanie, les attaques de colons, souvent menées avec le soutien ou la participation des forces israéliennes, continuent de faire des victimes et de provoquer des déplacements. Dans son dernier bilan, le Haut-Commissariat des Nations Unies aux droits de l’homme (HCDH) dénonce la persistance des meurtres, des expulsions forcées et des violations des droits fondamentaux dans les territoires palestiniens occupés.",
+            "truncated": false,
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160096",
+            "publishedAt": "2026-12-31T12:00:00+00:00"
           }
         ],
         "sources": [
