@@ -4,6 +4,39 @@
   "items": [
     {
       "date": "2027-01-01",
+      "publishedAt": "2027-01-01T20:08:57+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Drones cubains : ce que dit vraiment la lettre du renseignement américain",
+      "url": "https://www.revueconflits.com/drones-cubains-ce-que-dit-vraiment-la-lettre-du-renseignement-americain/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Amérique latine",
+        "Abonné",
+        "Cuba"
+      ],
+      "imageCheckedAt": "2027-01-01T22:29:33.506679+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2027/01/cuba-embargo-v4_web.png",
+        "kind": "article",
+        "alt": "Drones cubains : ce que dit vraiment la lettre du renseignement américain",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/drones-cubains-ce-que-dit-vraiment-la-lettre-du-renseignement-americain/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/drones-cubains-ce-que-dit-vraiment-la-lettre-du-renseignement-americain/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2027-01-01",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2027/01/cuba-embargo-v4_web.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2027-01-01",
       "publishedAt": "2027-01-01T14:33:58+00:00",
       "source": "Forum Militaire",
       "sourceType": "Presse spécialisée",
@@ -229,6 +262,74 @@
       }
     },
     {
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T03:00:45+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Livres – 1er janvier 2027",
+      "url": "https://www.revueconflits.com/livres-1er-janvier-2027/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Livres",
+        "Cinéma",
+        "Histoire",
+        "Livre"
+      ],
+      "imageCheckedAt": "2027-01-01T22:29:33.506679+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/livres-semaine-1er-janvier-2027.jpg",
+        "kind": "article",
+        "alt": "Livres – 1er janvier 2027",
+        "credit": "(C) Conflits.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/livres-1er-janvier-2027/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/livres-1er-janvier-2027/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2027-01-01",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/livres-semaine-1er-janvier-2027.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T02:17:55+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Podcast – L’axe des Portes",
+      "url": "https://www.revueconflits.com/podcast-laxe-des-portes/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Podcasts",
+        "Podcasts Moyen-Orient",
+        "Israël",
+        "Turquie"
+      ],
+      "imageCheckedAt": "2027-01-01T22:29:33.506679+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/vignette-youtube_turquie-cartouche.png",
+        "kind": "article",
+        "alt": "Podcast – L’axe des Portes",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/podcast-laxe-des-portes/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/podcast-laxe-des-portes/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2027-01-01",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/vignette-youtube_turquie-cartouche.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
       "date": "2026-12-31",
       "publishedAt": "2026-12-31T19:03:56+00:00",
       "source": "Zone Militaire — Opex360",
@@ -346,6 +447,52 @@
         "evidence": "user-confirmed-publisher-permission",
         "checkedAt": "2026-12-31",
         "assetUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFEz09cRG7-6Yyiz1m32HbTsVUSiZ_DTkHxCdh4mCVaGWxP11EpXUfknUXstjQLjlPTjRY4QIBWgmbPVNBjPzhW_37pZNDiK6se_-sjCIRcA_UQlkmCf5laXFTge69ksLjelyHga4mvede7M57FIlWBDCHR0ft0eS2KX_xAthQUMsqHGkUuQJKbf-VFqc/w1200-h630-p-k-no-nu/Voeux%202026.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T16:34:54+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le Japon estime que 80 drones de combat collaboratif peuvent remplacer 30 avions de chasse",
+      "url": "https://www.opex360.com/2026/12/31/le-japon-estime-que-80-drones-de-combat-collaboratif-peuvent-remplacer-30-avions-de-chasse/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Asie-Pacifique",
+        "Forces aériennes",
+        "budget",
+        "CCA",
+        "défense",
+        "drone de combat collaboratif",
+        "drones",
+        "F-15",
+        "F-35",
+        "Force aérienne d'autodéfene japonaise",
+        "GCAP",
+        "Indopacifique"
+      ],
+      "sourceExcerpt": {
+        "text": "Confronté à des différends territoriaux avec la Chine et la Russie – avec laquelle il n’a toujours pas signé de…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2027-01-01T22:29:33.506679+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/f15dj-20191031.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le Japon estime que 80 drones de combat collaboratif peuvent remplacer 30 avions de chasse ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2026/12/31/le-japon-estime-que-80-drones-de-combat-collaboratif-peuvent-remplacer-30-avions-de-chasse/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2026/12/31/le-japon-estime-que-80-drones-de-combat-collaboratif-peuvent-remplacer-30-avions-de-chasse/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2027-01-01",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/f15dj-20191031.jpg",
         "permissionConfirmedAt": "2026-10-11"
       }
     },
@@ -42137,7 +42284,7 @@
       "imageCheckedAt": "2027-01-01T15:26:51.948463+00:00"
     }
   ],
-  "checkedAt": "2027-01-01T15:26:48.272383+00:00",
+  "checkedAt": "2027-01-01T22:29:05.660197+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -42149,9 +42296,9 @@
     "sources": [
       {
         "source": "Sénat — Défense",
-        "ok": true,
+        "ok": false,
         "recentItems": 0,
-        "error": null
+        "error": "<urlopen error [Errno 101] Network is unreachable>"
       },
       {
         "source": "Ministère britannique de la Défense",
@@ -42174,7 +42321,7 @@
       {
         "source": "Forum Militaire",
         "ok": true,
-        "recentItems": 16,
+        "recentItems": 15,
         "error": null
       },
       {
@@ -42214,8 +42361,8 @@
         "error": null
       }
     ],
-    "newItems": 7,
-    "articleImages": 1013,
+    "newItems": 4,
+    "articleImages": 1017,
     "duplicateHeadlinesSkipped": 0
   }
 }

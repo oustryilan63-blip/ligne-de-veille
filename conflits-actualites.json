@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2027-01-01T15:26:48.272383+00:00",
+  "checkedAt": "2027-01-01T22:29:05.660197+00:00",
   "windowDays": 14,
   "schedule": {
     "times": [
@@ -10,9 +10,11 @@
     "timezone": "Europe/Paris"
   },
   "coverage": {
-    "ok": 11,
+    "ok": 10,
     "total": 11,
-    "unavailable": []
+    "unavailable": [
+      "Sénat — Défense"
+    ]
   },
   "topics": {
     "ukraine-guerre-enjeux": {
@@ -53,7 +55,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2027-01-01T15:27:03.758604+00:00",
+        "checkedAt": "2027-01-01T22:29:35.942459+00:00",
         "updatedAt": "2026-12-31T22:21:58.397338+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -116,7 +118,7 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2027-01-01T15:27:03.758604+00:00",
+        "checkedAt": "2027-01-01T22:29:35.942459+00:00",
         "updatedAt": "2026-12-30T14:45:50.631968+00:00",
         "status": "unchanged",
         "paragraphs": [
@@ -163,13 +165,13 @@
       ],
       "digest": {
         "method": "publisher-excerpts",
-        "checkedAt": "2027-01-01T15:27:03.758604+00:00",
-        "updatedAt": "2027-01-01T15:27:03.758604+00:00",
+        "checkedAt": "2027-01-01T22:29:35.942459+00:00",
+        "updatedAt": "2027-01-01T22:29:35.942459+00:00",
         "status": "updated",
         "paragraphs": [
           {
-            "title": "Gaza : 15 morts dont deux enfants dans des frappes israéliennes",
-            "text": "Quinze personnes, dont deux enfants, ont été tuées vendredi dans des frappes et des tirs israéliens dans la bande de Gaza, ont annoncé les secours du territoire palestinien ravagé par la guerre entre Israël et le mouvement islamiste palestinien Hamas.",
+            "title": "Gaza : au moins 18 morts dont quatre enfants dans des frappes israéliennes",
+            "text": "Au moins 18 personnes, dont quatre enfants, ont été tuées vendredi dans des frappes et des tirs israéliens dans la bande de Gaza, ont annoncé des responsables du territoire palestinien, ravagé par les bombardements malgré la trêve.",
             "truncated": false,
             "source": "France 24",
             "url": "https://www.france24.com/fr/moyen-orient/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-isra%C3%A9liennes",
