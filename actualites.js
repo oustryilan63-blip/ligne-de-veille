@@ -1,7 +1,233 @@
 window.LDV_NEWS = {
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T14:33:58+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Un canon de char sur huit roues, l’Italie en réclame 170 avec son blindé Centauro II quand la France préfère un canon de 40 mm et des…",
+      "url": "https://www.forum-militaire.fr/un-canon-de-char-sur-huit-roues-litalie-en-reclame-170-avec-son-blinde-centauro-ii-quand-la-france-prefere-un-canon-de-40-mm-et-des-missiles-antichars/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Armées",
+        "Armées de terre",
+        "Industrie",
+        "Blindé",
+        "char",
+        "France"
+      ],
+      "sourceExcerpt": {
+        "text": "L’Italie veut acheter 20 blindés Centauro II de plus, des engins à roues qui portent un canon de char. Le…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T13:58:08+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "La guerre des scams : le Cambodge dans le coeur du cyclone",
+      "url": "https://www.revueconflits.com/la-guerre-des-scams-cambodge/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Asie",
+        "Cambodge"
+      ],
+      "imageCheckedAt": "2027-01-01T15:26:51.948463+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2027/01/Cambodge-scams.png",
+        "kind": "article",
+        "alt": "La guerre des scams : le Cambodge dans le coeur du cyclone",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/la-guerre-des-scams-cambodge/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/la-guerre-des-scams-cambodge/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2027-01-01",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2027/01/Cambodge-scams.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T12:21:09+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Le français Naval Group et le sud-coréen Hanwha Ocean sont en lice pour vendre deux sous-marins au Chili",
+      "url": "https://www.opex360.com/2027/01/01/le-francais-naval-group-et-le-sud-coreen-hanwha-ocean-sont-en-lice-pour-vendre-deux-sous-marins-au-chili/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Amériques",
+        "Forces navales",
+        "Chili",
+        "Hanwha Ocean",
+        "Naval Group",
+        "Ocean 2000",
+        "Scorpène",
+        "sous marin",
+        "Type 209"
+      ],
+      "sourceExcerpt": {
+        "text": "Depuis ses succès aux Pays-Bas et en Indonésie avec, respectivement, la commande de quatre Blacksword Barracuda et celle de deux…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2027-01-01T15:26:51.948463+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/scorpene-20240402.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Le français Naval Group et le sud-coréen Hanwha Ocean sont en lice pour vendre deux sous-marins au Chili ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2027/01/01/le-francais-naval-group-et-le-sud-coreen-hanwha-ocean-sont-en-lice-pour-vendre-deux-sous-marins-au-chili/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2027/01/01/le-francais-naval-group-et-le-sud-coreen-hanwha-ocean-sont-en-lice-pour-vendre-deux-sous-marins-au-chili/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2027-01-01",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/scorpene-20240402.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T11:05:10+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "La Chine n’avait encore jamais réussi à maintenir un groupe aéronaval aussi longtemps en mer : plus de deux mois sans escale pour le…",
+      "url": "https://www.forum-militaire.fr/un-deploiement-chinois-record-surveille-de-bout-en-bout-par-tokyo/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Marines militaires",
+        "avion",
+        "navire"
+      ],
+      "sourceExcerpt": {
+        "text": "Le porte-avions chinois Liaoning est rentré à Qingdao le lundi 21 décembre 2026, au terme du plus long déploiement continu…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T10:33:22+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Meilleurs vœux pour 2027 !",
+      "url": "https://www.opex360.com/2027/01/01/meilleurs-voeux-pour-2027/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Non classé",
+        "2027",
+        "voeux"
+      ],
+      "sourceExcerpt": {
+        "text": "Voici donc 2027, qui promet d’être tout aussi agitée que l’année que nous venons de quitter : celle-ci a eu…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2027-01-01T15:26:51.948463+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/voeux-2027.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Meilleurs vœux pour 2027 ! ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2027/01/01/meilleurs-voeux-pour-2027/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2027/01/01/meilleurs-voeux-pour-2027/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2027-01-01",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/voeux-2027.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T07:12:56+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "L’embargo américain contre Cuba : origines, évolution et effets",
+      "url": "https://www.revueconflits.com/lembargo-americain-contre-cuba-origines-evolution-et-effets/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Amérique latine",
+        "Histoire",
+        "Abonné",
+        "Cuba"
+      ],
+      "imageCheckedAt": "2027-01-01T15:26:51.948463+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/Cuba-tourisme-2017-2026.png",
+        "kind": "article",
+        "alt": "L’embargo américain contre Cuba : origines, évolution et effets",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/lembargo-americain-contre-cuba-origines-evolution-et-effets/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/lembargo-americain-contre-cuba-origines-evolution-et-effets/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2027-01-01",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/Cuba-tourisme-2017-2026.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T05:22:38+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "2026 : articles les plus lus",
+      "url": "https://www.revueconflits.com/2026-articles-les-plus-lus/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Revue Conflits"
+      ],
+      "imageCheckedAt": "2027-01-01T15:26:51.948463+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2027/01/Articles-les-plus-lus-2026.png",
+        "kind": "article",
+        "alt": "2026 : articles les plus lus",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/2026-articles-les-plus-lus/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/2026-articles-les-plus-lus/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2027-01-01",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2027/01/Articles-les-plus-lus-2026.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2026-12-31",
       "publishedAt": "2026-12-31T19:03:56+00:00",
@@ -3537,7 +3763,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
+      "imageCheckedAt": "2027-01-01T15:26:51.948463+00:00"
     },
     {
       "date": "2026-12-23",
@@ -8157,7 +8383,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
+      "imageCheckedAt": "2027-01-01T15:26:51.948463+00:00"
     },
     {
       "date": "2026-12-16",
@@ -8170,7 +8396,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
+      "imageCheckedAt": "2027-01-01T15:26:51.948463+00:00"
     },
     {
       "date": "2026-12-15",
@@ -10424,7 +10650,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
+      "imageCheckedAt": "2027-01-01T15:26:51.948463+00:00"
     },
     {
       "date": "2026-12-10",
@@ -10437,7 +10663,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
+      "imageCheckedAt": "2027-01-01T15:26:51.948463+00:00"
     },
     {
       "date": "2026-12-09",
@@ -10904,7 +11130,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
+      "imageCheckedAt": "2027-01-01T15:26:51.948463+00:00"
     },
     {
       "date": "2026-12-09",
@@ -10917,7 +11143,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
+      "imageCheckedAt": "2027-01-01T15:26:51.948463+00:00"
     },
     {
       "date": "2026-12-08",
@@ -13983,7 +14209,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
+      "imageCheckedAt": "2027-01-01T15:26:51.948463+00:00"
     },
     {
       "date": "2026-12-02",
@@ -13996,7 +14222,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
+      "imageCheckedAt": "2027-01-01T15:26:51.948463+00:00"
     },
     {
       "date": "2026-12-01",
@@ -17462,7 +17688,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
+      "imageCheckedAt": "2027-01-01T15:26:51.948463+00:00"
     },
     {
       "date": "2026-11-23",
@@ -18830,7 +19056,7 @@ window.LDV_NEWS = {
         "text": "Après la Belgique la semaine dernière et la Roumanie le mois dernier, au tour de la Suisse de se tourner…",
         "kind": "feed-excerpt"
       },
-      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
+      "imageCheckedAt": "2027-01-01T15:26:51.948463+00:00"
     },
     {
       "date": "2026-11-20",
@@ -33954,7 +34180,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
+      "imageCheckedAt": "2027-01-01T15:26:51.948463+00:00"
     },
     {
       "date": "2026-10-23",
@@ -33967,7 +34193,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
+      "imageCheckedAt": "2027-01-01T15:26:51.948463+00:00"
     },
     {
       "date": "2026-10-22",
@@ -34591,7 +34817,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
+      "imageCheckedAt": "2027-01-01T15:26:51.948463+00:00"
     },
     {
       "date": "2026-10-21",
@@ -41694,7 +41920,7 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
+      "imageCheckedAt": "2027-01-01T15:26:51.948463+00:00"
     },
     {
       "date": "2026-10-07",
@@ -41908,10 +42134,10 @@ window.LDV_NEWS = {
       "autoCollected": true,
       "summary": "Publication repérée dans le flux de Sénat — Défense. Consultez le site d’origine pour lire le contenu complet.",
       "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
-      "imageCheckedAt": "2026-12-30T23:46:16.398968+00:00"
+      "imageCheckedAt": "2027-01-01T15:26:51.948463+00:00"
     }
   ],
-  "checkedAt": "2026-12-31T22:21:29.137317+00:00",
+  "checkedAt": "2027-01-01T15:26:48.272383+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -41923,9 +42149,9 @@ window.LDV_NEWS = {
     "sources": [
       {
         "source": "Sénat — Défense",
-        "ok": false,
+        "ok": true,
         "recentItems": 0,
-        "error": "<urlopen error [Errno 101] Network is unreachable>"
+        "error": null
       },
       {
         "source": "Ministère britannique de la Défense",
@@ -41948,7 +42174,7 @@ window.LDV_NEWS = {
       {
         "source": "Forum Militaire",
         "ok": true,
-        "recentItems": 15,
+        "recentItems": 16,
         "error": null
       },
       {
@@ -41966,13 +42192,13 @@ window.LDV_NEWS = {
       {
         "source": "Forces Operations Blog",
         "ok": true,
-        "recentItems": 3,
+        "recentItems": 2,
         "error": null
       },
       {
         "source": "Naval News",
         "ok": true,
-        "recentItems": 6,
+        "recentItems": 5,
         "error": null
       },
       {
@@ -41988,8 +42214,8 @@ window.LDV_NEWS = {
         "error": null
       }
     ],
-    "newItems": 4,
-    "articleImages": 1008,
+    "newItems": 7,
+    "articleImages": 1013,
     "duplicateHeadlinesSkipped": 0
   }
 };
