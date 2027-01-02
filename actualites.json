@@ -1,7 +1,295 @@
 {
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "correctionsEmail": "oustryilan64@gmail.com",
   "items": [
+    {
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-02T13:59:55+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Ukraine négocie l’achat de 100 chasseurs-bombardiers F-16 «Viper» avec les États-Unis",
+      "url": "https://www.opex360.com/2027/01/02/lukraine-negocie-lachat-de-100-chasseurs-bombardiers-f-16-viper-avec-les-etats-unis/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Europe",
+        "Forces aériennes",
+        "achat",
+        "F-16 Viper",
+        "F-16V",
+        "force aérienne ukrainienne",
+        "Lockheed Martin",
+        "négociations",
+        "Ukraine"
+      ],
+      "sourceExcerpt": {
+        "text": "Le maintien en condition opérationnelle [MCO] des chasseurs-bombardiers F-16 ukrainiens s’avère compliqué. Ayant servi pendant des dizaines d’années sous les…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2027-01-02T14:08:04.182365+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/f16v-20181203.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « L’Ukraine négocie l’achat de 100 chasseurs-bombardiers F-16 «Viper» avec les États-Unis ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2027/01/02/lukraine-negocie-lachat-de-100-chasseurs-bombardiers-f-16-viper-avec-les-etats-unis/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2027/01/02/lukraine-negocie-lachat-de-100-chasseurs-bombardiers-f-16-viper-avec-les-etats-unis/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2027-01-02",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/f16v-20181203.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-02T11:27:44+00:00",
+      "source": "Zone Militaire — Opex360",
+      "sourceType": "Presse spécialisée",
+      "title": "Les forces américaines ont largué la «mère de toutes les bombes» sur une base navale iranienne",
+      "url": "https://www.opex360.com/2027/01/02/les-forces-americaines-ont-largue-la-mere-de-toutes-les-bombes-sur-une-base-navale-iranienne/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Zone Militaire — Opex360. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Moyen-Orient",
+        "Opérations",
+        "Alliance véritable",
+        "Centcom",
+        "Etats-Unis",
+        "GBU-43/B",
+        "île de Farsi",
+        "Iran",
+        "Israël",
+        "MOAB"
+      ],
+      "sourceExcerpt": {
+        "text": "Négocié avec la médiation du Pakistan et signé par le président Trump au Château de Versailles, lors du sommet du…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2027-01-02T14:08:04.182365+00:00",
+      "image": {
+        "src": "https://www.opex360.com/wp-content/uploads/moab-20270102.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Les forces américaines ont largué la «mère de toutes les bombes» sur une base navale iranienne ».",
+        "credit": "Capture d’écran",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.opex360.com/2027/01/02/les-forces-americaines-ont-largue-la-mere-de-toutes-les-bombes-sur-une-base-navale-iranienne/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.opex360.com/2027/01/02/les-forces-americaines-ont-largue-la-mere-de-toutes-les-bombes-sur-une-base-navale-iranienne/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2027-01-02",
+        "assetUrl": "https://www.opex360.com/wp-content/uploads/moab-20270102.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-02T09:12:45+00:00",
+      "source": "Naval News",
+      "sourceType": "Presse spécialisée",
+      "title": "Surge Marine Reveals Whiplash Loitering UUV Concept",
+      "url": "https://www.navalnews.com/naval-news/2027/01/surge-marine-whiplash-unmanned-underwater-vehicle/",
+      "language": "en",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Naval News. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "News",
+        "NEDS",
+        "Unmanned Underwater Vessel",
+        "UUV"
+      ],
+      "sourceExcerpt": {
+        "text": "Dutch marine technology start-up Surge Marine BV has released new details of its Whiplash low-cost modular unmanned underwater vehicle (UUV),…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2027-01-02T14:08:04.182365+00:00",
+      "image": {
+        "src": "https://www.navalnews.com/wp-content/uploads/2026/12/Surge-Marine-Whiplash-Loitering-UUV.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « Surge Marine Reveals Whiplash Loitering UUV Concept ».",
+        "credit": "Surge Marine Whiplash Loitering UUV",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.navalnews.com/naval-news/2027/01/surge-marine-whiplash-unmanned-underwater-vehicle/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.navalnews.com/naval-news/2027/01/surge-marine-whiplash-unmanned-underwater-vehicle/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2027-01-02",
+        "assetUrl": "https://www.navalnews.com/wp-content/uploads/2026/12/Surge-Marine-Whiplash-Loitering-UUV.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-02T09:03:06+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "Iran : la guerre reprend",
+      "url": "https://www.revueconflits.com/iran-la-guerre-reprend/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Escalade en Iran",
+        "Moyen-Orient",
+        "Abonné",
+        "Iran"
+      ],
+      "imageCheckedAt": "2027-01-02T14:08:04.182365+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/04/SIPA_sipahub60140586_000012-scaled-e1776267670106.jpg",
+        "kind": "article",
+        "alt": "Iran : la guerre reprend",
+        "credit": "© Andrew Leyden/ZUMA Press Wire",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/iran-la-guerre-reprend/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/iran-la-guerre-reprend/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2027-01-02",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/04/SIPA_sipahub60140586_000012-scaled-e1776267670106.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-02T08:38:18+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "L’Ukraine au Soudan : ce que l’on sait vraiment",
+      "url": "https://www.revueconflits.com/lukraine-au-soudan-ce-que-lon-sait-vraiment/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Afrique",
+        "Guerre en Ukraine",
+        "Abonné",
+        "Soudan"
+      ],
+      "imageCheckedAt": "2027-01-02T14:08:04.182365+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2027/01/Soudan.png",
+        "kind": "article",
+        "alt": "L’Ukraine au Soudan : ce que l’on sait vraiment",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/lukraine-au-soudan-ce-que-lon-sait-vraiment/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/lukraine-au-soudan-ce-que-lon-sait-vraiment/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2027-01-02",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2027/01/Soudan.png",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-02T07:12:49+00:00",
+      "source": "Forum Militaire",
+      "sourceType": "Presse spécialisée",
+      "title": "Un rapprochement entre les flottes militaires française et britannique créerait la 3e puissance maritime du monde",
+      "url": "https://www.forum-militaire.fr/un-rapprochement-entre-les-flottes-militaires-francaise-et-britannique-creerait-la-3e-puissance-maritime-du-monde/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Forum Militaire. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Actualité",
+        "Actualité internationale",
+        "Marines militaires",
+        "navire"
+      ],
+      "sourceExcerpt": {
+        "text": "Trois porte-avions, huit sous-marins nucléaires lanceurs d’engins, une dizaine de sous-marins nucléaires d’attaque et près de trente frégates et destroyers…",
+        "kind": "feed-excerpt"
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-02T07:12:11+00:00",
+      "source": "Areion — Géopolitique",
+      "sourceType": "Presse spécialisée",
+      "title": "La France face à l’effondrement de sa puissance industrielle",
+      "url": "https://www.areion24.news/2027/01/02/la-france-face-a-leffondrement-de-sa-puissance-industrielle/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Areion — Géopolitique. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Magazine Les Grands Dossiers de Diplomatie"
+      ],
+      "themes": [
+        "Géopolitique"
+      ],
+      "sourceExcerpt": {
+        "text": "Lorsque l’Histoire jugera du recul historique de la puissance industrielle française à long terme, et donc de sa puissance et…",
+        "kind": "feed-excerpt"
+      },
+      "imageCheckedAt": "2027-01-02T14:08:04.182365+00:00",
+      "image": {
+        "src": "https://www.areion24.news/wp-content/uploads/2027/01/UsineRenault.jpg",
+        "kind": "article",
+        "alt": "Image principale de l’article « La France face à l’effondrement de sa puissance industrielle ».",
+        "credit": "Crédit non indiqué par l’éditeur",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.areion24.news/2027/01/02/la-france-face-a-leffondrement-de-sa-puissance-industrielle/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.areion24.news/2027/01/02/la-france-face-a-leffondrement-de-sa-puissance-industrielle/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2027-01-02",
+        "assetUrl": "https://www.areion24.news/wp-content/uploads/2027/01/UsineRenault.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-02T03:00:04+00:00",
+      "source": "Revue Conflits",
+      "sourceType": "Presse spécialisée",
+      "title": "L’armée du Levant, ou la paix perdue",
+      "url": "https://www.revueconflits.com/larmee-du-levant-ou-la-paix-perdue/",
+      "language": "fr",
+      "autoCollected": true,
+      "summary": "Publication repérée dans le flux de Revue Conflits. Consultez le site d’origine pour lire le contenu complet.",
+      "why": "Document original accessible chez son éditeur ; titre et date transmis par son flux.",
+      "publisherCategories": [
+        "Histoire",
+        "Livres",
+        "Abonné",
+        "France",
+        "Moyen-Orient"
+      ],
+      "imageCheckedAt": "2027-01-02T14:08:04.182365+00:00",
+      "image": {
+        "src": "https://www.revueconflits.com/wp-content/uploads/2026/12/Syrie_Lattaquie._Visite_du_general_Dentz_Haut-Commissaire._A010663.jpg",
+        "kind": "article",
+        "alt": "L’armée du Levant, ou la paix perdue",
+        "credit": "Visite du général vichyste Dentz à Lattaquié, le 1er janvier 1941. (C) Wikipédia.",
+        "license": "Republication autorisée",
+        "licenseUrl": "https://github.com/oustryilan63-blip/ligne-de-veille/blob/main/README.md#autorisations-des-images-dactualit%C3%A9",
+        "sourceUrl": "https://www.revueconflits.com/larmee-du-levant-ou-la-paix-perdue/",
+        "provider": "publisher-permission",
+        "rightsUrl": "https://www.revueconflits.com/larmee-du-levant-ou-la-paix-perdue/",
+        "evidence": "user-confirmed-publisher-permission",
+        "checkedAt": "2027-01-02",
+        "assetUrl": "https://www.revueconflits.com/wp-content/uploads/2026/12/Syrie_Lattaquie._Visite_du_general_Dentz_Haut-Commissaire._A010663.jpg",
+        "permissionConfirmedAt": "2026-10-11"
+      }
+    },
     {
       "date": "2027-01-01",
       "publishedAt": "2027-01-01T20:08:57+00:00",
@@ -42284,7 +42572,7 @@
       "imageCheckedAt": "2027-01-01T15:26:51.948463+00:00"
     }
   ],
-  "checkedAt": "2027-01-01T22:29:05.660197+00:00",
+  "checkedAt": "2027-01-02T14:08:00.281757+00:00",
   "automation": {
     "schedule": "08:00 et 18:00",
     "schedules": [
@@ -42296,9 +42584,9 @@
     "sources": [
       {
         "source": "Sénat — Défense",
-        "ok": false,
+        "ok": true,
         "recentItems": 0,
-        "error": "<urlopen error [Errno 101] Network is unreachable>"
+        "error": null
       },
       {
         "source": "Ministère britannique de la Défense",
@@ -42321,7 +42609,7 @@
       {
         "source": "Forum Militaire",
         "ok": true,
-        "recentItems": 15,
+        "recentItems": 14,
         "error": null
       },
       {
@@ -42345,24 +42633,24 @@
       {
         "source": "Naval News",
         "ok": true,
-        "recentItems": 5,
+        "recentItems": 6,
         "error": null
       },
       {
         "source": "Conseil de l’UE — Relations internationales",
         "ok": true,
-        "recentItems": 0,
+        "recentItems": 1,
         "error": null
       },
       {
         "source": "Areion — Géopolitique",
         "ok": true,
-        "recentItems": 3,
+        "recentItems": 4,
         "error": null
       }
     ],
-    "newItems": 4,
-    "articleImages": 1017,
+    "newItems": 8,
+    "articleImages": 1024,
     "duplicateHeadlinesSkipped": 0
   }
 }
